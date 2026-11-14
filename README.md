@@ -92,7 +92,7 @@ python scripts/verify_release.py
 python scripts/plot_primary_atlas.py
 ```
 
-The second command rebuilds a seven-definition/four-stage/four-state CE figure from the included **112-cell** table. It does not retrain a model, optimize new portfolios, or substitute software tests for scientific validation. Full financial and stock accounting tables are supplied as compressed CSV; see [`docs/RESULTS.md`](docs/RESULTS.md).
+The plotting command rebuilds a seven-definition/four-stage/four-state CE figure from the included **112-cell** table. It does not retrain a model, optimize new portfolios, or substitute software tests for scientific validation. Full financial and stock accounting tables are supplied as compressed CSV; see [`docs/RESULTS.md`](docs/RESULTS.md).
 
 ## Running the scientific notebooks
 
@@ -118,4 +118,70 @@ All combinations are reported at the available granularity. `NOT_COMPARABLE`, in
 
 ## Review anonymity and access
 
-This release contains no original Git history. Do not publish local bindings, original provenance maps, credentials or raw output logs. The anonymous review URL must be generated and independently inspected before it is inserted in the paper. The GitHub owner's identity is not made anonymous merely by renaming this repository. Third-party scholarly attributions and template notices are retained.
+This release contains no original Git history. Do not publish local bindings, original provenance maps, credentials or raw output logs. The inspected anonymous review snapshot is available at https://anonymous.4open.science/r/reliability-atlas-2027/. The GitHub owner's identity is not made anonymous merely by renaming this repository. Third-party scholarly attributions and template notices are retained.
+
+
+## Detailed research narrative
+
+### Why financial time-series reliability is a decision problem
+
+Financial forecasting combines changing volatility, noisy cross-sectional signals and dependence across assets. An error scale can identify forecasts that are harder to trust without identifying stocks that should receive less capital. Excluding such stocks also removes their possible upside, and freed capital must be reinvested. The research therefore follows the complete chain from chronological forecasts to eligibility, constrained weights, realized returns, fees and risk.
+
+The three axes are **reliability definition**, **decision placement**, and **observed market state**. A three-dimensional plot visualizes this design; it does not by itself establish a statistically significant three-way interaction. Selection and Allocation additionally form a matched, equal-cardinality two-factor experiment. Keeping K fixed separates information filtering from simply holding fewer stocks.
+
+### What the seven definitions mean
+
+Aleatoric dispersion represents estimated conditional outcome noise. Epistemic dispersion represents stochastic model disagreement. Total combines both components. Calibrated Q75 maps uncertainty to a past-observed forecast-error scale. Membership risk and Boundary instability address selection fragility rather than promising the same error ordering as a Gaussian return scale. Downside-overprediction Q75 targets optimistic errors using matured past outcomes. The last three are decision-specific alternatives, not automatically superior uncertainty estimators.
+
+Exact formulas, score orientation, normalization, calibration chronology and portfolio constraints are given in the paper and scientific sources. A larger risk score corresponds to lower reliability only under the score's documented orientation. Total and Downside produce identical normalized decisions in the verified common design; they are retained as separate requested labels without treating them as two independent discoveries.
+
+### How an intervention changes the portfolio
+
+Selection changes the chosen stock set before conventional allocation. Allocation changes optimizer inputs while holding conventional membership fixed. Reweighting changes conventional optimized weights and projects back to the same constraints. Selection + allocation changes both membership and optimizer inputs. These are four alternative policies, not four serial layers.
+
+The factorial weight contrast is `I_w = w11 - w10 - w01 + w00`. Its stock components and norms quantify nonadditivity of decisions. Economic comparisons still require the corresponding realized return paths and dependence-aware inference. A large interaction norm, Active Share, or number of replacements is not evidence of positive utility.
+
+### Matched controls and financial references
+
+Each reliability intervention is compared with its same-stage no-reliability control under the same dates, horizon, fee convention, risk overlay, covariance and budget. VIX-on and VIX-off comparisons remain separate. Conventional MVO, GMV, equal weight and ETF references provide financial context. A reference using different forecasts or universes is not a causal reliability ablation, even if its execution clock is harmonized.
+
+Direct Rank and Direct Return refer to separately learned targets. The matched Top-10 equal-weight study isolates one target comparison. The constrained-MVO target study additionally uses past-only rank-to-return calibration so optimizer inputs have return units. Those studies have distinct decision and inference protocols and must be interpreted separately.
+
+### States, chronological windows and compounding
+
+VIX stress measures market-wide conditions; model uncertainty burden measures forecast-system conditions. Crossing them yields low/low, low/high, high/low and high/high states. Their separation allows a high-market-stress date with modest model burden to differ from joint stress. These are evaluation strata, not a learned switching strategy.
+
+Full OOS, individual years, calendar 2020, the nested COVID crash and calendar 2022 answer different temporal questions. Calendar 2020 includes recovery, whereas COVID isolates acute stress. These overlapping windows are not independent replications. State-filtered observations are noncontiguous and cannot support an investable compounded wealth or drawdown path; those quantities retain explicit non-comparable statuses.
+
+## Reading the financial and mechanism outputs
+
+| Output family | What it measures | Interpretation rule |
+|---|---|---|
+| Mean H3 return and cumulative return | Local payoff and compounded path performance | Keep H3 phase aggregation separate from daily marked-to-market wealth |
+| Sharpe and Sortino | Total-risk and downside-risk adjusted performance | Use each table's annualization and minimum-sample rules |
+| CE | Mean return after the declared variance penalty | A tail-risk improvement can coexist with lower CE |
+| ES5 and drawdown | Worst-return tail and path-dependent loss | Higher ES5 return is favorable; drawdown conventions must be read explicitly |
+| Active Share and signed weight changes | Amount and direction of capital moved | Activity is not information quality or profitability |
+| Turnover, concentration and holdings | Implementation intensity and diversification | Costs and constraints can change the economic ranking |
+| Removed/promoted/retained PnL | Gross accounting channels of changed decisions | Fees, compounding and residuals must reconcile separately |
+| Named-stock wealth contributions | Dated stock-level contribution to the wealth gap | Ex-post accounting is not a causal explanation of optimizer intent |
+
+The primary atlas has **112 cells = 7 definitions × 4 stages × 4 states** for its declared target, cost and risk setting. Expanded master tables retain available targets, seeds, years, fees and mechanisms. This count is not a claim that every conceivable Cartesian combination was trained. Missing, insufficient and economically invalid comparisons remain explicit instead of being filled with zeros.
+
+## How to inspect the evidence efficiently
+
+1. Read the primary CE heatmap together with the economic-mechanism figure. Locate the same definition/stage/state in the 112-cell CSV and compare CE with ES5, Sharpe, capital moved and the three PnL channels.
+2. Inspect absolute performance and matched differences in the full financial tables. Avoid selecting a policy solely from its highest historical Sharpe.
+3. Follow annual and crisis views to check whether an apparent benefit depends on one episode. Use dated stock accounting to distinguish avoided losses from missed gains and reinvestment effects.
+4. Inspect cost, covariance and K sensitivity within each declared protocol. A gain that changes sign under a different covariance estimator is conditional, not universal.
+5. Read error diagnostics separately from investment outcomes. Useful error ordering does not establish positive incremental CE.
+6. Inspect conditional score reassignment and adjusted confidence statements before describing information as stock-specific. Preserve the original statistical families rather than pooling later analyses.
+7. Treat the temporal audit as post-selection evidence. The prospective input gate has no evaluated future outcome because required data were unavailable.
+
+## Reproduction boundaries and completed work
+
+The included artifact supports immediate inspection of numerical results, rebuilding a primary heatmap, and static checking of all 15 principal notebook sources. Scientific replay requires external point-in-time prices, frozen predictions, universes, covariance inputs and the notebook-specific saved ledgers. The lightweight checker does not train models or certify new scientific outcomes.
+
+Completed reporting includes score/error diagnostics, matched Selection × Allocation mechanics, the seven-score/stage/state atlas, direct target comparisons, financial reference comparisons, fees and sensitivity, score reassignment, and stock-level economic accounting. The detailed dependency guide distinguishes experiments, reporting extensions, independent validators and the unevaluated prospective gate. These entry points should not be launched indiscriminately as one pipeline.
+
+The main empirical lesson is conditional economic usefulness: some reweighting interventions have small positive point estimates, while stronger filtering may buy tail protection at an opportunity cost. The evidence does not support a universal Sharpe premium, a validated regime-switching strategy, or a claim that the historical sequence is an untouched holdout. Negative findings and equivalent decisions are part of the contribution.
