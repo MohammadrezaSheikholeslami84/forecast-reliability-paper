@@ -185,3 +185,89 @@ The included artifact supports immediate inspection of numerical results, rebuil
 Completed reporting includes score/error diagnostics, matched Selection × Allocation mechanics, the seven-score/stage/state atlas, direct target comparisons, financial reference comparisons, fees and sensitivity, score reassignment, and stock-level economic accounting. The detailed dependency guide distinguishes experiments, reporting extensions, independent validators and the unevaluated prospective gate. These entry points should not be launched indiscriminately as one pipeline.
 
 The main empirical lesson is conditional economic usefulness: some reweighting interventions have small positive point estimates, while stronger filtering may buy tail protection at an opportunity cost. The evidence does not support a universal Sharpe premium, a validated regime-switching strategy, or a claim that the historical sequence is an untouched holdout. Negative findings and equivalent decisions are part of the contribution.
+
+
+## End-to-end paper pipeline: inputs, decisions, evidence
+
+The pipeline has three different products: **forecasts**, **portfolio decisions**, and **validated economic evidence**. They are not interchangeable. Forecasts are frozen upstream; the principal notebooks reuse them to study reliability and portfolio decisions rather than repeatedly retraining the forecaster.
+
+```text
+Point-in-time features, eligible stocks, prices and market observations
+    -> chronological Direct Return / Direct Rank forecast outputs
+    -> matured-past calibration and seven operational reliability scores
+    -> conventional controls + four alternative reliability placements
+    -> constrained stock weights, realized H3 returns and transaction costs
+    -> full OOS / annual / crisis / observed-state evaluations
+    -> signed stock-level reallocation and opportunity-cost accounting
+    -> paired statistical tests, reassignment and robustness checks
+    -> independent content/arithmetic validation and coverage reconciliation
+    -> complete CSV tables, figures, paper and anonymous review artifact
+```
+
+The following stages describe the research workflow, not a command that automatically launches all experiments. External inputs and notebook-specific source locks remain necessary.
+
+| Stage | Operation and safeguard | Evidence produced or consumed |
+|---|---|---|
+| 1. Assemble the historical sequence | Align point-in-time features, eligible stocks, prices and market observations. Retain the exact signal calendar and execution prices. | External frozen input bundles and lineage manifests |
+| 2. Freeze forecasts | Use chronological folds and separate Direct Return/Direct Rank target outputs. Preserve seed and fold identity. | Saved forecast/checkpoint evidence; upstream training is not included as extra notebooks in this release |
+| 3. Construct reliability | Compute the four uncertainty-derived and three decision-specific scores. Fit calibration only from outcomes already matured at the decision time. | Score/error calibration and decision-specific sources |
+| 4. Establish controls | Form the relevant conventional eligibility and allocation policy before applying reliability. Keep VIX overlays, budgets, caps, covariance and fee settings matched. | Same-stage no-reliability control paths |
+| 5. Apply a placement | Change Selection, Allocation, Reweighting or Selection + allocation; use equal-cardinality factorial comparisons where specified. | Stock membership, constrained weights and signed weight-interaction contrasts |
+| 6. Execute and account | Apply next-open to third-close H3 outcomes and the declared transaction-cost convention. Keep overlapping H3 phases distinct from daily marked-to-market series. | Actual/control return paths and absolute/difference financial metrics |
+| 7. Condition on time and state | Evaluate full OOS, years, crises and the four VIX/burden states using the same eligible date masks within each comparison. | Financial tables by year, window and regime; coverage and comparability statuses |
+| 8. Explain reallocation | Join signed stock-weight changes to subsequent stock returns; distinguish removed, promoted and retained names. | Active Share, turnover, concentration, gross PnL channels and named-stock wealth examples |
+| 9. Challenge the findings | Compare direct targets; vary costs, K, covariance and declared policy parameters; conditionally reassign scores; respect chronological dependence and multiplicity. | Separate robustness and inference families, including negative and insignificant results |
+| 10. Validate and report | Reconcile required configurations, saved evidence and reported rows. Read source/content checks separately from software syntax checks. | Independent validation notebooks, complete compact tables, publication figures and paper |
+
+### Principal notebook routes
+
+| Route | Entry points under `notebooks/primary/` | Use and dependency |
+|---|---|---|
+| Predictive validity | `forecast_error_calibration.ipynb`, `error_uncertainty_by_regime.ipynb` | Relate scores to matured forecast errors overall and by observed state |
+| Target and decision design | `direct_rank_return_target_factorial.ipynb`, `decision_specific_reliability.ipynb` | Reuse frozen target outputs and past-only calibration; define compatible decision scores |
+| Matched portfolio mechanisms | `equal_cardinality_selection_allocation.ipynb`, `complete_seven_score_stage_regime.ipynb` | Evaluate equal-K mechanics and the complete primary score/stage/state grid |
+| Sensitivity | `selection_depth_and_sensitivity.ipynb` | Inspect the declared K, covariance and policy-parameter variations without pooling them |
+| Specificity and robustness reporting | `conditional_score_reassignment.ipynb`, `seven_score_shuffle_covariance.ipynb`, `shuffle_sharpe_return_reporting.ipynb` | Reuse validated policy evidence and preserve each registered comparison family |
+| Temporal evidence | `post_selection_temporal_audit.ipynb`, `prospective_holdout_input_gate.ipynb` | Separate historical post-selection assessment from an unevaluated fresh-period gate |
+| Independent checks | `independent_completion_validation.ipynb`, `independent_seven_score_validation.ipynb`, `independent_specificity_validation.ipynb` | Check exact saved evidence after its corresponding execution; source presence alone is not a scientific PASS |
+
+These routes account for exactly **15 principal notebooks**. Some reporting routes consume results from earlier experiments; running them does not generate missing upstream data. The prospective gate is deliberately included even though future performance was not evaluated: it documents the requirements that prevented an unsupported holdout claim.
+
+### What each evidence layer can establish
+
+1. **Predictive validity:** whether a score orders subsequent forecast error, conditional on its definition and observed state. It does not establish profitability.
+2. **Decision faithfulness:** whether stock membership and weights respond as the intervention intends. It does not establish useful new information.
+3. **Economic accounting:** whether the realized policy/control paths differ in mean return, CE, ES5, Sharpe, Sortino and implementation intensity; which stock-weight channels contribute to the gap.
+4. **Statistical evidence:** whether a paired temporal contrast survives its declared uncertainty and multiplicity treatment. A positive estimate, heatmap cell or bold number alone is insufficient.
+5. **Generalization:** whether effects persist across declared sensitivity settings and genuinely new observations. Historical sensitivity is available; untouched prospective performance is not.
+
+### Completed work versus unavailable evidence
+
+| Item | Reporting status and boundary |
+|---|---|
+| Seven-score × four-placement × four-state primary atlas | Reported: 112 cells under the explicitly labeled common primary setting |
+| Financial metrics and matched controls | Reported at available target/seed/cost/year/state granularity in the expanded master tables |
+| Direct Rank versus Direct Return | Reported in the matched Top-10 equal-weight study and a separate constrained-MVO study; not a pooled universal target ranking |
+| Economic weight interpretation | Reported through signed changes, removed/promoted/retained PnL and named-stock examples; no causal explanation of individual optimizer intent |
+| Cost, covariance and parameter robustness | Reported under the settings actually tested; untested Cartesian combinations are not implied |
+| Conditional score reassignment | Reported with the corresponding chronological statistical families; adjusted universal economic superiority is not established |
+| Supporting adjusted tail-rejection counts | An unresolved discrepancy remains in a supporting family; not used to assert a confirmed utility premium |
+| Untouched future holdout | Not evaluated: required point-in-time inputs and matured outcomes were unavailable |
+| Full reproduction from this repository alone | Not claimed: raw licensed inputs and large upstream checkpoints are external |
+
+### Result navigation and research questions
+
+Start with `COMPACT_112_CELLS_ALL_NINE_METRICS.csv` for the three-axis economic question. Use the expanded primary table to inspect the same cells at greater detail. Open the compressed economic atlas and absolute financial tables for seed, cost, year and target detail. `STOCK_WEIGHT_PNL_BY_REGIME.csv` and the removed/promoted/retained summary address where capital moved and what followed. The equal-K and weight-interaction tables address nonadditive decision mechanics. Error-decile tables address predictive validity, not portfolio profit.
+
+For the paper's strongest contribution, read these layers together: a reliability score can order errors, change a decision faithfully, reduce downside exposure, and still lower CE because removed or reduced stocks earn returns that replacement capital does not recover. Conversely, a modest reweighting can preserve profitable eligibility while changing risk exposure. Both are empirical accounting explanations, not causal claims or instructions to trade.
+
+The design and interpretation guide is in [the paper walkthrough](docs/PAPER_WALKTHROUGH.md). Input requirements are in [the external-input contract](docs/INPUTS.md), units and signs in [the result guide](docs/RESULTS.md), and exact primary settings in [the common-design specification](specs/common_design.json).
+
+
+## Reading the heatmaps without confusing objectives
+
+The full primary atlas was checked cell by cell against its 112-row source. Membership Selection is a decision null: Active Share and all matched economic differences are zero across the four states, while its joint metrics equal Allocation alone. A new formula or placement need not create a new investment decision.
+
+Epistemic Reweight has positive CE in all four states, but ES5 changes are -4.25/+0.70/-1.80/+5.35 H3 bp. Its utility benefit is not uniform tail protection. Boundary Reweight in the high/high state has +0.23 bp CE, -29.32 bp ES5 and -0.025 Sharpe: objective choice changes the interpretation even within one heatmap cell. Total joint placement improves ES5 but loses CE in all four states; Total Allocation in high/high instead has +0.94 bp CE and +21.65 bp ES5. Eligibility changes can introduce an opportunity cost that allocation-only adjustments avoid.
+
+These are descriptive point estimates, not a validated regime-selection rule. Rounded zeros are distinguished from exact nulls using the underlying table. Turnover is absolute policy L1 target-weight rotation, whereas Active Share compares policy with control; positive turnover can coexist with zero Active Share. Read exact metrics and the separate inference families before claiming superiority.
