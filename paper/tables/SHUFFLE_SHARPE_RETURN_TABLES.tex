@@ -1,0 +1,34 @@
+
+\begin{table*}[!htbp]
+\centering\small
+\textbf{(a) Sharpe and mean return}\par
+\begin{tabular}{llrrrrrr}
+\toprule
+Policy & Cost & Actual SR & Mean shuffled SR & $\Delta$SR & SR wins / 99 & Actual mean (bp) & $\Delta$mean (bp) \\
+\midrule
+Epistemic / Reweight & Fixed & 1.004 & 0.983 & +0.021 & 98/99 & 23.65 & +0.29 \\
+Epistemic / Reweight & Turnover & 1.090 & 1.066 & +0.024 & 98/99 & 25.68 & +0.32 \\
+Total / Both & Fixed & 0.925 & 0.976 & \textbf{-0.051} & 0/99 & 20.19 & \textbf{-1.61} \\
+Total / Both & Turnover & 1.021 & 1.067 & -0.046 & 0/99 & 22.29 & -1.54 \\
+Boundary / Allocation & Fixed & 0.946 & 0.953 & -0.007 & 22/99 & 22.80 & -0.05 \\
+Boundary / Allocation & Turnover & 1.028 & 1.035 & -0.007 & 22/99 & 24.76 & -0.05 \\
+\bottomrule
+\end{tabular}
+\medskip
+\textbf{(b) Cumulative return and downside risk}\par
+\begin{tabular}{llrrrrrr}
+\toprule
+Policy & Cost & Actual return (\%) & Mean shuffled (\%) & $\Delta$return (pp) & Sortino & ES5 (bp) & MDD (\%) \\
+\midrule
+Epistemic / Reweight & Fixed & 215.30 & 211.11 & +4.20 & 1.546 & -481.61 & -31.26 \\
+Epistemic / Reweight & Turnover & 250.31 & 245.04 & +5.28 & 1.688 & -479.70 & -31.19 \\
+Total / Both & Fixed & 169.27 & 191.66 & -22.39 & 1.410 & -456.82 & -31.01 \\
+Total / Both & Turnover & 200.41 & 224.13 & \textbf{-23.72} & 1.566 & -454.86 & -30.18 \\
+Boundary / Allocation & Fixed & 199.89 & 201.84 & -1.95 & 1.453 & -491.12 & -32.49 \\
+Boundary / Allocation & Turnover & 232.20 & 234.33 & -2.13 & 1.586 & -489.29 & -32.42 \\
+\bottomrule
+\end{tabular}
+\caption{Matched full-window score-reassignment performance over 1,566 H3 dates. (a) Phase-averaged Sharpe, actual mean H3 return and differences versus the mean of 99 reassignments. SR wins count reassigned paths with lower Sharpe and are not independent trials or a paired significance test. (b) Cumulative phase return, its matched difference, Sortino, ES5 and worst-phase drawdown. Return differences are percentage points; mean and ES5 use H3 basis points. Fixed denotes 6 bp per decision, Turnover denotes 3 bp per one-way target-weight change. Forecasts, K=15, constraints and covariance remain matched. The complete scope-specific absolute and difference values are retained in the machine-readable tables; compounded return and drawdown are not comparable on noncontiguous market states.}
+\label{tab:shuffle_sr_mean}\label{tab:shuffle_compounded_risk}
+\end{table*}
+

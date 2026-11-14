@@ -1,0 +1,597 @@
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Portfolio & Sharpe & Sortino & CE (bp) & ES5 (bp) & MDD (\%) & Cum. return (\%) \\
+\midrule
+Adaptive Risk-MVO & 0.765 & 1.157 & 13.34 & -508.7 & -34.7 & 137.8 \\
+Adaptive Top-10 & 0.925 & 1.424 & 19.01 & -565.1 & -33.1 & 226.8 \\
+Bear-Gated Reliability MVO & 0.990 & 1.498 & 19.64 & -520.6 & -32.0 & 237.9 \\
+Bear-Gated Reliability MVO (smoothed) & 0.942 & 1.415 & 18.07 & -512.4 & -33.1 & 207.3 \\
+Black-Litterman & 0.699 & 1.022 & 12.12 & -547.3 & -35.5 & 118.1 \\
+Confidence-Gated Anchored Reliability TC MVO & 0.883 & 1.305 & 14.99 & -463.2 & -34.8 & 150.1 \\
+Crash-Gated Reliability MVO & 0.985 & 1.490 & 19.41 & -517.0 & -32.0 & 233.8 \\
+Crash-Gated Reliability MVO (soft gate) & 0.995 & 1.507 & 19.76 & -520.8 & -32.0 & 241.3 \\
+Deep Adaptive Top-10 & 1.010 & 1.551 & 21.03 & -547.7 & -32.7 & 265.4 \\
+Deep Rank Top-10 & 0.992 & 1.521 & 20.64 & -552.0 & -31.9 & 261.9 \\
+Deep Robust MVO & 1.039 & 1.597 & \textbf{21.68} & -541.5 & -33.2 & 279.8 \\
+Drawdown-Guarded Deep Alpha MVO & 0.975 & 1.478 & 19.19 & -518.4 & -32.1 & 230.1 \\
+Dynamic-Cap MVO & \textbf{1.041} & 1.596 & 21.66 & -539.5 & -33.3 & 279.2 \\
+Equal Weight & 0.658 & 0.956 & 10.62 & -501.9 & -33.9 & 101.2 \\
+Final Extreme-Stress Memory MVO & 0.974 & 1.457 & 19.48 & -540.6 & -33.9 & 232.1 \\
+Full-Universe GMV (Recomputed) & 0.468 & 0.668 & 5.45 & -391.9 & -32.6 & 43.6 \\
+GMV & 0.666 & 0.975 & 10.98 & -521.3 & -36.1 & 103.7 \\
+GMV (historical candidate pool) & 0.851 & 1.291 & 14.02 & -443.5 & -33.6 & 136.2 \\
+GMV (historical full universe) & 0.467 & 0.667 & 5.44 & -391.9 & -32.6 & 43.6 \\
+HRP & 0.716 & 1.060 & 12.39 & -537.7 & -37.5 & 122.6 \\
+Historical VIX-only & 1.004 & 1.536 & 20.84 & -547.8 & -33.9 & 265.7 \\
+Historical standard MVO & 0.998 & 1.529 & 20.81 & -553.2 & -33.8 & 266.3 \\
+Inverse Volatility & 0.619 & 0.892 & 9.13 & -462.0 & -33.0 & 81.3 \\
+Minimum CVaR & 0.785 & 1.150 & 14.84 & -579.5 & -34.8 & 156.5 \\
+QQQ & 0.596 & 0.861 & 9.64 & -528.5 & -39.3 & 94.7 \\
+Rank Top-10 & 0.842 & 1.265 & 16.99 & -593.3 & -37.0 & 194.6 \\
+Rank-GMV & 0.666 & 0.975 & 10.98 & -521.3 & -36.1 & 103.7 \\
+Rank-MVO & 0.665 & 0.976 & 11.14 & -542.9 & -37.1 & 110.9 \\
+Return-Preserving Crash-Gated Alpha MVO & 0.999 & 1.511 & 19.71 & -513.7 & -31.3 & 237.6 \\
+Risk Parity / ERC & 0.799 & 1.197 & 14.90 & -554.7 & -35.5 & 157.6 \\
+SPY & 0.494 & 0.702 & 6.46 & -447.3 & -32.7 & 56.1 \\
+Standard Deep MVO & 0.998 & 1.529 & 20.81 & -553.2 & -33.8 & 266.3 \\
+VTI & 0.384 & 0.548 & 4.23 & -462.2 & -34.2 & 40.4 \\
+\bottomrule
+\end{tabular}
+\caption{All 33 frozen financial references: ALL, fixed 6-bp cost. Stocks use preserved historical weights, repriced on the official common H3 clock; ETFs use adjusted execution prices. N.C. denotes a noncontiguous state without an investable cumulative path.}
+\end{table*}
+
+
+
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Portfolio & Sharpe & Sortino & CE (bp) & ES5 (bp) & MDD (\%) & Cum. return (\%) \\
+\midrule
+Adaptive Risk-MVO & -1.182 & -0.260 & \textbf{-132.29} & -1151.5 & -29.1 & -7.8 \\
+Adaptive Top-10 & \textbf{-0.971} & -0.844 & -138.53 & -1213.6 & -29.8 & -8.0 \\
+Bear-Gated Reliability MVO & -2.012 & -2.470 & -187.27 & -1380.0 & -32.0 & -12.1 \\
+Bear-Gated Reliability MVO (smoothed) & -2.132 & -2.619 & -198.94 & -1346.7 & -33.1 & -12.9 \\
+Black-Litterman & -2.586 & -3.333 & -279.93 & -1530.2 & -35.5 & -18.2 \\
+Confidence-Gated Anchored Reliability TC MVO & -2.319 & -2.748 & -209.99 & -1381.8 & -34.8 & -13.6 \\
+Crash-Gated Reliability MVO & -2.037 & -2.489 & -188.27 & -1379.8 & -32.0 & -12.2 \\
+Crash-Gated Reliability MVO (soft gate) & -2.012 & -2.470 & -187.27 & -1380.0 & -32.0 & -12.1 \\
+Deep Adaptive Top-10 & -2.286 & -2.920 & -214.33 & -1368.5 & -32.7 & -14.1 \\
+Deep Rank Top-10 & -2.514 & -3.084 & -223.72 & -1353.7 & -31.9 & -14.7 \\
+Deep Robust MVO & -2.192 & -2.771 & -217.27 & -1472.0 & -33.2 & -14.1 \\
+Drawdown-Guarded Deep Alpha MVO & -2.283 & -2.683 & -205.45 & -1346.5 & -32.1 & -13.4 \\
+Dynamic-Cap MVO & -2.173 & -2.779 & -215.40 & -1464.6 & -33.3 & -14.0 \\
+Equal Weight & -2.263 & -2.796 & -204.06 & -1212.0 & -33.9 & -13.4 \\
+Final Extreme-Stress Memory MVO & -2.545 & -3.180 & -258.77 & -1421.4 & -33.9 & -16.8 \\
+Full-Universe GMV (Recomputed) & -3.104 & -3.674 & -231.70 & -1219.3 & -32.4 & -15.6 \\
+GMV & -2.637 & -3.282 & -262.64 & -1421.4 & -32.2 & -17.1 \\
+GMV (historical candidate pool) & -2.152 & -2.404 & -192.15 & -1294.6 & -33.4 & -12.4 \\
+GMV (historical full universe) & -3.106 & -3.677 & -231.82 & -1219.5 & -32.4 & -15.6 \\
+HRP & -2.707 & -3.418 & -278.20 & -1531.9 & -35.1 & -18.1 \\
+Historical VIX-only & -2.516 & -3.090 & -241.09 & -1472.0 & -33.9 & -15.7 \\
+Historical standard MVO & -2.468 & -3.025 & -238.83 & -1472.0 & -33.8 & -15.5 \\
+Inverse Volatility & -2.418 & -2.967 & -203.07 & -1194.1 & -33.0 & -13.5 \\
+Minimum CVaR & -2.178 & -2.819 & -256.70 & -1456.2 & -34.8 & -16.5 \\
+QQQ & -2.391 & -2.656 & -173.34 & -1046.9 & -29.2 & -11.7 \\
+Rank Top-10 & -2.524 & -3.300 & -287.95 & -1583.3 & -37.0 & -18.6 \\
+Rank-GMV & -2.637 & -3.282 & -262.64 & -1421.4 & -32.2 & -17.1 \\
+Rank-MVO & -2.662 & -3.286 & -259.11 & -1406.6 & -32.3 & -16.9 \\
+Return-Preserving Crash-Gated Alpha MVO & -2.082 & -2.487 & -185.11 & -1309.1 & -31.3 & -12.1 \\
+Risk Parity / ERC & -2.641 & -3.401 & -281.97 & -1526.8 & -35.5 & -18.4 \\
+SPY & -3.099 & -3.596 & -228.98 & -1151.8 & -32.7 & -15.4 \\
+Standard Deep MVO & -2.468 & -3.025 & -238.83 & -1472.0 & -33.8 & -15.5 \\
+VTI & -3.086 & -3.664 & -239.61 & -1217.2 & -34.2 & -16.0 \\
+\bottomrule
+\end{tabular}
+\caption{All 33 frozen financial references: COVID 20200220 20200324, fixed 6-bp cost. Stocks use preserved historical weights, repriced on the official common H3 clock; ETFs use adjusted execution prices. N.C. denotes a noncontiguous state without an investable cumulative path.}
+\end{table*}
+
+
+
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Portfolio & Sharpe & Sortino & CE (bp) & ES5 (bp) & MDD (\%) & Cum. return (\%) \\
+\midrule
+Adaptive Risk-MVO & 1.746 & 3.171 & 53.39 & -735.6 & N.C. & N.C. \\
+Adaptive Top-10 & 1.969 & 3.673 & 67.37 & -784.1 & N.C. & N.C. \\
+Bear-Gated Reliability MVO & 1.871 & 3.231 & 60.17 & -713.5 & N.C. & N.C. \\
+Bear-Gated Reliability MVO (smoothed) & 1.782 & 3.077 & 55.24 & -694.3 & N.C. & N.C. \\
+Black-Litterman & 1.394 & 2.261 & 42.95 & -857.4 & N.C. & N.C. \\
+Confidence-Gated Anchored Reliability TC MVO & 1.720 & 2.955 & 48.26 & -666.1 & N.C. & N.C. \\
+Crash-Gated Reliability MVO & 1.857 & 3.240 & 59.21 & -695.9 & N.C. & N.C. \\
+Crash-Gated Reliability MVO (soft gate) & 1.887 & 3.279 & 60.77 & -711.7 & N.C. & N.C. \\
+Deep Adaptive Top-10 & 1.888 & 3.277 & 65.09 & -772.1 & N.C. & N.C. \\
+Deep Rank Top-10 & 1.854 & 3.207 & 64.30 & -791.2 & N.C. & N.C. \\
+Deep Robust MVO & \textbf{2.005} & 3.528 & \textbf{69.97} & -784.8 & N.C. & N.C. \\
+Drawdown-Guarded Deep Alpha MVO & 1.832 & 3.277 & 57.46 & -732.5 & N.C. & N.C. \\
+Dynamic-Cap MVO & 2.004 & 3.515 & 69.28 & -775.6 & N.C. & N.C. \\
+Equal Weight & 1.591 & 2.748 & 44.29 & -676.6 & N.C. & N.C. \\
+Final Extreme-Stress Memory MVO & 1.746 & 2.896 & 57.47 & -804.4 & N.C. & N.C. \\
+Full-Universe GMV (Recomputed) & 1.310 & 2.179 & 30.04 & -644.0 & N.C. & N.C. \\
+GMV & 1.366 & 2.219 & 41.78 & -830.5 & N.C. & N.C. \\
+GMV (historical candidate pool) & 1.796 & 3.204 & 51.90 & -675.4 & N.C. & N.C. \\
+GMV (historical full universe) & 1.310 & 2.178 & 30.03 & -644.1 & N.C. & N.C. \\
+HRP & 1.450 & 2.410 & 45.20 & -821.5 & N.C. & N.C. \\
+Historical VIX-only & 1.867 & 3.233 & 64.69 & -810.1 & N.C. & N.C. \\
+Historical standard MVO & 1.842 & 3.177 & 64.35 & -819.5 & N.C. & N.C. \\
+Inverse Volatility & 1.558 & 2.700 & 40.69 & -642.3 & N.C. & N.C. \\
+Minimum CVaR & 1.369 & 2.130 & 43.78 & -907.4 & N.C. & N.C. \\
+QQQ & 1.653 & 2.807 & 45.66 & -650.1 & N.C. & N.C. \\
+Rank Top-10 & 1.620 & 2.696 & 55.20 & -895.9 & N.C. & N.C. \\
+Rank-GMV & 1.366 & 2.219 & 41.78 & -830.5 & N.C. & N.C. \\
+Rank-MVO & 1.398 & 2.264 & 43.20 & -851.0 & N.C. & N.C. \\
+Return-Preserving Crash-Gated Alpha MVO & 1.911 & 3.328 & 60.11 & -687.4 & N.C. & N.C. \\
+Risk Parity / ERC & 1.541 & 2.576 & 49.86 & -846.4 & N.C. & N.C. \\
+SPY & 1.419 & 2.373 & 35.57 & -636.2 & N.C. & N.C. \\
+Standard Deep MVO & 1.842 & 3.177 & 64.35 & -819.5 & N.C. & N.C. \\
+VTI & 1.355 & 2.303 & 34.37 & -648.4 & N.C. & N.C. \\
+\bottomrule
+\end{tabular}
+\caption{All 33 frozen financial references: HIGH VIX HIGH BURDEN, fixed 6-bp cost. Stocks use preserved historical weights, repriced on the official common H3 clock; ETFs use adjusted execution prices. N.C. denotes a noncontiguous state without an investable cumulative path.}
+\end{table*}
+
+
+
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Portfolio & Sharpe & Sortino & CE (bp) & ES5 (bp) & MDD (\%) & Cum. return (\%) \\
+\midrule
+Adaptive Risk-MVO & 0.064 & 0.103 & -3.00 & -610.9 & N.C. & N.C. \\
+Adaptive Top-10 & 0.206 & 0.325 & -0.64 & -633.2 & N.C. & N.C. \\
+Bear-Gated Reliability MVO & 0.432 & 0.747 & 4.85 & -491.9 & N.C. & N.C. \\
+Bear-Gated Reliability MVO (smoothed) & 0.271 & 0.501 & 0.47 & -508.2 & N.C. & N.C. \\
+Black-Litterman & 0.025 & 0.096 & -3.49 & -606.1 & N.C. & N.C. \\
+Confidence-Gated Anchored Reliability TC MVO & 0.450 & 0.846 & 4.71 & -460.4 & N.C. & N.C. \\
+Crash-Gated Reliability MVO & 0.435 & 0.751 & 5.09 & -488.7 & N.C. & N.C. \\
+Crash-Gated Reliability MVO (soft gate) & 0.425 & 0.732 & 4.58 & -495.9 & N.C. & N.C. \\
+Deep Adaptive Top-10 & \textbf{0.596} & 0.986 & \textbf{8.37} & -520.5 & N.C. & N.C. \\
+Deep Rank Top-10 & 0.441 & 0.774 & 4.51 & -524.7 & N.C. & N.C. \\
+Deep Robust MVO & 0.504 & 0.856 & 6.19 & -518.9 & N.C. & N.C. \\
+Drawdown-Guarded Deep Alpha MVO & 0.320 & 0.582 & 1.19 & -489.0 & N.C. & N.C. \\
+Dynamic-Cap MVO & 0.506 & 0.854 & 6.04 & -516.5 & N.C. & N.C. \\
+Equal Weight & -0.425 & -0.514 & -20.58 & -635.3 & N.C. & N.C. \\
+Final Extreme-Stress Memory MVO & 0.483 & 0.887 & 6.00 & -496.2 & N.C. & N.C. \\
+Full-Universe GMV (Recomputed) & -0.507 & -0.532 & -14.10 & -462.3 & N.C. & N.C. \\
+GMV & -0.028 & -0.011 & -5.07 & -601.9 & N.C. & N.C. \\
+GMV (historical candidate pool) & -0.320 & -0.264 & -11.63 & -458.6 & N.C. & N.C. \\
+GMV (historical full universe) & -0.508 & -0.533 & -14.12 & -462.3 & N.C. & N.C. \\
+HRP & 0.070 & 0.121 & -2.58 & -608.3 & N.C. & N.C. \\
+Historical VIX-only & 0.494 & 0.855 & 5.99 & -518.9 & N.C. & N.C. \\
+Historical standard MVO & 0.517 & 0.889 & 6.37 & -523.9 & N.C. & N.C. \\
+Inverse Volatility & -0.440 & -0.516 & -18.19 & -581.5 & N.C. & N.C. \\
+Minimum CVaR & 0.061 & 0.099 & -2.95 & -659.4 & N.C. & N.C. \\
+QQQ & -0.611 & -0.784 & -30.51 & -737.0 & N.C. & N.C. \\
+Rank Top-10 & 0.158 & 0.261 & -1.95 & -631.1 & N.C. & N.C. \\
+Rank-GMV & -0.028 & -0.011 & -5.07 & -601.9 & N.C. & N.C. \\
+Rank-MVO & -0.062 & -0.048 & -6.23 & -608.2 & N.C. & N.C. \\
+Return-Preserving Crash-Gated Alpha MVO & 0.433 & 0.738 & 4.51 & -484.9 & N.C. & N.C. \\
+Risk Parity / ERC & 0.110 & 0.177 & -2.57 & -617.2 & N.C. & N.C. \\
+SPY & -0.655 & -0.792 & -23.09 & -572.8 & N.C. & N.C. \\
+Standard Deep MVO & 0.517 & 0.889 & 6.37 & -523.9 & N.C. & N.C. \\
+VTI & -0.672 & -0.802 & -24.31 & -594.3 & N.C. & N.C. \\
+\bottomrule
+\end{tabular}
+\caption{All 33 frozen financial references: HIGH VIX LOW BURDEN, fixed 6-bp cost. Stocks use preserved historical weights, repriced on the official common H3 clock; ETFs use adjusted execution prices. N.C. denotes a noncontiguous state without an investable cumulative path.}
+\end{table*}
+
+
+
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Portfolio & Sharpe & Sortino & CE (bp) & ES5 (bp) & MDD (\%) & Cum. return (\%) \\
+\midrule
+Adaptive Risk-MVO & 0.081 & 0.105 & -2.21 & -502.8 & N.C. & N.C. \\
+Adaptive Top-10 & 0.429 & 0.598 & 5.21 & -572.5 & N.C. & N.C. \\
+Bear-Gated Reliability MVO & 0.779 & 1.078 & 14.29 & -547.6 & N.C. & N.C. \\
+Bear-Gated Reliability MVO (smoothed) & 0.723 & 0.994 & 12.69 & -538.8 & N.C. & N.C. \\
+Black-Litterman & 0.114 & 0.155 & -1.82 & -505.9 & N.C. & N.C. \\
+Confidence-Gated Anchored Reliability TC MVO & 0.726 & 1.001 & 10.71 & -462.0 & N.C. & N.C. \\
+Crash-Gated Reliability MVO & 0.776 & 1.073 & 14.18 & -546.8 & N.C. & N.C. \\
+Crash-Gated Reliability MVO (soft gate) & 0.786 & 1.090 & 14.48 & -548.2 & N.C. & N.C. \\
+Deep Adaptive Top-10 & 0.809 & 1.130 & 15.37 & -556.8 & N.C. & N.C. \\
+Deep Rank Top-10 & 0.809 & 1.130 & 15.37 & -556.8 & N.C. & N.C. \\
+Deep Robust MVO & 0.814 & 1.134 & 15.46 & -556.0 & N.C. & N.C. \\
+Drawdown-Guarded Deep Alpha MVO & 0.789 & 1.090 & 14.47 & -543.3 & N.C. & N.C. \\
+Dynamic-Cap MVO & \textbf{0.817} & 1.138 & \textbf{15.53} & -555.4 & N.C. & N.C. \\
+Equal Weight & 0.509 & 0.684 & 6.66 & -476.8 & N.C. & N.C. \\
+Final Extreme-Stress Memory MVO & 0.807 & 1.124 & 15.03 & -547.0 & N.C. & N.C. \\
+Full-Universe GMV (Recomputed) & -0.079 & -0.096 & -3.12 & -352.8 & N.C. & N.C. \\
+GMV & 0.037 & 0.048 & -2.89 & -472.2 & N.C. & N.C. \\
+GMV (historical candidate pool) & 0.480 & 0.662 & 6.20 & -420.2 & N.C. & N.C. \\
+GMV (historical full universe) & -0.079 & -0.096 & -3.12 & -352.8 & N.C. & N.C. \\
+HRP & 0.121 & 0.161 & -1.41 & -501.3 & N.C. & N.C. \\
+Historical VIX-only & 0.814 & 1.134 & 15.46 & -556.3 & N.C. & N.C. \\
+Historical standard MVO & 0.813 & 1.132 & 15.43 & -556.6 & N.C. & N.C. \\
+Inverse Volatility & 0.400 & 0.528 & 4.28 & -432.0 & N.C. & N.C. \\
+Minimum CVaR & 0.301 & 0.402 & 2.11 & -550.1 & N.C. & N.C. \\
+QQQ & 0.422 & 0.585 & 4.54 & -509.4 & N.C. & N.C. \\
+Rank Top-10 & 0.430 & 0.599 & 5.23 & -572.5 & N.C. & N.C. \\
+Rank-GMV & 0.037 & 0.048 & -2.89 & -472.2 & N.C. & N.C. \\
+Rank-MVO & 0.055 & 0.070 & -2.77 & -501.6 & N.C. & N.C. \\
+Return-Preserving Crash-Gated Alpha MVO & 0.792 & 1.101 & 14.65 & -548.0 & N.C. & N.C. \\
+Risk Parity / ERC & 0.338 & 0.466 & 3.14 & -515.7 & N.C. & N.C. \\
+SPY & 0.310 & 0.411 & 2.53 & -405.7 & N.C. & N.C. \\
+Standard Deep MVO & 0.813 & 1.132 & 15.43 & -556.6 & N.C. & N.C. \\
+VTI & 0.193 & 0.255 & 0.39 & -419.5 & N.C. & N.C. \\
+\bottomrule
+\end{tabular}
+\caption{All 33 frozen financial references: LOW VIX HIGH BURDEN, fixed 6-bp cost. Stocks use preserved historical weights, repriced on the official common H3 clock; ETFs use adjusted execution prices. N.C. denotes a noncontiguous state without an investable cumulative path.}
+\end{table*}
+
+
+
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Portfolio & Sharpe & Sortino & CE (bp) & ES5 (bp) & MDD (\%) & Cum. return (\%) \\
+\midrule
+Adaptive Risk-MVO & 1.029 & 1.541 & 13.37 & -359.9 & N.C. & N.C. \\
+Adaptive Top-10 & 1.025 & 1.540 & 15.09 & -396.5 & N.C. & N.C. \\
+Bear-Gated Reliability MVO & 0.918 & 1.403 & 12.84 & -374.7 & N.C. & N.C. \\
+Bear-Gated Reliability MVO (smoothed) & 0.934 & 1.430 & 12.90 & -372.6 & N.C. & N.C. \\
+Black-Litterman & 1.107 & 1.650 & 14.30 & -359.5 & N.C. & N.C. \\
+Confidence-Gated Anchored Reliability TC MVO & 0.792 & 1.181 & 9.34 & -338.1 & N.C. & N.C. \\
+Crash-Gated Reliability MVO & 0.911 & 1.388 & 12.72 & -374.4 & N.C. & N.C. \\
+Crash-Gated Reliability MVO (soft gate) & 0.917 & 1.401 & 12.82 & -375.0 & N.C. & N.C. \\
+Deep Adaptive Top-10 & 0.917 & 1.409 & 12.90 & -382.5 & N.C. & N.C. \\
+Deep Rank Top-10 & 0.917 & 1.409 & 12.90 & -382.5 & N.C. & N.C. \\
+Deep Robust MVO & 0.917 & 1.408 & 12.89 & -378.4 & N.C. & N.C. \\
+Drawdown-Guarded Deep Alpha MVO & 0.944 & 1.448 & 13.26 & -371.2 & N.C. & N.C. \\
+Dynamic-Cap MVO & 0.922 & 1.415 & 12.99 & -378.4 & N.C. & N.C. \\
+Equal Weight & 0.636 & 0.930 & 7.29 & -374.7 & N.C. & N.C. \\
+Final Extreme-Stress Memory MVO & 0.917 & 1.399 & 12.81 & -374.9 & N.C. & N.C. \\
+Full-Universe GMV (Recomputed) & 0.780 & 1.169 & 7.32 & -263.7 & N.C. & N.C. \\
+GMV & 1.078 & 1.628 & 13.13 & -339.5 & N.C. & N.C. \\
+GMV (historical candidate pool) & 1.011 & 1.510 & 11.27 & -296.6 & N.C. & N.C. \\
+GMV (historical full universe) & 0.781 & 1.170 & 7.33 & -263.7 & N.C. & N.C. \\
+HRP & 1.078 & 1.627 & 13.34 & -344.6 & N.C. & N.C. \\
+Historical VIX-only & 0.919 & 1.412 & 12.94 & -378.4 & N.C. & N.C. \\
+Historical standard MVO & 0.920 & 1.412 & 12.96 & -378.4 & N.C. & N.C. \\
+Inverse Volatility & 0.632 & 0.916 & 6.58 & -338.8 & N.C. & N.C. \\
+Minimum CVaR & \textbf{1.215} & 1.939 & \textbf{17.38} & -369.4 & N.C. & N.C. \\
+QQQ & 0.630 & 0.952 & 7.91 & -412.2 & N.C. & N.C. \\
+Rank Top-10 & 1.025 & 1.540 & 15.09 & -396.5 & N.C. & N.C. \\
+Rank-GMV & 1.078 & 1.628 & 13.13 & -339.5 & N.C. & N.C. \\
+Rank-MVO & 1.013 & 1.522 & 13.04 & -358.7 & N.C. & N.C. \\
+Return-Preserving Crash-Gated Alpha MVO & 0.916 & 1.395 & 12.81 & -374.9 & N.C. & N.C. \\
+Risk Parity / ERC & 1.065 & 1.605 & 13.97 & -361.1 & N.C. & N.C. \\
+SPY & 0.516 & 0.756 & 4.65 & -328.8 & N.C. & N.C. \\
+Standard Deep MVO & 0.920 & 1.412 & 12.96 & -378.4 & N.C. & N.C. \\
+VTI & 0.310 & 0.474 & 1.83 & -335.3 & N.C. & N.C. \\
+\bottomrule
+\end{tabular}
+\caption{All 33 frozen financial references: LOW VIX LOW BURDEN, fixed 6-bp cost. Stocks use preserved historical weights, repriced on the official common H3 clock; ETFs use adjusted execution prices. N.C. denotes a noncontiguous state without an investable cumulative path.}
+\end{table*}
+
+
+
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Portfolio & Sharpe & Sortino & CE (bp) & ES5 (bp) & MDD (\%) & Cum. return (\%) \\
+\midrule
+Adaptive Risk-MVO & 1.082 & 1.706 & 14.47 & -250.2 & -7.7 & 6.7 \\
+Adaptive Top-10 & 1.420 & 2.440 & 21.47 & -286.4 & -9.4 & 10.0 \\
+Bear-Gated Reliability MVO & 1.321 & 2.354 & 21.40 & -333.9 & -10.5 & 10.0 \\
+Bear-Gated Reliability MVO (smoothed) & 1.296 & 2.255 & 20.25 & -329.9 & -9.9 & 9.4 \\
+Black-Litterman & 1.418 & 2.294 & 19.09 & -247.0 & -7.4 & 8.7 \\
+Confidence-Gated Anchored Reliability TC MVO & 0.509 & 0.772 & 6.32 & -332.6 & -9.0 & 3.1 \\
+Crash-Gated Reliability MVO & 1.321 & 2.354 & 21.40 & -333.9 & -10.5 & 10.0 \\
+Crash-Gated Reliability MVO (soft gate) & 1.321 & 2.354 & 21.40 & -333.9 & -10.5 & 10.0 \\
+Deep Adaptive Top-10 & 1.405 & 2.536 & \textbf{23.03} & -332.5 & -10.7 & 10.8 \\
+Deep Rank Top-10 & 1.405 & 2.536 & \textbf{23.03} & -332.5 & -10.7 & 10.8 \\
+Deep Robust MVO & 1.376 & 2.497 & 22.65 & -333.5 & -10.6 & 10.7 \\
+Drawdown-Guarded Deep Alpha MVO & 1.335 & 2.399 & 21.74 & -334.4 & -10.6 & 10.2 \\
+Dynamic-Cap MVO & 1.400 & 2.532 & 22.99 & -333.5 & -10.6 & 10.8 \\
+Equal Weight & 1.279 & 2.167 & 17.47 & -289.2 & -9.6 & 8.1 \\
+Final Extreme-Stress Memory MVO & 1.330 & 2.356 & 21.33 & -334.1 & -10.9 & 10.0 \\
+Full-Universe GMV (Recomputed) & -0.088 & 0.040 & -0.98 & -248.2 & -8.7 & -0.1 \\
+GMV & 0.989 & 1.530 & 12.62 & -247.2 & -7.4 & 5.8 \\
+GMV (historical candidate pool) & 1.015 & 1.483 & 11.61 & -290.6 & -6.8 & 5.2 \\
+GMV (historical full universe) & -0.091 & 0.035 & -1.01 & -248.4 & -8.7 & -0.1 \\
+HRP & 1.070 & 1.700 & 14.51 & -254.6 & -7.8 & 6.7 \\
+Historical VIX-only & 1.376 & 2.497 & 22.65 & -333.5 & -10.6 & 10.7 \\
+Historical standard MVO & 1.382 & 2.506 & 22.76 & -333.5 & -10.6 & 10.7 \\
+Inverse Volatility & 1.006 & 1.689 & 12.57 & -280.8 & -9.5 & 5.8 \\
+Minimum CVaR & 1.279 & 1.930 & 16.08 & -269.1 & -8.1 & 7.3 \\
+QQQ & 1.098 & 1.942 & 14.52 & -323.8 & -11.2 & 6.8 \\
+Rank Top-10 & \textbf{1.453} & 2.525 & 22.24 & -286.4 & -9.3 & 10.4 \\
+Rank-GMV & 0.989 & 1.530 & 12.62 & -247.2 & -7.4 & 5.8 \\
+Rank-MVO & 1.131 & 1.811 & 15.28 & -248.7 & -8.0 & 7.1 \\
+Return-Preserving Crash-Gated Alpha MVO & 1.328 & 2.365 & 21.51 & -333.9 & -10.4 & 10.1 \\
+Risk Parity / ERC & 1.306 & 2.172 & 18.34 & -265.7 & -8.5 & 8.5 \\
+SPY & 0.798 & 1.348 & 8.97 & -281.7 & -9.3 & 4.2 \\
+Standard Deep MVO & 1.382 & 2.506 & 22.76 & -333.5 & -10.6 & 10.7 \\
+VTI & 0.639 & 1.089 & 7.11 & -285.8 & -9.4 & 3.4 \\
+\bottomrule
+\end{tabular}
+\caption{All 33 frozen financial references: YEAR 2019, fixed 6-bp cost. Stocks use preserved historical weights, repriced on the official common H3 clock; ETFs use adjusted execution prices. N.C. denotes a noncontiguous state without an investable cumulative path.}
+\end{table*}
+
+
+
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Portfolio & Sharpe & Sortino & CE (bp) & ES5 (bp) & MDD (\%) & Cum. return (\%) \\
+\midrule
+Adaptive Risk-MVO & 1.394 & 2.684 & 36.43 & -678.3 & -29.1 & 43.7 \\
+Adaptive Top-10 & \textbf{1.444} & 2.685 & \textbf{41.41} & -734.3 & -29.8 & 50.0 \\
+Bear-Gated Reliability MVO & 1.345 & 2.442 & 33.62 & -663.8 & -32.0 & 40.7 \\
+Bear-Gated Reliability MVO (smoothed) & 1.228 & 2.149 & 29.62 & -674.7 & -33.1 & 35.2 \\
+Black-Litterman & 0.916 & 1.467 & 22.01 & -817.9 & -35.5 & 27.0 \\
+Confidence-Gated Anchored Reliability TC MVO & 1.229 & 2.084 & 28.53 & -674.6 & -34.8 & 33.6 \\
+Crash-Gated Reliability MVO & 1.341 & 2.450 & 33.51 & -664.0 & -32.0 & 40.8 \\
+Crash-Gated Reliability MVO (soft gate) & 1.357 & 2.465 & 33.97 & -663.8 & -32.0 & 41.1 \\
+Deep Adaptive Top-10 & 1.381 & 2.443 & 36.32 & -695.2 & -32.7 & 43.3 \\
+Deep Rank Top-10 & 1.278 & 2.331 & 32.62 & -696.7 & -31.9 & 40.4 \\
+Deep Robust MVO & 1.337 & 2.389 & 35.12 & -713.9 & -33.2 & 42.7 \\
+Drawdown-Guarded Deep Alpha MVO & 1.210 & 2.273 & 29.72 & -673.5 & -32.1 & 36.2 \\
+Dynamic-Cap MVO & 1.361 & 2.430 & 35.85 & -698.5 & -33.3 & 43.3 \\
+Equal Weight & 0.690 & 1.134 & 12.55 & -715.6 & -33.9 & 16.2 \\
+Final Extreme-Stress Memory MVO & 1.158 & 1.991 & 29.72 & -770.1 & -33.9 & 36.0 \\
+Full-Universe GMV (Recomputed) & 0.387 & 0.647 & 3.80 & -678.6 & -32.6 & 7.1 \\
+GMV & 0.907 & 1.452 & 21.57 & -793.1 & -32.3 & 26.1 \\
+GMV (historical candidate pool) & 0.956 & 1.689 & 20.96 & -673.3 & -33.6 & 25.2 \\
+GMV (historical full universe) & 0.386 & 0.646 & 3.78 & -678.7 & -32.6 & 7.0 \\
+HRP & 0.967 & 1.565 & 24.02 & -795.4 & -35.1 & 29.1 \\
+Historical VIX-only & 1.210 & 2.121 & 31.33 & -737.0 & -33.9 & 38.9 \\
+Historical standard MVO & 1.218 & 2.151 & 31.88 & -739.6 & -33.8 & 39.8 \\
+Inverse Volatility & 0.622 & 1.031 & 10.35 & -686.4 & -33.0 & 13.7 \\
+Minimum CVaR & 0.898 & 1.418 & 20.94 & -836.0 & -34.8 & 25.9 \\
+QQQ & 1.106 & 1.670 & 25.25 & -686.2 & -29.2 & 28.3 \\
+Rank Top-10 & 1.056 & 1.719 & 28.16 & -833.4 & -37.0 & 34.5 \\
+Rank-GMV & 0.907 & 1.452 & 21.57 & -793.1 & -32.3 & 26.1 \\
+Rank-MVO & 1.012 & 1.660 & 25.03 & -782.8 & -32.3 & 30.6 \\
+Return-Preserving Crash-Gated Alpha MVO & 1.332 & 2.443 & 32.63 & -642.3 & -31.3 & 39.1 \\
+Risk Parity / ERC & 1.006 & 1.629 & 25.74 & -810.7 & -35.5 & 31.1 \\
+SPY & 0.369 & 0.616 & 3.61 & -678.4 & -32.7 & 7.3 \\
+Standard Deep MVO & 1.218 & 2.151 & 31.88 & -739.6 & -33.8 & 39.8 \\
+VTI & 0.421 & 0.725 & 4.65 & -686.1 & -34.2 & 8.6 \\
+\bottomrule
+\end{tabular}
+\caption{All 33 frozen financial references: YEAR 2020, fixed 6-bp cost. Stocks use preserved historical weights, repriced on the official common H3 clock; ETFs use adjusted execution prices. N.C. denotes a noncontiguous state without an investable cumulative path.}
+\end{table*}
+
+
+
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Portfolio & Sharpe & Sortino & CE (bp) & ES5 (bp) & MDD (\%) & Cum. return (\%) \\
+\midrule
+Adaptive Risk-MVO & 1.069 & 1.757 & 16.44 & -477.8 & -25.5 & 17.7 \\
+Adaptive Top-10 & 0.839 & 1.264 & 13.34 & -459.5 & -20.9 & 13.9 \\
+Bear-Gated Reliability MVO & 1.324 & 2.108 & 24.63 & -444.7 & -14.5 & 24.3 \\
+Bear-Gated Reliability MVO (smoothed) & 1.352 & 2.175 & 24.74 & -427.9 & -14.2 & 24.3 \\
+Black-Litterman & 1.003 & 1.524 & 15.15 & -414.2 & -20.1 & 15.0 \\
+Confidence-Gated Anchored Reliability TC MVO & 1.561 & 2.472 & 24.42 & -342.1 & -11.1 & 23.2 \\
+Crash-Gated Reliability MVO & 1.322 & 2.105 & 24.52 & -442.6 & -14.2 & 24.2 \\
+Crash-Gated Reliability MVO (soft gate) & 1.324 & 2.109 & 24.64 & -444.7 & -14.5 & 24.3 \\
+Deep Adaptive Top-10 & 1.173 & 1.856 & 21.82 & -451.7 & -15.9 & 21.6 \\
+Deep Rank Top-10 & 1.177 & 1.875 & 22.11 & -460.1 & -15.8 & 22.0 \\
+Deep Robust MVO & 1.272 & 2.027 & 23.89 & -452.1 & -14.8 & 23.6 \\
+Drawdown-Guarded Deep Alpha MVO & 1.302 & 2.091 & 23.66 & -437.3 & -15.6 & 23.3 \\
+Dynamic-Cap MVO & 1.278 & 2.039 & 23.99 & -454.5 & -15.5 & 23.7 \\
+Equal Weight & 1.442 & 2.392 & 20.94 & -324.1 & -9.1 & 19.7 \\
+Final Extreme-Stress Memory MVO & 1.311 & 2.059 & 24.24 & -446.2 & -14.8 & 23.8 \\
+Full-Universe GMV (Recomputed) & 1.250 & 1.971 & 14.21 & -272.7 & -10.6 & 12.8 \\
+GMV & 1.195 & 1.959 & 17.39 & -361.1 & -16.9 & 16.9 \\
+GMV (historical candidate pool) & \textbf{1.870} & 3.322 & \textbf{27.09} & -302.6 & -12.8 & 25.8 \\
+GMV (historical full universe) & 1.249 & 1.969 & 14.20 & -272.7 & -10.6 & 12.7 \\
+HRP & 1.104 & 1.728 & 16.38 & -382.4 & -18.1 & 16.1 \\
+Historical VIX-only & 1.248 & 1.979 & 23.38 & -461.4 & -16.0 & 23.1 \\
+Historical standard MVO & 1.248 & 1.983 & 23.45 & -462.5 & -16.1 & 23.2 \\
+Inverse Volatility & 1.615 & 2.719 & 21.32 & -294.0 & -8.0 & 19.7 \\
+Minimum CVaR & 1.100 & 1.740 & 18.76 & -441.3 & -20.2 & 19.1 \\
+QQQ & 1.194 & 1.839 & 19.41 & -374.5 & -12.4 & 18.6 \\
+Rank Top-10 & 0.838 & 1.251 & 13.28 & -459.5 & -20.2 & 13.7 \\
+Rank-GMV & 1.195 & 1.959 & 17.39 & -361.1 & -16.9 & 16.9 \\
+Rank-MVO & 1.020 & 1.691 & 15.37 & -476.5 & -25.2 & 16.8 \\
+Return-Preserving Crash-Gated Alpha MVO & 1.331 & 2.117 & 24.70 & -443.7 & -14.8 & 24.3 \\
+Risk Parity / ERC & 0.990 & 1.532 & 15.12 & -408.6 & -19.0 & 15.2 \\
+SPY & 1.789 & 2.988 & 21.96 & -269.4 & -6.0 & 20.1 \\
+Standard Deep MVO & 1.248 & 1.983 & 23.45 & -462.5 & -16.1 & 23.2 \\
+VTI & 1.233 & 2.000 & 15.50 & -281.3 & -6.2 & 14.2 \\
+\bottomrule
+\end{tabular}
+\caption{All 33 frozen financial references: YEAR 2021, fixed 6-bp cost. Stocks use preserved historical weights, repriced on the official common H3 clock; ETFs use adjusted execution prices. N.C. denotes a noncontiguous state without an investable cumulative path.}
+\end{table*}
+
+
+
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Portfolio & Sharpe & Sortino & CE (bp) & ES5 (bp) & MDD (\%) & Cum. return (\%) \\
+\midrule
+Adaptive Risk-MVO & -0.424 & -0.580 & -21.29 & -607.6 & -34.6 & -13.0 \\
+Adaptive Top-10 & -0.347 & -0.483 & -25.41 & -715.6 & -33.1 & -14.5 \\
+Bear-Gated Reliability MVO & -0.477 & -0.652 & -25.11 & -624.4 & -28.7 & -15.5 \\
+Bear-Gated Reliability MVO (smoothed) & -0.626 & -0.842 & -28.67 & -603.6 & -30.1 & -18.1 \\
+Black-Litterman & -0.340 & -0.469 & -21.10 & -646.5 & -34.6 & -12.3 \\
+Confidence-Gated Anchored Reliability TC MVO & -0.671 & -0.879 & -24.21 & -523.6 & -31.6 & -15.9 \\
+Crash-Gated Reliability MVO & -0.503 & -0.684 & -25.31 & -608.2 & -29.3 & -15.7 \\
+Crash-Gated Reliability MVO (soft gate) & -0.461 & -0.633 & -24.73 & -626.3 & -28.9 & -15.2 \\
+Deep Adaptive Top-10 & -0.355 & -0.482 & -25.12 & -697.6 & -30.5 & -14.3 \\
+Deep Rank Top-10 & -0.333 & -0.450 & -24.82 & -716.1 & -29.8 & -14.0 \\
+Deep Robust MVO & -0.263 & -0.360 & -20.24 & -672.7 & -26.4 & -11.3 \\
+Drawdown-Guarded Deep Alpha MVO & -0.453 & -0.611 & -24.01 & -616.4 & -30.3 & -14.6 \\
+Dynamic-Cap MVO & -0.301 & -0.411 & -21.39 & -674.8 & -26.8 & -12.2 \\
+Equal Weight & -0.773 & -1.040 & -34.34 & -624.6 & -33.1 & -21.8 \\
+Final Extreme-Stress Memory MVO & -0.407 & -0.554 & -22.71 & -625.5 & -28.5 & -13.7 \\
+Full-Universe GMV (Recomputed) & \textbf{-0.167} & -0.215 & \textbf{-7.25} & -407.4 & -21.0 & -4.3 \\
+GMV & -0.373 & -0.509 & -20.32 & -617.7 & -36.1 & -12.2 \\
+GMV (historical candidate pool) & -0.389 & -0.535 & -16.67 & -512.6 & -26.5 & -10.5 \\
+GMV (historical full universe) & \textbf{-0.167} & -0.215 & \textbf{-7.25} & -407.4 & -21.0 & -4.3 \\
+HRP & -0.435 & -0.587 & -23.83 & -649.3 & -37.5 & -14.2 \\
+Historical VIX-only & -0.295 & -0.404 & -21.60 & -677.3 & -27.2 & -12.2 \\
+Historical standard MVO & -0.303 & -0.413 & -22.71 & -691.3 & -27.8 & -12.7 \\
+Inverse Volatility & -0.765 & -1.020 & -29.17 & -559.2 & -30.7 & -19.0 \\
+Minimum CVaR & -0.456 & -0.619 & -26.58 & -731.4 & -34.2 & -16.1 \\
+QQQ & -1.110 & -1.464 & -50.46 & -663.2 & -37.4 & -31.0 \\
+Rank Top-10 & -0.340 & -0.470 & -25.93 & -725.9 & -35.8 & -14.6 \\
+Rank-GMV & -0.373 & -0.509 & -20.32 & -617.7 & -36.1 & -12.2 \\
+Rank-MVO & -0.455 & -0.618 & -23.33 & -630.5 & -37.1 & -14.2 \\
+Return-Preserving Crash-Gated Alpha MVO & -0.452 & -0.621 & -24.12 & -612.3 & -28.0 & -14.8 \\
+Risk Parity / ERC & -0.300 & -0.408 & -21.21 & -670.9 & -35.3 & -12.0 \\
+SPY & -0.827 & -1.084 & -28.75 & -533.0 & -29.3 & -19.0 \\
+Standard Deep MVO & -0.303 & -0.413 & -22.71 & -691.3 & -27.8 & -12.7 \\
+VTI & -0.935 & -1.218 & -32.99 & -553.5 & -31.1 & -21.6 \\
+\bottomrule
+\end{tabular}
+\caption{All 33 frozen financial references: YEAR 2022, fixed 6-bp cost. Stocks use preserved historical weights, repriced on the official common H3 clock; ETFs use adjusted execution prices. N.C. denotes a noncontiguous state without an investable cumulative path.}
+\end{table*}
+
+
+
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Portfolio & Sharpe & Sortino & CE (bp) & ES5 (bp) & MDD (\%) & Cum. return (\%) \\
+\midrule
+Adaptive Risk-MVO & 1.714 & 2.993 & 25.04 & -260.0 & -8.5 & 23.9 \\
+Adaptive Top-10 & \textbf{2.594} & 5.139 & \textbf{45.84} & -273.9 & -9.7 & 46.9 \\
+Bear-Gated Reliability MVO & 2.191 & 3.713 & 39.86 & -328.1 & -10.1 & 39.9 \\
+Bear-Gated Reliability MVO (smoothed) & 2.196 & 3.702 & 39.05 & -327.3 & -10.2 & 38.9 \\
+Black-Litterman & 1.904 & 3.372 & 27.48 & -259.9 & -8.5 & 26.3 \\
+Confidence-Gated Anchored Reliability TC MVO & 1.774 & 2.914 & 27.38 & -304.6 & -9.0 & 26.0 \\
+Crash-Gated Reliability MVO & 2.181 & 3.693 & 39.63 & -328.1 & -10.1 & 39.6 \\
+Crash-Gated Reliability MVO (soft gate) & 2.192 & 3.716 & 39.89 & -328.1 & -10.1 & 39.9 \\
+Deep Adaptive Top-10 & 2.151 & 3.639 & 40.29 & -330.8 & -11.4 & 40.5 \\
+Deep Rank Top-10 & 2.151 & 3.639 & 40.28 & -330.8 & -11.4 & 40.5 \\
+Deep Robust MVO & 2.187 & 3.701 & 40.52 & -333.4 & -10.2 & 40.7 \\
+Drawdown-Guarded Deep Alpha MVO & 2.186 & 3.689 & 39.76 & -328.9 & -10.1 & 39.8 \\
+Dynamic-Cap MVO & 2.187 & 3.701 & 40.51 & -333.4 & -10.2 & 40.7 \\
+Equal Weight & 2.051 & 3.477 & 32.76 & -288.4 & -10.4 & 31.7 \\
+Final Extreme-Stress Memory MVO & 2.199 & 3.725 & 40.14 & -328.4 & -10.2 & 40.2 \\
+Full-Universe GMV (Recomputed) & 0.388 & 0.551 & 3.46 & -246.8 & -8.9 & 3.3 \\
+GMV & 1.744 & 3.102 & 24.26 & -248.4 & -8.5 & 23.1 \\
+GMV (historical candidate pool) & 1.300 & 2.102 & 17.14 & -279.0 & -9.7 & 15.7 \\
+GMV (historical full universe) & 0.388 & 0.551 & 3.46 & -246.8 & -8.9 & 3.3 \\
+HRP & 2.116 & 3.845 & 30.80 & -244.8 & -8.7 & 29.6 \\
+Historical VIX-only & 2.187 & 3.701 & 40.52 & -333.4 & -10.2 & 40.7 \\
+Historical standard MVO & 2.187 & 3.701 & 40.52 & -333.4 & -10.2 & 40.7 \\
+Inverse Volatility & 1.781 & 2.894 & 24.71 & -264.1 & -10.0 & 23.1 \\
+Minimum CVaR & 2.421 & 4.717 & 42.24 & -288.9 & -10.0 & 43.1 \\
+QQQ & 2.302 & 4.288 & 43.48 & -309.0 & -11.8 & 44.1 \\
+Rank Top-10 & \textbf{2.594} & 5.139 & \textbf{45.84} & -273.9 & -9.7 & 46.9 \\
+Rank-GMV & 1.744 & 3.102 & 24.26 & -248.4 & -8.5 & 23.1 \\
+Rank-MVO & 1.713 & 2.991 & 25.03 & -260.0 & -8.5 & 23.9 \\
+Return-Preserving Crash-Gated Alpha MVO & 2.186 & 3.697 & 39.85 & -329.0 & -10.1 & 39.9 \\
+Risk Parity / ERC & 2.376 & 4.494 & 37.23 & -251.7 & -8.7 & 36.7 \\
+SPY & 1.479 & 2.351 & 20.28 & -279.1 & -10.7 & 18.7 \\
+Standard Deep MVO & 2.187 & 3.701 & 40.52 & -333.4 & -10.2 & 40.7 \\
+VTI & 1.430 & 2.261 & 20.32 & -290.9 & -11.2 & 18.9 \\
+\bottomrule
+\end{tabular}
+\caption{All 33 frozen financial references: YEAR 2023, fixed 6-bp cost. Stocks use preserved historical weights, repriced on the official common H3 clock; ETFs use adjusted execution prices. N.C. denotes a noncontiguous state without an investable cumulative path.}
+\end{table*}
+
+
+
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Portfolio & Sharpe & Sortino & CE (bp) & ES5 (bp) & MDD (\%) & Cum. return (\%) \\
+\midrule
+Adaptive Risk-MVO & 1.215 & 1.881 & 18.76 & -360.3 & -15.3 & 17.6 \\
+Adaptive Top-10 & 1.051 & 1.599 & 19.26 & -442.6 & -15.9 & 18.6 \\
+Bear-Gated Reliability MVO & 1.125 & 1.717 & 17.99 & -360.6 & -12.4 & 16.6 \\
+Bear-Gated Reliability MVO (smoothed) & 1.121 & 1.717 & 17.55 & -353.3 & -12.2 & 16.2 \\
+Black-Litterman & 1.127 & 1.616 & 17.98 & -391.0 & -14.0 & 16.7 \\
+Confidence-Gated Anchored Reliability TC MVO & 1.475 & 2.337 & 20.65 & -287.6 & -8.3 & 18.7 \\
+Crash-Gated Reliability MVO & 1.124 & 1.713 & 17.96 & -360.6 & -12.4 & 16.6 \\
+Crash-Gated Reliability MVO (soft gate) & 1.125 & 1.717 & 17.99 & -360.6 & -12.4 & 16.6 \\
+Deep Adaptive Top-10 & 1.225 & 1.902 & 20.40 & -371.7 & -12.1 & 19.0 \\
+Deep Rank Top-10 & 1.253 & 1.957 & \textbf{21.00} & -371.7 & -12.1 & 19.6 \\
+Deep Robust MVO & 1.144 & 1.759 & 18.86 & -371.1 & -12.1 & 17.5 \\
+Drawdown-Guarded Deep Alpha MVO & 1.125 & 1.718 & 18.05 & -361.4 & -12.4 & 16.7 \\
+Dynamic-Cap MVO & 1.142 & 1.755 & 18.82 & -371.1 & -12.1 & 17.5 \\
+Equal Weight & 0.870 & 1.251 & 12.29 & -343.9 & -11.3 & 11.2 \\
+Final Extreme-Stress Memory MVO & 1.118 & 1.710 & 17.90 & -359.5 & -12.4 & 16.6 \\
+Full-Universe GMV (Recomputed) & 1.271 & 1.979 & 14.01 & -233.1 & -6.8 & 12.2 \\
+GMV & 1.176 & 1.765 & 17.76 & -357.0 & -13.8 & 16.4 \\
+GMV (historical candidate pool) & \textbf{1.507} & 2.651 & 19.16 & -257.0 & -10.2 & 17.3 \\
+GMV (historical full universe) & 1.273 & 1.984 & 14.05 & -233.1 & -6.8 & 12.3 \\
+HRP & 1.107 & 1.665 & 17.54 & -370.1 & -14.1 & 16.5 \\
+Historical VIX-only & 1.145 & 1.760 & 18.87 & -371.1 & -12.1 & 17.5 \\
+Historical standard MVO & 1.145 & 1.760 & 18.87 & -371.1 & -12.1 & 17.5 \\
+Inverse Volatility & 0.962 & 1.398 & 12.05 & -297.4 & -9.2 & 10.7 \\
+Minimum CVaR & 1.047 & 1.649 & 17.70 & -414.8 & -19.1 & 16.8 \\
+QQQ & 0.832 & 1.188 & 13.58 & -408.8 & -14.2 & 12.9 \\
+Rank Top-10 & 1.053 & 1.602 & 19.32 & -442.6 & -15.9 & 18.6 \\
+Rank-GMV & 1.176 & 1.765 & 17.76 & -357.0 & -13.8 & 16.4 \\
+Rank-MVO & 1.206 & 1.868 & 18.62 & -360.3 & -15.3 & 17.5 \\
+Return-Preserving Crash-Gated Alpha MVO & 1.125 & 1.717 & 17.99 & -360.9 & -12.2 & 16.6 \\
+Risk Parity / ERC & 1.126 & 1.711 & 18.46 & -385.5 & -13.9 & 17.4 \\
+SPY & 1.150 & 1.680 & 14.71 & -292.1 & -8.1 & 13.1 \\
+Standard Deep MVO & 1.145 & 1.760 & 18.87 & -371.1 & -12.1 & 17.5 \\
+VTI & 0.964 & 1.394 & 12.44 & -305.0 & -8.1 & 11.1 \\
+\bottomrule
+\end{tabular}
+\caption{All 33 frozen financial references: YEAR 2024, fixed 6-bp cost. Stocks use preserved historical weights, repriced on the official common H3 clock; ETFs use adjusted execution prices. N.C. denotes a noncontiguous state without an investable cumulative path.}
+\end{table*}
+
+
+
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Portfolio & Sharpe & Sortino & CE (bp) & ES5 (bp) & MDD (\%) & Cum. return (\%) \\
+\midrule
+Adaptive Risk-MVO & 0.374 & 0.542 & 4.30 & -511.4 & -14.7 & 5.1 \\
+Adaptive Top-10 & 0.925 & 1.408 & 19.10 & -522.7 & -22.7 & 18.7 \\
+Bear-Gated Reliability MVO & 1.253 & 1.884 & 27.13 & -547.2 & -22.1 & 26.1 \\
+Bear-Gated Reliability MVO (smoothed) & 1.243 & 1.889 & 26.41 & -526.2 & -21.5 & 25.3 \\
+Black-Litterman & 0.557 & 0.816 & 8.27 & -507.1 & -15.0 & 8.3 \\
+Confidence-Gated Anchored Reliability TC MVO & 1.024 & 1.578 & 18.65 & -462.7 & -18.3 & 17.4 \\
+Crash-Gated Reliability MVO & 1.220 & 1.841 & 26.35 & -546.2 & -22.1 & 25.4 \\
+Crash-Gated Reliability MVO (soft gate) & 1.254 & 1.886 & 27.17 & -547.2 & -22.1 & 26.1 \\
+Deep Adaptive Top-10 & \textbf{1.439} & 2.280 & 32.90 & -534.6 & -21.6 & 32.1 \\
+Deep Rank Top-10 & 1.426 & 2.251 & 32.87 & -546.5 & -21.5 & 32.2 \\
+Deep Robust MVO & 1.412 & 2.230 & 32.70 & -548.2 & -22.2 & 32.1 \\
+Drawdown-Guarded Deep Alpha MVO & 1.264 & 1.912 & 27.91 & -551.7 & -22.2 & 27.0 \\
+Dynamic-Cap MVO & 1.418 & 2.234 & 32.75 & -547.6 & -22.1 & 32.1 \\
+Equal Weight & 0.953 & 1.451 & 17.54 & -451.8 & -19.1 & 16.4 \\
+Final Extreme-Stress Memory MVO & 1.302 & 1.891 & 27.88 & -550.8 & -22.1 & 26.6 \\
+Full-Universe GMV (Recomputed) & 0.618 & 0.925 & 8.39 & -350.7 & -12.0 & 7.7 \\
+GMV & 0.397 & 0.575 & 4.86 & -508.5 & -14.7 & 5.5 \\
+GMV (historical candidate pool) & 1.096 & 1.727 & 18.71 & -413.0 & -15.3 & 17.4 \\
+GMV (historical full universe) & 0.618 & 0.926 & 8.40 & -350.7 & -12.0 & 7.7 \\
+HRP & 0.573 & 0.860 & 8.98 & -502.4 & -15.8 & 9.1 \\
+Historical VIX-only & 1.422 & 2.248 & 32.99 & -548.2 & -21.8 & 32.4 \\
+Historical standard MVO & 1.432 & 2.265 & \textbf{33.28} & -548.2 & -21.6 & 32.7 \\
+Inverse Volatility & 0.909 & 1.358 & 15.09 & -415.8 & -16.6 & 13.8 \\
+Minimum CVaR & 0.852 & 1.259 & 16.37 & -523.7 & -16.9 & 15.8 \\
+QQQ & 0.399 & 0.629 & 5.39 & -488.3 & -23.4 & 6.6 \\
+Rank Top-10 & 0.941 & 1.432 & 19.58 & -527.4 & -22.7 & 19.1 \\
+Rank-GMV & 0.397 & 0.575 & 4.86 & -508.5 & -14.7 & 5.5 \\
+Rank-MVO & 0.386 & 0.558 & 4.53 & -511.8 & -14.6 & 5.2 \\
+Return-Preserving Crash-Gated Alpha MVO & 1.274 & 1.913 & 27.49 & -539.5 & -22.1 & 26.4 \\
+Risk Parity / ERC & 0.736 & 1.107 & 12.95 & -507.5 & -18.6 & 12.6 \\
+SPY & 0.477 & 0.739 & 6.86 & -408.7 & -18.8 & 7.0 \\
+Standard Deep MVO & 1.432 & 2.265 & \textbf{33.28} & -548.2 & -21.6 & 32.7 \\
+VTI & 0.394 & 0.612 & 5.15 & -411.5 & -19.4 & 5.6 \\
+\bottomrule
+\end{tabular}
+\caption{All 33 frozen financial references: YEAR 2025, fixed 6-bp cost. Stocks use preserved historical weights, repriced on the official common H3 clock; ETFs use adjusted execution prices. N.C. denotes a noncontiguous state without an investable cumulative path.}
+\end{table*}
+
+

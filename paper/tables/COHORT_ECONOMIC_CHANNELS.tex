@@ -1,0 +1,20 @@
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{llrrrr}
+\toprule
+Window & Position cohort & Mean PnL & Risk term & CE term & ES5 term \\
+\midrule
+2020 & Removed & -4.710 & -2.507 & -2.203 & +95.370 \\
+2020 & Added & +6.964 & +1.930 & \textbf{+5.035} & -66.646 \\
+2020 & Retained & -0.931 & -0.552 & -0.379 & +17.090 \\
+2022 & Removed & -2.137 & -3.021 & +0.884 & +79.834 \\
+2022 & Added & -2.075 & +2.389 & -4.464 & -105.566 \\
+2022 & Retained & +1.875 & -1.358 & +3.234 & +71.293 \\
+Calm L/L & Removed & -1.474 & -0.317 & -1.157 & +28.395 \\
+Calm L/L & Added & +0.900 & +0.283 & +0.618 & -27.191 \\
+Calm L/L & Retained & -0.624 & -0.173 & -0.451 & +16.860 \\
+\bottomrule
+\end{tabular}
+\caption{Economic channels of Total Selection+Allocation relative to its matched control, Direct Return, K=15, VIX scaling and fixed 6-bp fees. Entries use H3 bp or CE-equivalent bp. The risk term is the symmetric variance contribution multiplied by evaluation risk aversion divided by two (equal to one here), not return volatility. CE contribution equals mean contribution minus the variance term at evaluation risk aversion two. The ES5 term uses each policy's own realized worst-five-percent dates; it includes tail-membership changes and is not a causal marginal stock effect. Three cohorts, explicit fees and saved numerical residuals reconcile the whole-policy contrasts. Calm L/L denotes all observed low-VIX/low-burden dates, not one contiguous investment period.}
+\label{tab:cohort_economic_channels}
+\end{table*}

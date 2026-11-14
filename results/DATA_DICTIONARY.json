@@ -1,0 +1,21 @@
+{
+  "dimensions": [
+    "target",
+    "measure",
+    "cell",
+    "vix_policy",
+    "seed",
+    "cost_protocol",
+    "scope"
+  ],
+  "conditions": "Frozen H3/K15/cap10%/LedoitWolf policies; same-date forecast/control pairing",
+  "financial_columns": "Unprefixed actual metric; *_control same-condition control; delta_* actual minus control",
+  "raw_return_units": "decimal H3 or cumulative return; multiply mean/CE/ES/VaR by 10000 for bp, cumulative/drawdown by 100 for percent or percentage-point difference",
+  "activity": "Active Share is half L1 policy/control difference; turnover_l1 is total target-weight turnover as saved, not half-L1",
+  "three_pnl_channels": "REMOVED/PROMOTED/RETAINED gross_mean_h3_contribution; full-calendar denominator and zero when absent",
+  "fees_and_residual": "Explicit fee_* and UNSELECTED_* preserve exact mean/CE/ES accounting; no threshold is changed",
+  "risk_contributions": "variance contribution = Cov(d_group, policy+control); CE contribution = mean_group - variance_contribution for evaluation gamma2",
+  "tail_contributions": "Policy/control contribution means on their respective realized ES5 sets; not causal marginal effects",
+  "stock_actions": "Same-date relative-control positions, not exits from previous sleeves; conditional stock returns are H3 on action dates",
+  "absence_status": "NO_OBSERVATIONS, INSUFFICIENT_PHASE_OBSERVATIONS or NOT_COMPARABLE_NONCONTIGUOUS_STATE is explicit; no missing values are fabricated"
+}

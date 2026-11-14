@@ -1,0 +1,137 @@
+[
+  {
+    "path": "notebooks/primary/forecast_error_calibration.ipynb",
+    "role": "primary_or_validation_source",
+    "title": "# R09 — Gaussian H3 forecast-error diagnostics and risk–coverage **Not** a new forecasting model or an optimized portfolio backtest. Uses the original",
+    "code_cells": 6,
+    "requires_private_bindings": false,
+    "numeric_code_tokens_preserved": true,
+    "sha256": "6eb2ef8027760fd89bb84b65c77198351ef4323d0d128064ecd926a23eb1500e"
+  },
+  {
+    "path": "notebooks/primary/equal_cardinality_selection_allocation.ipynb",
+    "role": "primary_or_validation_source",
+    "title": "# AI4TS27 R11 — exact equal-K Selection × Allocation factorial This notebook fills the one genuinely missing cell in the existing R06/R10/NB11 evidenc",
+    "code_cells": 15,
+    "requires_private_bindings": false,
+    "numeric_code_tokens_preserved": true,
+    "sha256": "160e5313aa3c8c4248f34a6857fb945b7e8256dc1623c916218f7e65a28396e0"
+  },
+  {
+    "path": "notebooks/primary/direct_rank_return_target_factorial.ipynb",
+    "role": "primary_or_validation_source",
+    "title": "# AI4TS27 R12 — Direct Rank versus Direct Return × Reliability × Decision × Regime This is the missing restricted matched factorial. It reuses the alr",
+    "code_cells": 15,
+    "requires_private_bindings": false,
+    "numeric_code_tokens_preserved": true,
+    "sha256": "4823d571b2090831e8b4c9c8b5419feffbfe3bed1c66de9a81f294675d6aa123"
+  },
+  {
+    "path": "notebooks/primary/decision_specific_reliability.ipynb",
+    "role": "primary_or_validation_source",
+    "title": "# AI4TS27 R13 — decision-specific reliability measures This notebook evaluates Selection Membership Probability, Selection Boundary Instability, past-",
+    "code_cells": 15,
+    "requires_private_bindings": false,
+    "numeric_code_tokens_preserved": true,
+    "sha256": "121cf94001231f9d0a75195ed1517759c8e25b15008228ba6c7efd0bec86a3d4"
+  },
+  {
+    "path": "notebooks/primary/selection_depth_and_sensitivity.ipynb",
+    "role": "primary_or_validation_source",
+    "title": "# AI4TS27 R14 — Selection depth, opportunity cost, matched Etcil/Liu baselines and joint sensitivity This notebook fills the remaining supported mecha",
+    "code_cells": 15,
+    "requires_private_bindings": false,
+    "numeric_code_tokens_preserved": true,
+    "sha256": "774684d75558eee71902cd9ba0c3b6cc00d641a9222538ebb281d23c10ea8580"
+  },
+  {
+    "path": "notebooks/primary/prospective_holdout_input_gate.ipynb",
+    "role": "primary_or_validation_source",
+    "title": "# AI4TS27 R16 — frozen fresh post-2025 holdout gate This notebook freezes the holdout protocol before inspecting any post-2025 outcome. It does not re",
+    "code_cells": 1,
+    "requires_private_bindings": false,
+    "numeric_code_tokens_preserved": true,
+    "sha256": "83f0fe7b3f5d4c80c1a3f7c5997d7120f043f8b13ca9ab79a483462f1b9ab2bf"
+  },
+  {
+    "path": "notebooks/primary/post_selection_temporal_audit.ipynb",
+    "role": "primary_or_validation_source",
+    "title": "# AI4TS27 R19 — frozen post-selection temporal audit This is a lightweight deployment-style audit, **not an independent holdout**. The 2025 period was",
+    "code_cells": 1,
+    "requires_private_bindings": false,
+    "numeric_code_tokens_preserved": true,
+    "sha256": "339106de57e1385db48c40f4d551ac91375525dec9d9a258b6c95d47573ccc8c"
+  },
+  {
+    "path": "notebooks/primary/error_uncertainty_by_regime.ipynb",
+    "role": "primary_or_validation_source",
+    "title": "# R20 — Gaussian H3 error–reliability atlas by observed market regime **Not** a new forecasting model or an optimized portfolio backtest. Uses the ori",
+    "code_cells": 6,
+    "requires_private_bindings": false,
+    "numeric_code_tokens_preserved": true,
+    "sha256": "5199f6ca2affe833a08afd15ae986873d3ac85e54ab0c8fd15cc96ef4648377f"
+  },
+  {
+    "path": "notebooks/primary/complete_seven_score_stage_regime.ipynb",
+    "role": "primary_or_validation_source",
+    "title": "# R21 — complete decision-reliability economic and weight atlas Reuses exact R13 saved cells; adds only missing VIX-aware and post-allocation cells. S",
+    "code_cells": 15,
+    "requires_private_bindings": false,
+    "numeric_code_tokens_preserved": true,
+    "sha256": "4e19c5dc0502dab0fc8d8b589ecd490e8cde72b367b9d624e62fd2557d82c80e"
+  },
+  {
+    "path": "notebooks/primary/conditional_score_reassignment.ipynb",
+    "role": "primary_or_validation_source",
+    "title": "# Conditional information-specificity test Three predeclared Direct Return policies: Epistemic/Reweight, Total/Selection+Allocation, Boundary Instabil",
+    "code_cells": 15,
+    "requires_private_bindings": false,
+    "numeric_code_tokens_preserved": true,
+    "sha256": "3482a12681fadeef8f8c90208f68a1be4cc7450c63e696754cdc5774259c49fb"
+  },
+  {
+    "path": "notebooks/primary/seven_score_shuffle_covariance.ipynb",
+    "role": "primary_or_validation_source",
+    "title": "# Complete seven-score matched shuffle and covariance atlas Primary Direct Return only. Reuse all three accepted conditional-shuffle paths exactly; co",
+    "code_cells": 15,
+    "requires_private_bindings": false,
+    "numeric_code_tokens_preserved": true,
+    "sha256": "3f1bd48d9ecddc85a5e9908e95d78b4911d5a3f60e2bc0c883ca48cf8a373431"
+  },
+  {
+    "path": "notebooks/primary/shuffle_sharpe_return_reporting.ipynb",
+    "role": "primary_or_validation_source",
+    "title": "Source notebook",
+    "code_cells": 1,
+    "requires_private_bindings": false,
+    "numeric_code_tokens_preserved": true,
+    "sha256": "0a661deb24ea4f135695dd0093e1e038ba0321c8bf8a3e59d425b8dccb2a6f79"
+  },
+  {
+    "path": "notebooks/primary/independent_completion_validation.ipynb",
+    "role": "primary_or_validation_source",
+    "title": "# Independent financial replay Saved return paths, matched configurations, cumulative return and risk metrics.",
+    "code_cells": 1,
+    "requires_private_bindings": false,
+    "numeric_code_tokens_preserved": true,
+    "sha256": "7105e1305c9ce640a8e3aea27da293e47c187c395ba299a378ec818208775a8b"
+  },
+  {
+    "path": "notebooks/primary/independent_seven_score_validation.ipynb",
+    "role": "primary_or_validation_source",
+    "title": "Source notebook",
+    "code_cells": 2,
+    "requires_private_bindings": true,
+    "numeric_code_tokens_preserved": true,
+    "sha256": "b5e78baf5e605f722518e8a0d837a009e9d5b59cb9ae39192da834e20419fff2"
+  },
+  {
+    "path": "notebooks/primary/independent_specificity_validation.ipynb",
+    "role": "primary_or_validation_source",
+    "title": "# Read-only independent specificity validation No reoptimization. Replay all saved economic paths, all 7800 financial rows, all 234 randomization cont",
+    "code_cells": 2,
+    "requires_private_bindings": true,
+    "numeric_code_tokens_preserved": true,
+    "sha256": "5565506e1a38add192d23c4766de6a3a886a23df58e8005e2cd59bc3d569bae5"
+  }
+]

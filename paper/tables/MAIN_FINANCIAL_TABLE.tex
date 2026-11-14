@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Portfolio & Sharpe & Sortino & CE (bp) & ES5 (bp) & MDD (\%) & Cum. return (\%) \\
+\midrule
+Aleatoric (Select + allocate) & 0.927 & 1.414 & 16.17 & -456.9 & -31.0 & 170.0 \\
+Epistemic (Select + allocate) & 0.972 & 1.476 & 17.55 & -465.9 & -30.2 & 187.5 \\
+Total / Downside (Select + allocate) & 0.925 & 1.410 & 16.13 & -456.8 & -31.0 & 169.3 \\
+Calibrated Q75 (Select + allocate) & 0.925 & 1.410 & 16.13 & -456.8 & -31.0 & 169.3 \\
+Boundary instability (Select + allocate) & 0.935 & 1.423 & 17.24 & -481.0 & -31.4 & 186.0 \\
+Membership risk (Select + allocate) & 0.963 & 1.484 & 18.08 & -487.0 & -32.2 & 203.8 \\
+\midrule
+Historical MVO & 0.998 & 1.529 & 20.81 & -553.2 & -33.8 & 266.3 \\
+Historical VIX-only & \textbf{1.004} & 1.536 & \textbf{20.84} & -547.8 & -33.9 & 265.7 \\
+GMV & 0.666 & 0.975 & 10.98 & -521.3 & -36.1 & 103.7 \\
+Equal weight & 0.658 & 0.956 & 10.62 & -501.9 & -33.9 & 101.2 \\
+Rank-MVO & 0.665 & 0.976 & 11.14 & -542.9 & -37.1 & 110.9 \\
+SPY & 0.494 & 0.702 & 6.46 & -447.3 & -32.7 & 56.1 \\
+QQQ & 0.596 & 0.861 & 9.64 & -528.5 & -39.3 & 94.7 \\
+VTI & 0.384 & 0.548 & 4.23 & -462.2 & -34.2 & 40.4 \\
+\bottomrule
+\end{tabular}
+\caption{Common-clock financial opportunity costs over 1,566 OOS dates, with a fixed 6-bp charge. The seven reliability definitions use Direct Return, K=15, joint selection/allocation and VIX risk scaling. Total and Downside share one verified identical policy row. Historical strategies retain their frozen weights and original universes. Sharpe and Sortino average the three H3 phase ratios; cumulative return averages terminal phase wealth and MDD is the worst phase drawdown. Different forecasting inputs and universes preclude a causal reliability interpretation of cross-family differences. The Appendix retains all stages, targets, years, states, costs and 33 historical references.}
+\label{tab:complete_financial_main}
+\end{table*}

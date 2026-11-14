@@ -1,0 +1,14 @@
+# Broad dependency inventory, not a universal frozen training environment.
+# Use the exact environment recorded by the relevant experiment for numerical replay.
+numpy
+pandas
+scipy
+matplotlib
+pyarrow
+scikit-learn
+torch
+cvxpy
+exchange-calendars
+nbformat
+ipython
+tqdm

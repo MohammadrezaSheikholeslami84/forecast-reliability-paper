@@ -1,0 +1,392 @@
+\begin{table*}[p]
+\centering\small
+\begin{tabular}{llrrrr}
+\toprule
+Stage & Reliability & \shortstack{Low VIX\\Low burden} & \shortstack{Low VIX\\High burden} & \shortstack{High VIX\\Low burden} & \shortstack{High VIX\\High burden} \\
+\midrule
+Selection & Aleatoric & 0.857 & 0.769 & 0.202 & 1.751 \\
+Selection & Epistemic & 0.820 & 0.828 & 0.263 & 1.808 \\
+Selection & Total & 0.852 & 0.766 & 0.202 & 1.751 \\
+Selection & \shortstack{Calibrated\\Q75} & 0.852 & 0.766 & 0.202 & 1.751 \\
+Selection & \shortstack{Boundary\\instability} & 0.845 & 0.811 & 0.174 & 1.787 \\
+Selection & \shortstack{Membership\\risk} & \textbf{0.873} & \textbf{0.842} & \textbf{0.279} & \textbf{1.849} \\
+Selection & \shortstack{Downside\\Q75} & 0.852 & 0.766 & 0.202 & 1.751 \\
+\midrule
+Allocation & Aleatoric & 0.851 & 0.861 & 0.271 & 1.894 \\
+Allocation & Epistemic & 0.850 & \textbf{0.901} & 0.265 & 1.859 \\
+Allocation & Total & 0.850 & 0.861 & 0.271 & \textbf{1.894} \\
+Allocation & \shortstack{Calibrated\\Q75} & 0.850 & 0.861 & 0.271 & \textbf{1.894} \\
+Allocation & \shortstack{Boundary\\instability} & 0.860 & 0.811 & \textbf{0.296} & 1.774 \\
+Allocation & \shortstack{Membership\\risk} & \textbf{0.861} & 0.839 & 0.287 & 1.806 \\
+Allocation & \shortstack{Downside\\Q75} & 0.850 & 0.861 & 0.271 & \textbf{1.894} \\
+\midrule
+Reweighting & Aleatoric & 0.848 & 0.847 & 0.261 & 1.877 \\
+Reweighting & Epistemic & \textbf{0.906} & \textbf{0.877} & \textbf{0.286} & \textbf{1.879} \\
+Reweighting & Total & 0.848 & 0.847 & 0.261 & 1.877 \\
+Reweighting & \shortstack{Calibrated\\Q75} & 0.848 & 0.847 & 0.261 & 1.877 \\
+Reweighting & \shortstack{Boundary\\instability} & 0.853 & 0.843 & 0.253 & 1.824 \\
+Reweighting & \shortstack{Membership\\risk} & 0.857 & 0.852 & 0.271 & 1.836 \\
+Reweighting & \shortstack{Downside\\Q75} & 0.848 & 0.847 & 0.261 & 1.877 \\
+\midrule
+\shortstack{Selection +\\allocation} & Aleatoric & 0.853 & 0.767 & 0.173 & 1.827 \\
+\shortstack{Selection +\\allocation} & Epistemic & 0.830 & \textbf{0.854} & 0.241 & \textbf{1.847} \\
+\shortstack{Selection +\\allocation} & Total & 0.847 & 0.763 & 0.173 & 1.829 \\
+\shortstack{Selection +\\allocation} & \shortstack{Calibrated\\Q75} & 0.847 & 0.763 & 0.173 & 1.829 \\
+\shortstack{Selection +\\allocation} & \shortstack{Boundary\\instability} & 0.849 & 0.791 & 0.179 & 1.792 \\
+\shortstack{Selection +\\allocation} & \shortstack{Membership\\risk} & \textbf{0.861} & 0.839 & \textbf{0.287} & 1.806 \\
+\shortstack{Selection +\\allocation} & \shortstack{Downside\\Q75} & 0.847 & 0.763 & 0.173 & 1.829 \\
+\bottomrule
+\end{tabular}
+\caption{Direct Return: all seven definitions and four stages. Phase Sharpe in the four observed states. H3 execution, identical scope dates and fixed 6-bp fees. Returns average terminal wealth across the three nonoverlapping phases; MDD is the most negative phase drawdown, including initial capital. Positive return and less-negative MDD are preferable. State Sharpe is descriptive; the four state counts are 683/479/109/255. Bold identifies a largest point estimate within a stage (or among references), not significance. Reference forecasts and universes can differ, so same-date levels provide financial context rather than a causal reliability effect.}
+\label{tab:core_states_direct_return}
+\end{table*}
+
+\begin{table*}[p]
+\centering\small
+\begin{tabular}{llrrrrrrr}
+\toprule
+Stage & Reliability & 2019 & 2020 & 2021 & 2022 & 2023 & 2024 & 2025 \\
+\midrule
+Selection & Aleatoric & +7.2 & +33.8 & +21.7 & -15.5 & +30.2 & +21.3 & +16.2 \\
+Selection & Epistemic & +8.7 & \textbf{+34.3} & \textbf{+23.7} & -17.9 & +33.7 & +23.0 & +18.0 \\
+Selection & Total & +7.2 & +33.8 & +21.5 & -15.6 & +30.2 & +21.3 & +16.0 \\
+Selection & \shortstack{Calibrated\\Q75} & +7.2 & +33.8 & +21.5 & -15.6 & +30.2 & +21.3 & +16.0 \\
+Selection & \shortstack{Boundary\\instability} & +8.6 & +32.1 & +22.2 & -15.4 & +34.4 & +21.1 & \textbf{+18.6} \\
+Selection & \shortstack{Membership\\risk} & \textbf{+9.2} & +33.6 & +23.1 & \textbf{-13.9} & \textbf{+35.2} & \textbf{+23.5} & +18.5 \\
+Selection & \shortstack{Downside\\Q75} & +7.2 & +33.8 & +21.5 & -15.6 & +30.2 & +21.3 & +16.0 \\
+\midrule
+Allocation & Aleatoric & +7.8 & \textbf{+33.9} & +23.5 & -13.7 & +33.3 & +23.7 & \textbf{+18.7} \\
+Allocation & Epistemic & +9.1 & +32.2 & \textbf{+24.5} & \textbf{-13.1} & +32.9 & \textbf{+24.7} & +18.3 \\
+Allocation & Total & +7.8 & +33.9 & +23.5 & -13.6 & +33.3 & +23.7 & +18.7 \\
+Allocation & \shortstack{Calibrated\\Q75} & +7.8 & +33.9 & +23.5 & -13.6 & +33.3 & +23.7 & +18.7 \\
+Allocation & \shortstack{Boundary\\instability} & \textbf{+9.6} & +31.4 & +22.5 & -14.5 & \textbf{+36.6} & +23.6 & +18.0 \\
+Allocation & \shortstack{Membership\\risk} & +9.4 & +32.1 & +22.7 & -13.9 & +35.5 & +23.8 & +18.2 \\
+Allocation & \shortstack{Downside\\Q75} & +7.8 & +33.9 & +23.5 & -13.6 & +33.3 & +23.7 & +18.7 \\
+\midrule
+Reweighting & Aleatoric & +7.9 & +35.5 & +21.6 & -14.6 & +34.6 & +24.2 & +18.8 \\
+Reweighting & Epistemic & +8.5 & \textbf{+35.6} & \textbf{+22.9} & -15.1 & +36.1 & \textbf{+26.0} & \textbf{+19.7} \\
+Reweighting & Total & +7.9 & +35.5 & +21.6 & \textbf{-14.6} & +34.6 & +24.2 & +18.8 \\
+Reweighting & \shortstack{Calibrated\\Q75} & +7.9 & +35.5 & +21.6 & \textbf{-14.6} & +34.6 & +24.2 & +18.8 \\
+Reweighting & \shortstack{Boundary\\instability} & \textbf{+9.5} & +33.4 & +21.9 & -15.6 & \textbf{+39.9} & +24.1 & +19.3 \\
+Reweighting & \shortstack{Membership\\risk} & +9.3 & +33.4 & +22.6 & -14.8 & +37.2 & +24.0 & +19.1 \\
+Reweighting & \shortstack{Downside\\Q75} & +7.9 & +35.5 & +21.6 & \textbf{-14.6} & +34.6 & +24.2 & +18.8 \\
+\midrule
+\shortstack{Selection +\\allocation} & Aleatoric & +6.0 & \textbf{+36.0} & +22.4 & -14.8 & +27.8 & +21.0 & +15.5 \\
+\shortstack{Selection +\\allocation} & Epistemic & +8.5 & +33.9 & \textbf{+24.8} & -16.3 & +31.2 & +23.4 & +17.5 \\
+\shortstack{Selection +\\allocation} & Total & +6.0 & +36.0 & +22.3 & -14.8 & +27.8 & +21.0 & +15.4 \\
+\shortstack{Selection +\\allocation} & \shortstack{Calibrated\\Q75} & +6.0 & +36.0 & +22.3 & -14.8 & +27.8 & +21.0 & +15.4 \\
+\shortstack{Selection +\\allocation} & \shortstack{Boundary\\instability} & +9.1 & +31.9 & +22.1 & -15.6 & +35.1 & +21.5 & \textbf{+18.3} \\
+\shortstack{Selection +\\allocation} & \shortstack{Membership\\risk} & \textbf{+9.4} & +32.1 & +22.7 & \textbf{-13.9} & \textbf{+35.5} & \textbf{+23.8} & +18.2 \\
+\shortstack{Selection +\\allocation} & \shortstack{Downside\\Q75} & +6.0 & +36.0 & +22.3 & -14.8 & +27.8 & +21.0 & +15.4 \\
+\bottomrule
+\end{tabular}
+\caption{Direct Return: all seven definitions and four stages. Cumulative net phase return (percent) by calendar year. H3 execution, identical scope dates and fixed 6-bp fees. Returns average terminal wealth across the three nonoverlapping phases; MDD is the most negative phase drawdown, including initial capital. Positive return and less-negative MDD are preferable. State Sharpe is descriptive; the four state counts are 683/479/109/255. Bold identifies a largest point estimate within a stage (or among references), not significance. Reference forecasts and universes can differ, so same-date levels provide financial context rather than a causal reliability effect.}
+\label{tab:core_years_direct_return}
+\end{table*}
+
+\begin{table*}[p]
+\centering\small
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Stage & Reliability & \shortstack{Full OOS\\Return} & \shortstack{Full OOS\\MDD} & \shortstack{2020\\Return} & \shortstack{2020\\MDD} & \shortstack{2022\\Return} & \shortstack{2022\\MDD} & \shortstack{COVID\\Return} & \shortstack{COVID\\MDD} \\
+\midrule
+Selection & Aleatoric & +172.1 & -31.2 & +33.8 & -31.2 & -15.5 & -28.5 & -14.2 & -31.1 \\
+Selection & Epistemic & +187.8 & -31.8 & \textbf{+34.3} & \textbf{-30.9} & -17.9 & -29.7 & \textbf{-13.6} & \textbf{-30.9} \\
+Selection & Total & +171.3 & -31.2 & +33.8 & -31.2 & -15.6 & -28.5 & -14.2 & -31.1 \\
+Selection & \shortstack{Calibrated\\Q75} & +171.3 & -31.2 & +33.8 & -31.2 & -15.6 & -28.5 & -14.2 & -31.1 \\
+Selection & \shortstack{Boundary\\instability} & +184.5 & \textbf{-31.1} & +32.1 & -31.1 & -15.4 & \textbf{-26.7} & -13.7 & -31.0 \\
+Selection & \shortstack{Membership\\risk} & \textbf{+207.3} & -31.7 & +33.6 & -31.7 & \textbf{-13.9} & -28.7 & -14.2 & -31.6 \\
+Selection & \shortstack{Downside\\Q75} & +171.3 & -31.2 & +33.8 & -31.2 & -15.6 & -28.5 & -14.2 & -31.1 \\
+\midrule
+Allocation & Aleatoric & +201.5 & -30.8 & \textbf{+33.9} & -30.8 & -13.7 & -28.6 & -13.1 & -30.8 \\
+Allocation & Epistemic & \textbf{+205.4} & -31.4 & +32.2 & -31.4 & \textbf{-13.1} & -29.2 & -13.7 & -31.3 \\
+Allocation & Total & +201.5 & \textbf{-30.8} & +33.9 & \textbf{-30.8} & -13.6 & -28.6 & \textbf{-13.1} & \textbf{-30.8} \\
+Allocation & \shortstack{Calibrated\\Q75} & +201.5 & \textbf{-30.8} & +33.9 & \textbf{-30.8} & -13.6 & -28.6 & \textbf{-13.1} & \textbf{-30.8} \\
+Allocation & \shortstack{Boundary\\instability} & +199.9 & -32.5 & +31.4 & -32.5 & -14.5 & -28.7 & -15.6 & -32.5 \\
+Allocation & \shortstack{Membership\\risk} & +203.8 & -32.2 & +32.1 & -32.2 & -13.9 & \textbf{-28.5} & -15.2 & -32.1 \\
+Allocation & \shortstack{Downside\\Q75} & +201.5 & \textbf{-30.8} & +33.9 & \textbf{-30.8} & -13.6 & -28.6 & \textbf{-13.1} & \textbf{-30.8} \\
+\midrule
+Reweighting & Aleatoric & +202.0 & -31.3 & +35.5 & -31.3 & -14.6 & -28.8 & -13.1 & -31.2 \\
+Reweighting & Epistemic & \textbf{+215.3} & \textbf{-31.3} & \textbf{+35.6} & \textbf{-31.3} & -15.1 & -29.2 & \textbf{-13.1} & \textbf{-31.2} \\
+Reweighting & Total & +202.0 & -31.3 & +35.5 & -31.3 & \textbf{-14.6} & -28.8 & -13.1 & -31.2 \\
+Reweighting & \shortstack{Calibrated\\Q75} & +202.0 & -31.3 & +35.5 & -31.3 & \textbf{-14.6} & -28.8 & -13.1 & -31.2 \\
+Reweighting & \shortstack{Boundary\\instability} & +212.2 & -31.9 & +33.4 & -31.9 & -15.6 & -28.6 & -14.5 & -31.9 \\
+Reweighting & \shortstack{Membership\\risk} & +209.7 & -31.8 & +33.4 & -31.8 & -14.8 & \textbf{-28.4} & -14.3 & -31.8 \\
+Reweighting & \shortstack{Downside\\Q75} & +202.0 & -31.3 & +35.5 & -31.3 & \textbf{-14.6} & -28.8 & -13.1 & -31.2 \\
+\midrule
+\shortstack{Selection +\\allocation} & Aleatoric & +170.0 & -31.0 & \textbf{+36.0} & -29.9 & -14.8 & -28.5 & -12.4 & -29.8 \\
+\shortstack{Selection +\\allocation} & Epistemic & +187.5 & \textbf{-30.2} & +33.9 & -30.1 & -16.3 & -28.9 & -12.9 & -30.1 \\
+\shortstack{Selection +\\allocation} & Total & +169.3 & -31.0 & +36.0 & \textbf{-29.9} & -14.8 & -28.5 & \textbf{-12.4} & \textbf{-29.8} \\
+\shortstack{Selection +\\allocation} & \shortstack{Calibrated\\Q75} & +169.3 & -31.0 & +36.0 & \textbf{-29.9} & -14.8 & -28.5 & \textbf{-12.4} & \textbf{-29.8} \\
+\shortstack{Selection +\\allocation} & \shortstack{Boundary\\instability} & +186.0 & -31.4 & +31.9 & -31.4 & -15.6 & \textbf{-27.5} & -13.8 & -31.4 \\
+\shortstack{Selection +\\allocation} & \shortstack{Membership\\risk} & \textbf{+203.8} & -32.2 & +32.1 & -32.2 & \textbf{-13.9} & -28.5 & -15.2 & -32.1 \\
+\shortstack{Selection +\\allocation} & \shortstack{Downside\\Q75} & +169.3 & -31.0 & +36.0 & \textbf{-29.9} & -14.8 & -28.5 & \textbf{-12.4} & \textbf{-29.8} \\
+\bottomrule
+\end{tabular}
+\caption{Direct Return: all seven definitions and four stages. Cumulative net phase return and worst-phase maximum drawdown (percent). H3 execution, identical scope dates and fixed 6-bp fees. Returns average terminal wealth across the three nonoverlapping phases; MDD is the most negative phase drawdown, including initial capital. Positive return and less-negative MDD are preferable. State Sharpe is descriptive; the four state counts are 683/479/109/255. Bold identifies a largest point estimate within a stage (or among references), not significance. Reference forecasts and universes can differ, so same-date levels provide financial context rather than a causal reliability effect.}
+\label{tab:core_stress_direct_return}
+\end{table*}
+
+\begin{table*}[p]
+\centering\small
+\begin{tabular}{llrrrr}
+\toprule
+Stage & Reliability & \shortstack{Low VIX\\Low burden} & \shortstack{Low VIX\\High burden} & \shortstack{High VIX\\Low burden} & \shortstack{High VIX\\High burden} \\
+\midrule
+Selection & Aleatoric & 0.864 & 0.471 & 0.118 & 1.833 \\
+Selection & Epistemic & 0.815 & \textbf{0.665} & \textbf{0.402} & 1.864 \\
+Selection & Total & 0.867 & 0.466 & 0.118 & 1.832 \\
+Selection & \shortstack{Calibrated\\Q75} & 0.867 & 0.466 & 0.118 & 1.832 \\
+Selection & \shortstack{Boundary\\instability} & 0.918 & 0.621 & 0.345 & \textbf{1.983} \\
+Selection & \shortstack{Membership\\risk} & \textbf{0.959} & 0.630 & 0.366 & 1.830 \\
+Selection & \shortstack{Downside\\Q75} & 0.867 & 0.466 & 0.118 & 1.832 \\
+\midrule
+Allocation & Aleatoric & 0.880 & 0.568 & 0.398 & \textbf{1.872} \\
+Allocation & Epistemic & \textbf{0.951} & \textbf{0.686} & 0.395 & 1.865 \\
+Allocation & Total & 0.880 & 0.568 & \textbf{0.399} & 1.871 \\
+Allocation & \shortstack{Calibrated\\Q75} & 0.880 & 0.568 & \textbf{0.399} & 1.871 \\
+Allocation & \shortstack{Boundary\\instability} & 0.872 & 0.631 & 0.386 & 1.861 \\
+Allocation & \shortstack{Membership\\risk} & 0.936 & 0.607 & 0.353 & 1.833 \\
+Allocation & \shortstack{Downside\\Q75} & 0.880 & 0.568 & \textbf{0.399} & 1.871 \\
+\midrule
+Reweighting & Aleatoric & 0.912 & 0.636 & 0.336 & 1.859 \\
+Reweighting & Epistemic & 0.937 & \textbf{0.665} & 0.371 & 1.847 \\
+Reweighting & Total & 0.912 & 0.636 & 0.336 & 1.860 \\
+Reweighting & \shortstack{Calibrated\\Q75} & 0.912 & 0.636 & 0.336 & 1.860 \\
+Reweighting & \shortstack{Boundary\\instability} & 0.892 & 0.639 & \textbf{0.399} & \textbf{1.865} \\
+Reweighting & \shortstack{Membership\\risk} & \textbf{0.937} & 0.631 & 0.377 & 1.836 \\
+Reweighting & \shortstack{Downside\\Q75} & 0.912 & 0.636 & 0.336 & 1.860 \\
+\midrule
+\shortstack{Selection +\\allocation} & Aleatoric & 0.791 & 0.594 & 0.067 & 1.817 \\
+\shortstack{Selection +\\allocation} & Epistemic & 0.857 & \textbf{0.704} & \textbf{0.366} & 1.858 \\
+\shortstack{Selection +\\allocation} & Total & 0.790 & 0.590 & 0.067 & 1.816 \\
+\shortstack{Selection +\\allocation} & \shortstack{Calibrated\\Q75} & 0.790 & 0.590 & 0.067 & 1.816 \\
+\shortstack{Selection +\\allocation} & \shortstack{Boundary\\instability} & 0.925 & 0.574 & 0.334 & \textbf{1.987} \\
+\shortstack{Selection +\\allocation} & \shortstack{Membership\\risk} & \textbf{0.936} & 0.607 & 0.353 & 1.833 \\
+\shortstack{Selection +\\allocation} & \shortstack{Downside\\Q75} & 0.790 & 0.590 & 0.067 & 1.816 \\
+\bottomrule
+\end{tabular}
+\caption{Direct Rank: all seven definitions and four stages. Phase Sharpe in the four observed states. H3 execution, identical scope dates and fixed 6-bp fees. Returns average terminal wealth across the three nonoverlapping phases; MDD is the most negative phase drawdown, including initial capital. Positive return and less-negative MDD are preferable. State Sharpe is descriptive; the four state counts are 683/479/109/255. Bold identifies a largest point estimate within a stage (or among references), not significance. Reference forecasts and universes can differ, so same-date levels provide financial context rather than a causal reliability effect.}
+\label{tab:core_states_direct_rank}
+\end{table*}
+
+\begin{table*}[p]
+\centering\small
+\begin{tabular}{llrrrrrrr}
+\toprule
+Stage & Reliability & 2019 & 2020 & 2021 & 2022 & 2023 & 2024 & 2025 \\
+\midrule
+Selection & Aleatoric & +3.2 & +33.5 & +23.9 & -14.2 & +17.8 & +17.6 & +17.0 \\
+Selection & Epistemic & +3.7 & +34.7 & +26.6 & -15.0 & +25.5 & +18.0 & +17.9 \\
+Selection & Total & +3.2 & +33.4 & +24.0 & -14.2 & +17.7 & +17.6 & +17.1 \\
+Selection & \shortstack{Calibrated\\Q75} & +3.2 & +33.4 & +24.0 & -14.2 & +17.7 & +17.6 & +17.1 \\
+Selection & \shortstack{Boundary\\instability} & +4.1 & \textbf{+34.7} & +27.1 & \textbf{-13.3} & \textbf{+27.5} & +17.6 & +20.1 \\
+Selection & \shortstack{Membership\\risk} & \textbf{+4.3} & +34.6 & \textbf{+27.3} & -14.9 & +25.3 & \textbf{+20.0} & \textbf{+23.1} \\
+Selection & \shortstack{Downside\\Q75} & +3.2 & +33.4 & +24.0 & -14.2 & +17.7 & +17.6 & +17.1 \\
+\midrule
+Allocation & Aleatoric & +3.1 & \textbf{+35.0} & +26.1 & -14.1 & +25.5 & +20.4 & +17.6 \\
+Allocation & Epistemic & +4.3 & +34.9 & +25.3 & \textbf{-13.9} & \textbf{+31.4} & \textbf{+22.2} & +19.9 \\
+Allocation & Total & +3.1 & +35.0 & +26.2 & -14.1 & +25.5 & +20.4 & +17.6 \\
+Allocation & \shortstack{Calibrated\\Q75} & +3.1 & +35.0 & +26.2 & -14.1 & +25.5 & +20.4 & +17.6 \\
+Allocation & \shortstack{Boundary\\instability} & \textbf{+4.8} & +34.3 & +25.5 & -15.8 & +29.1 & +19.6 & \textbf{+22.6} \\
+Allocation & \shortstack{Membership\\risk} & +4.3 & +34.0 & \textbf{+27.7} & -15.2 & +25.9 & +19.6 & +22.3 \\
+Allocation & \shortstack{Downside\\Q75} & +3.1 & +35.0 & +26.2 & -14.1 & +25.5 & +20.4 & +17.6 \\
+\midrule
+Reweighting & Aleatoric & +4.1 & +35.9 & +26.1 & -16.1 & +26.8 & +20.8 & +21.8 \\
+Reweighting & Epistemic & +4.7 & +34.7 & +26.2 & -16.1 & \textbf{+29.3} & \textbf{+20.9} & +23.5 \\
+Reweighting & Total & +4.1 & +35.9 & +26.1 & -16.1 & +26.8 & +20.8 & +21.8 \\
+Reweighting & \shortstack{Calibrated\\Q75} & +4.1 & \textbf{+35.9} & +26.1 & -16.1 & +26.8 & +20.8 & +21.8 \\
+Reweighting & \shortstack{Boundary\\instability} & \textbf{+4.8} & +34.9 & +26.1 & -15.9 & +29.2 & +19.5 & \textbf{+24.5} \\
+Reweighting & \shortstack{Membership\\risk} & +4.4 & +34.7 & \textbf{+27.1} & \textbf{-15.5} & +26.5 & +19.8 & +23.6 \\
+Reweighting & \shortstack{Downside\\Q75} & +4.1 & +35.9 & +26.1 & -16.1 & +26.8 & +20.8 & +21.8 \\
+\midrule
+\shortstack{Selection +\\allocation} & Aleatoric & +2.6 & +31.7 & +24.8 & -13.8 & +21.2 & +18.4 & +12.8 \\
+\shortstack{Selection +\\allocation} & Epistemic & \textbf{+4.4} & +33.6 & +25.4 & -15.4 & \textbf{+30.3} & +18.8 & +17.5 \\
+\shortstack{Selection +\\allocation} & Total & +2.6 & +31.7 & +24.9 & -13.7 & +21.0 & +18.3 & +12.8 \\
+\shortstack{Selection +\\allocation} & \shortstack{Calibrated\\Q75} & +2.6 & +31.7 & +24.9 & -13.7 & +21.0 & +18.3 & +12.8 \\
+\shortstack{Selection +\\allocation} & \shortstack{Boundary\\instability} & +4.2 & \textbf{+35.1} & +26.7 & \textbf{-13.4} & +27.7 & +17.1 & +19.7 \\
+\shortstack{Selection +\\allocation} & \shortstack{Membership\\risk} & +4.3 & +34.0 & \textbf{+27.7} & -15.2 & +25.9 & \textbf{+19.6} & \textbf{+22.3} \\
+\shortstack{Selection +\\allocation} & \shortstack{Downside\\Q75} & +2.6 & +31.7 & +24.9 & -13.7 & +21.0 & +18.3 & +12.8 \\
+\bottomrule
+\end{tabular}
+\caption{Direct Rank: all seven definitions and four stages. Cumulative net phase return (percent) by calendar year. H3 execution, identical scope dates and fixed 6-bp fees. Returns average terminal wealth across the three nonoverlapping phases; MDD is the most negative phase drawdown, including initial capital. Positive return and less-negative MDD are preferable. State Sharpe is descriptive; the four state counts are 683/479/109/255. Bold identifies a largest point estimate within a stage (or among references), not significance. Reference forecasts and universes can differ, so same-date levels provide financial context rather than a causal reliability effect.}
+\label{tab:core_years_direct_rank}
+\end{table*}
+
+\begin{table*}[p]
+\centering\small
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Stage & Reliability & \shortstack{Full OOS\\Return} & \shortstack{Full OOS\\MDD} & \shortstack{2020\\Return} & \shortstack{2020\\MDD} & \shortstack{2022\\Return} & \shortstack{2022\\MDD} & \shortstack{COVID\\Return} & \shortstack{COVID\\MDD} \\
+\midrule
+Selection & Aleatoric & +138.2 & -32.2 & +33.5 & -32.1 & -14.2 & -31.1 & -13.3 & -32.1 \\
+Selection & Epistemic & +163.1 & -32.3 & +34.7 & -32.3 & -15.0 & -29.8 & \textbf{-11.7} & -32.3 \\
+Selection & Total & +138.1 & -32.2 & +33.4 & -32.1 & -14.2 & -31.1 & -13.3 & -32.1 \\
+Selection & \shortstack{Calibrated\\Q75} & +138.1 & -32.2 & +33.4 & -32.1 & -14.2 & -31.1 & -13.3 & -32.1 \\
+Selection & \shortstack{Boundary\\instability} & +177.8 & \textbf{-32.1} & \textbf{+34.7} & \textbf{-32.1} & \textbf{-13.3} & \textbf{-26.8} & -12.5 & \textbf{-32.1} \\
+Selection & \shortstack{Membership\\risk} & \textbf{+183.3} & -32.6 & +34.6 & -32.5 & -14.9 & -31.9 & -13.6 & -32.5 \\
+Selection & \shortstack{Downside\\Q75} & +138.1 & -32.2 & +33.4 & -32.1 & -14.2 & -31.1 & -13.3 & -32.1 \\
+\midrule
+Allocation & Aleatoric & +169.6 & -32.2 & \textbf{+35.0} & -32.1 & -14.1 & -31.8 & \textbf{-13.0} & -32.1 \\
+Allocation & Epistemic & \textbf{+188.6} & -32.5 & +34.9 & -32.5 & \textbf{-13.9} & \textbf{-30.5} & -13.4 & -32.4 \\
+Allocation & Total & +169.6 & \textbf{-32.2} & +35.0 & \textbf{-32.1} & -14.1 & -31.8 & -13.0 & \textbf{-32.1} \\
+Allocation & \shortstack{Calibrated\\Q75} & +169.6 & \textbf{-32.2} & +35.0 & \textbf{-32.1} & -14.1 & -31.8 & -13.0 & \textbf{-32.1} \\
+Allocation & \shortstack{Boundary\\instability} & +179.9 & -32.6 & +34.3 & -32.6 & -15.8 & -30.5 & -13.5 & -32.5 \\
+Allocation & \shortstack{Membership\\risk} & +178.1 & -32.5 & +34.0 & -32.5 & -15.2 & -31.6 & -13.5 & -32.5 \\
+Allocation & \shortstack{Downside\\Q75} & +169.6 & \textbf{-32.2} & +35.0 & \textbf{-32.1} & -14.1 & -31.8 & -13.0 & \textbf{-32.1} \\
+\midrule
+Reweighting & Aleatoric & +181.0 & -32.8 & +35.9 & -32.2 & -16.1 & -32.3 & -13.0 & -32.2 \\
+Reweighting & Epistemic & +189.2 & -33.4 & +34.7 & -32.4 & -16.1 & -32.9 & -13.5 & -32.4 \\
+Reweighting & Total & +181.0 & -32.8 & +35.9 & \textbf{-32.2} & -16.1 & -32.3 & \textbf{-13.0} & \textbf{-32.2} \\
+Reweighting & \shortstack{Calibrated\\Q75} & +181.0 & -32.8 & \textbf{+35.9} & \textbf{-32.2} & -16.1 & -32.3 & \textbf{-13.0} & \textbf{-32.2} \\
+Reweighting & \shortstack{Boundary\\instability} & \textbf{+189.4} & -32.8 & +34.9 & -32.8 & -15.9 & \textbf{-30.3} & -13.9 & -32.8 \\
+Reweighting & \shortstack{Membership\\risk} & +185.0 & \textbf{-32.6} & +34.7 & -32.6 & \textbf{-15.5} & -31.5 & -13.7 & -32.6 \\
+Reweighting & \shortstack{Downside\\Q75} & +181.0 & -32.8 & +35.9 & \textbf{-32.2} & -16.1 & -32.3 & \textbf{-13.0} & \textbf{-32.2} \\
+\midrule
+\shortstack{Selection +\\allocation} & Aleatoric & +137.5 & -31.6 & +31.7 & -31.6 & -13.8 & -30.3 & -12.7 & -31.6 \\
+\shortstack{Selection +\\allocation} & Epistemic & +165.2 & -32.3 & +33.6 & -32.3 & -15.4 & -30.0 & \textbf{-11.7} & -32.3 \\
+\shortstack{Selection +\\allocation} & Total & +137.2 & \textbf{-31.6} & +31.7 & \textbf{-31.6} & -13.7 & -30.3 & -12.7 & \textbf{-31.6} \\
+\shortstack{Selection +\\allocation} & \shortstack{Calibrated\\Q75} & +137.2 & \textbf{-31.6} & +31.7 & \textbf{-31.6} & -13.7 & -30.3 & -12.7 & \textbf{-31.6} \\
+\shortstack{Selection +\\allocation} & \shortstack{Boundary\\instability} & +176.5 & -31.9 & \textbf{+35.1} & -31.9 & \textbf{-13.4} & \textbf{-26.7} & -12.5 & -31.9 \\
+\shortstack{Selection +\\allocation} & \shortstack{Membership\\risk} & \textbf{+178.1} & -32.5 & +34.0 & -32.5 & -15.2 & -31.6 & -13.5 & -32.5 \\
+\shortstack{Selection +\\allocation} & \shortstack{Downside\\Q75} & +137.2 & \textbf{-31.6} & +31.7 & \textbf{-31.6} & -13.7 & -30.3 & -12.7 & \textbf{-31.6} \\
+\bottomrule
+\end{tabular}
+\caption{Direct Rank: all seven definitions and four stages. Cumulative net phase return and worst-phase maximum drawdown (percent). H3 execution, identical scope dates and fixed 6-bp fees. Returns average terminal wealth across the three nonoverlapping phases; MDD is the most negative phase drawdown, including initial capital. Positive return and less-negative MDD are preferable. State Sharpe is descriptive; the four state counts are 683/479/109/255. Bold identifies a largest point estimate within a stage (or among references), not significance. Reference forecasts and universes can differ, so same-date levels provide financial context rather than a causal reliability effect.}
+\label{tab:core_stress_direct_rank}
+\end{table*}
+
+\begin{table*}[p]
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Portfolio & \shortstack{Low VIX\\Low burden} & \shortstack{Low VIX\\High burden} & \shortstack{High VIX\\Low burden} & \shortstack{High VIX\\High burden} \\
+\midrule
+Adaptive Risk-MVO & 1.029 & 0.081 & 0.064 & 1.746 \\
+Adaptive Top-10 & 1.025 & 0.429 & 0.206 & 1.969 \\
+Bear-Gated Reliability MVO & 0.918 & 0.779 & 0.432 & 1.871 \\
+Bear-Gated Reliability MVO (smoothed) & 0.934 & 0.723 & 0.271 & 1.782 \\
+Black-Litterman & 1.107 & 0.114 & 0.025 & 1.394 \\
+Confidence-gated TC MVO & 0.792 & 0.726 & 0.450 & 1.720 \\
+Crash-Gated Reliability MVO & 0.911 & 0.776 & 0.435 & 1.857 \\
+Crash-Gated Reliability MVO Soft Gate & 0.917 & 0.786 & 0.425 & 1.887 \\
+Deep Adaptive Top-10 & 0.917 & 0.809 & \textbf{0.596} & 1.888 \\
+Deep Rank Top-10 & 0.917 & 0.809 & 0.441 & 1.854 \\
+Deep Robust MVO & 0.917 & 0.814 & 0.504 & \textbf{2.005} \\
+Drawdown-guarded deep MVO & 0.944 & 0.789 & 0.320 & 1.832 \\
+Dynamic-Cap MVO & 0.922 & \textbf{0.817} & 0.506 & 2.004 \\
+Equal Weight & 0.636 & 0.509 & -0.425 & 1.591 \\
+Extreme-stress memory MVO & 0.917 & 0.807 & 0.483 & 1.746 \\
+Full-universe GMV (repriced) & 0.780 & -0.079 & -0.507 & 1.310 \\
+GMV & 1.078 & 0.037 & -0.028 & 1.366 \\
+GMV (historical candidate pool) & 1.011 & 0.480 & -0.320 & 1.796 \\
+GMV (historical full universe) & 0.781 & -0.079 & -0.508 & 1.310 \\
+HRP & 1.078 & 0.121 & 0.070 & 1.450 \\
+Historical VIX-only & 0.919 & 0.814 & 0.494 & 1.867 \\
+Historical standard MVO & 0.920 & 0.813 & 0.517 & 1.842 \\
+Inverse Volatility & 0.632 & 0.400 & -0.440 & 1.558 \\
+Minimum CVaR & \textbf{1.215} & 0.301 & 0.061 & 1.369 \\
+QQQ & 0.630 & 0.422 & -0.611 & 1.653 \\
+Rank Top-10 & 1.025 & 0.430 & 0.158 & 1.620 \\
+Rank-GMV & 1.078 & 0.037 & -0.028 & 1.366 \\
+Rank-MVO & 1.013 & 0.055 & -0.062 & 1.398 \\
+Return-preserving crash-gated MVO & 0.916 & 0.792 & 0.433 & 1.911 \\
+Risk Parity / ERC & 1.065 & 0.338 & 0.110 & 1.541 \\
+SPY & 0.516 & 0.310 & -0.655 & 1.419 \\
+Standard Deep MVO & 0.920 & 0.813 & 0.517 & 1.842 \\
+VTI & 0.310 & 0.193 & -0.672 & 1.355 \\
+\bottomrule
+\end{tabular}
+\caption{All 33 financial references. Phase Sharpe in the four observed states. H3 execution, identical scope dates and fixed 6-bp fees. Returns average terminal wealth across the three nonoverlapping phases; MDD is the most negative phase drawdown, including initial capital. Positive return and less-negative MDD are preferable. State Sharpe is descriptive; the four state counts are 683/479/109/255. Bold identifies a largest point estimate within a stage (or among references), not significance. Reference forecasts and universes can differ, so same-date levels provide financial context rather than a causal reliability effect.}
+\label{tab:core_states_references}
+\end{table*}
+
+\begin{table*}[p]
+\centering\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+Portfolio & 2019 & 2020 & 2021 & 2022 & 2023 & 2024 & 2025 \\
+\midrule
+Adaptive Risk-MVO & +6.7 & +43.7 & +17.7 & -13.0 & +23.9 & +17.6 & +5.1 \\
+Adaptive Top-10 & +10.0 & \textbf{+50.0} & +13.9 & -14.5 & \textbf{+46.9} & +18.6 & +18.7 \\
+Bear-Gated Reliability MVO & +10.0 & +40.7 & +24.3 & -15.5 & +39.9 & +16.6 & +26.1 \\
+Bear-Gated Reliability MVO (smoothed) & +9.4 & +35.2 & +24.3 & -18.1 & +38.9 & +16.2 & +25.3 \\
+Black-Litterman & +8.7 & +27.0 & +15.0 & -12.3 & +26.3 & +16.7 & +8.3 \\
+Confidence-gated TC MVO & +3.1 & +33.6 & +23.2 & -15.9 & +26.0 & +18.7 & +17.4 \\
+Crash-Gated Reliability MVO & +10.0 & +40.8 & +24.2 & -15.7 & +39.6 & +16.6 & +25.4 \\
+Crash-Gated Reliability MVO Soft Gate & +10.0 & +41.1 & +24.3 & -15.2 & +39.9 & +16.6 & +26.1 \\
+Deep Adaptive Top-10 & \textbf{+10.8} & +43.3 & +21.6 & -14.3 & +40.5 & +19.0 & +32.1 \\
+Deep Rank Top-10 & \textbf{+10.8} & +40.4 & +22.0 & -14.0 & +40.5 & \textbf{+19.6} & +32.2 \\
+Deep Robust MVO & +10.7 & +42.7 & +23.6 & -11.3 & +40.7 & +17.5 & +32.1 \\
+Drawdown-guarded deep MVO & +10.2 & +36.2 & +23.3 & -14.6 & +39.8 & +16.7 & +27.0 \\
+Dynamic-Cap MVO & +10.8 & +43.3 & +23.7 & -12.2 & +40.7 & +17.5 & +32.1 \\
+Equal Weight & +8.1 & +16.2 & +19.7 & -21.8 & +31.7 & +11.2 & +16.4 \\
+Extreme-stress memory MVO & +10.0 & +36.0 & +23.8 & -13.7 & +40.2 & +16.6 & +26.6 \\
+Full-universe GMV (repriced) & -0.1 & +7.1 & +12.8 & \textbf{-4.3} & +3.3 & +12.2 & +7.7 \\
+GMV & +5.8 & +26.1 & +16.9 & -12.2 & +23.1 & +16.4 & +5.5 \\
+GMV (historical candidate pool) & +5.2 & +25.2 & \textbf{+25.8} & -10.5 & +15.7 & +17.3 & +17.4 \\
+GMV (historical full universe) & -0.1 & +7.0 & +12.7 & -4.3 & +3.3 & +12.3 & +7.7 \\
+HRP & +6.7 & +29.1 & +16.1 & -14.2 & +29.6 & +16.5 & +9.1 \\
+Historical VIX-only & +10.7 & +38.9 & +23.1 & -12.2 & +40.7 & +17.5 & +32.4 \\
+Historical standard MVO & +10.7 & +39.8 & +23.2 & -12.7 & +40.7 & +17.5 & \textbf{+32.7} \\
+Inverse Volatility & +5.8 & +13.7 & +19.7 & -19.0 & +23.1 & +10.7 & +13.8 \\
+Minimum CVaR & +7.3 & +25.9 & +19.1 & -16.1 & +43.1 & +16.8 & +15.8 \\
+QQQ & +6.8 & +28.3 & +18.6 & -31.0 & +44.1 & +12.9 & +6.6 \\
+Rank Top-10 & +10.4 & +34.5 & +13.7 & -14.6 & \textbf{+46.9} & +18.6 & +19.1 \\
+Rank-GMV & +5.8 & +26.1 & +16.9 & -12.2 & +23.1 & +16.4 & +5.5 \\
+Rank-MVO & +7.1 & +30.6 & +16.8 & -14.2 & +23.9 & +17.5 & +5.2 \\
+Return-preserving crash-gated MVO & +10.1 & +39.1 & +24.3 & -14.8 & +39.9 & +16.6 & +26.4 \\
+Risk Parity / ERC & +8.5 & +31.1 & +15.2 & -12.0 & +36.7 & +17.4 & +12.6 \\
+SPY & +4.2 & +7.3 & +20.1 & -19.0 & +18.7 & +13.1 & +7.0 \\
+Standard Deep MVO & +10.7 & +39.8 & +23.2 & -12.7 & +40.7 & +17.5 & \textbf{+32.7} \\
+VTI & +3.4 & +8.6 & +14.2 & -21.6 & +18.9 & +11.1 & +5.6 \\
+\bottomrule
+\end{tabular}
+\caption{All 33 financial references. Cumulative net phase return (percent) by calendar year. H3 execution, identical scope dates and fixed 6-bp fees. Returns average terminal wealth across the three nonoverlapping phases; MDD is the most negative phase drawdown, including initial capital. Positive return and less-negative MDD are preferable. State Sharpe is descriptive; the four state counts are 683/479/109/255. Bold identifies a largest point estimate within a stage (or among references), not significance. Reference forecasts and universes can differ, so same-date levels provide financial context rather than a causal reliability effect.}
+\label{tab:core_years_references}
+\end{table*}
+
+\begin{table*}[p]
+\centering\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Portfolio & \shortstack{Full OOS\\Return} & \shortstack{Full OOS\\MDD} & \shortstack{2020\\Return} & \shortstack{2020\\MDD} & \shortstack{2022\\Return} & \shortstack{2022\\MDD} & \shortstack{COVID\\Return} & \shortstack{COVID\\MDD} \\
+\midrule
+Adaptive Risk-MVO & +137.8 & -34.7 & +43.7 & \textbf{-29.1} & -13.0 & -34.6 & \textbf{-7.8} & \textbf{-29.1} \\
+Adaptive Top-10 & +226.8 & -33.1 & \textbf{+50.0} & -29.8 & -14.5 & -33.1 & -8.0 & -29.8 \\
+Bear-Gated Reliability MVO & +237.9 & -32.0 & +40.7 & -32.0 & -15.5 & -28.7 & -12.1 & -32.0 \\
+Bear-Gated Reliability MVO (smoothed) & +207.3 & -33.1 & +35.2 & -33.1 & -18.1 & -30.1 & -12.9 & -33.1 \\
+Black-Litterman & +118.1 & -35.5 & +27.0 & -35.5 & -12.3 & -34.6 & -18.2 & -35.5 \\
+Confidence-gated TC MVO & +150.1 & -34.8 & +33.6 & -34.8 & -15.9 & -31.6 & -13.6 & -34.8 \\
+Crash-Gated Reliability MVO & +233.8 & -32.0 & +40.8 & -32.0 & -15.7 & -29.3 & -12.2 & -32.0 \\
+Crash-Gated Reliability MVO Soft Gate & +241.3 & -32.0 & +41.1 & -32.0 & -15.2 & -28.9 & -12.1 & -32.0 \\
+Deep Adaptive Top-10 & +265.4 & -32.7 & +43.3 & -32.7 & -14.3 & -30.5 & -14.1 & -32.7 \\
+Deep Rank Top-10 & +261.9 & -31.9 & +40.4 & -31.9 & -14.0 & -29.8 & -14.7 & -31.9 \\
+Deep Robust MVO & \textbf{+279.8} & -33.2 & +42.7 & -33.2 & -11.3 & -26.4 & -14.1 & -33.2 \\
+Drawdown-guarded deep MVO & +230.1 & -32.1 & +36.2 & -32.1 & -14.6 & -30.3 & -13.4 & -32.1 \\
+Dynamic-Cap MVO & +279.2 & -33.3 & +43.3 & -33.3 & -12.2 & -26.8 & -14.0 & -33.3 \\
+Equal Weight & +101.2 & -33.9 & +16.2 & -33.9 & -21.8 & -33.1 & -13.4 & -33.9 \\
+Extreme-stress memory MVO & +232.1 & -33.9 & +36.0 & -33.9 & -13.7 & -28.5 & -16.8 & -33.9 \\
+Full-universe GMV (repriced) & +43.6 & -32.6 & +7.1 & -32.6 & \textbf{-4.3} & \textbf{-21.0} & -15.6 & -32.4 \\
+GMV & +103.7 & -36.1 & +26.1 & -32.3 & -12.2 & -36.1 & -17.1 & -32.2 \\
+GMV (historical candidate pool) & +136.2 & -33.6 & +25.2 & -33.6 & -10.5 & -26.5 & -12.4 & -33.4 \\
+GMV (historical full universe) & +43.6 & -32.6 & +7.0 & -32.6 & -4.3 & -21.0 & -15.6 & -32.4 \\
+HRP & +122.6 & -37.5 & +29.1 & -35.1 & -14.2 & -37.5 & -18.1 & -35.1 \\
+Historical VIX-only & +265.7 & -33.9 & +38.9 & -33.9 & -12.2 & -27.2 & -15.7 & -33.9 \\
+Historical standard MVO & +266.3 & -33.8 & +39.8 & -33.8 & -12.7 & -27.8 & -15.5 & -33.8 \\
+Inverse Volatility & +81.3 & -33.0 & +13.7 & -33.0 & -19.0 & -30.7 & -13.5 & -33.0 \\
+Minimum CVaR & +156.5 & -34.8 & +25.9 & -34.8 & -16.1 & -34.2 & -16.5 & -34.8 \\
+QQQ & +94.7 & -39.3 & +28.3 & -29.2 & -31.0 & -37.4 & -11.7 & -29.2 \\
+Rank Top-10 & +194.6 & -37.0 & +34.5 & -37.0 & -14.6 & -35.8 & -18.6 & -37.0 \\
+Rank-GMV & +103.7 & -36.1 & +26.1 & -32.3 & -12.2 & -36.1 & -17.1 & -32.2 \\
+Rank-MVO & +110.9 & -37.1 & +30.6 & -32.3 & -14.2 & -37.1 & -16.9 & -32.3 \\
+Return-preserving crash-gated MVO & +237.6 & \textbf{-31.3} & +39.1 & -31.3 & -14.8 & -28.0 & -12.1 & -31.3 \\
+Risk Parity / ERC & +157.6 & -35.5 & +31.1 & -35.5 & -12.0 & -35.3 & -18.4 & -35.5 \\
+SPY & +56.1 & -32.7 & +7.3 & -32.7 & -19.0 & -29.3 & -15.4 & -32.7 \\
+Standard Deep MVO & +266.3 & -33.8 & +39.8 & -33.8 & -12.7 & -27.8 & -15.5 & -33.8 \\
+VTI & +40.4 & -34.2 & +8.6 & -34.2 & -21.6 & -31.1 & -16.0 & -34.2 \\
+\bottomrule
+\end{tabular}
+\caption{All 33 financial references. Cumulative net phase return and worst-phase maximum drawdown (percent). H3 execution, identical scope dates and fixed 6-bp fees. Returns average terminal wealth across the three nonoverlapping phases; MDD is the most negative phase drawdown, including initial capital. Positive return and less-negative MDD are preferable. State Sharpe is descriptive; the four state counts are 683/479/109/255. Bold identifies a largest point estimate within a stage (or among references), not significance. Reference forecasts and universes can differ, so same-date levels provide financial context rather than a causal reliability effect.}
+\label{tab:core_stress_references}
+\end{table*}

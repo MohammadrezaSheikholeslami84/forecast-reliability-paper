@@ -1,0 +1,27 @@
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lllrrrrr}
+\toprule
+Year/state & Action & Stock & $N_{act}$ & Stock H3 & $\Delta w$ & PnL & Frequency \\
+\midrule
+2020 / H/H & Added & JNJ & 31 & +255.61 & \textbf{+10.00} & +2.564 & 10.0 \\
+2020 / H/H & Removed & BA & 7 & -1634.07 & -5.12 & +2.250 & 2.3 \\
+2020 / H/L & Added & NKE & 11 & -146.65 & \textbf{+10.00} & -0.840 & 5.7 \\
+2020 / H/L & Removed & BKNG & 7 & -401.93 & -8.75 & +1.368 & 3.6 \\
+2020 / L/H & Added & UNH & 4 & +350.83 & +9.01 & +1.500 & 4.2 \\
+2020 / L/H & Removed & TSLA & 10 & +365.52 & -4.99 & -1.562 & 10.4 \\
+2020 / L/L & Added & NEE & 13 & +169.24 & \textbf{+10.00} & +1.560 & 9.2 \\
+2020 / L/L & Removed & TSLA & 10 & +932.70 & -4.44 & -2.682 & 7.1 \\
+2022 / H/H & Added & KO & 35 & -130.41 & +9.88 & -1.590 & 12.0 \\
+2022 / H/H & Removed & PYPL & 57 & +133.06 & -7.93 & -2.401 & 19.6 \\
+2022 / H/L & Added & JNJ & 28 & -98.58 & \textbf{+10.00} & -2.140 & 21.7 \\
+2022 / H/L & Removed & AMAT & 3 & +479.35 & -6.83 & -1.212 & 2.3 \\
+2022 / L/H & Added & AVGO & 14 & -183.51 & +9.15 & -1.830 & 11.4 \\
+2022 / L/H & Removed & META & 16 & -164.45 & -4.75 & +1.904 & 13.0 \\
+2022 / L/L & Added & C & 12 & -323.66 & +7.48 & -1.448 & 6.1 \\
+2022 / L/L & Removed & INTC & 15 & -403.36 & -6.11 & +2.098 & 7.6 \\
+\bottomrule
+\end{tabular}
+\caption{Dated stock-action illustrations for Total Selection+Allocation, Direct Return, K=15 and VIX scaling. Each year/state/action reports the largest absolute gross contributor, which may be positive or negative; this is an ex-post display rule, not stock selection. $N_{act}$ counts action observations over three seeds. Stock H3 is the mean subsequent stock return on those observations (bp), $\Delta w$ is the conditional mean weight change (pp), PnL is the all-calendar mean matched contribution (bp), and Frequency is percent of calendar seed-dates. L/L identifies calm low-VIX/low-burden dates. Action returns are not annual buy-and-hold returns. The complete table retains all names, years, states, definitions, placements and individual seeds.}
+\label{tab:dated_removed_added_examples}
+\end{table*}

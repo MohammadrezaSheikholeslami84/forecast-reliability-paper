@@ -1,0 +1,89 @@
+
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lllrrrrrr}
+\toprule
+Score / stage & State & $N$ & P95 $|\Delta w|$ & Cuts $>50\%$ & Exits & $\Delta$tail & Downward & Tail PnL \\
+\midrule
+Aleatoric / Select & Joint & 255 & 5.86 & 39.9 & 36.6 & -0.63 & 96.0 & -0.56 \\
+Aleatoric / Select & Extreme & 70 & 6.24 & 45.6 & 42.1 & -0.72 & 98.1 & -2.09 \\
+Epistemic / Select & Joint & 255 & \textbf{10.00} & 53.7 & 52.3 & -1.48 & 97.9 & -0.63 \\
+Epistemic / Select & Extreme & 70 & \textbf{10.00} & 65.4 & 64.1 & -1.85 & 98.8 & -3.16 \\
+Total/Downside / Select & Joint & 255 & 5.86 & 39.6 & 36.3 & -0.63 & 96.0 & -0.58 \\
+Total/Downside / Select & Extreme & 70 & 6.24 & 44.6 & 41.1 & -0.71 & 98.1 & -2.16 \\
+Q75 / Select & Joint & 255 & 5.86 & 39.6 & 36.3 & -0.63 & 96.0 & -0.58 \\
+Q75 / Select & Extreme & 70 & 6.24 & 44.6 & 41.1 & -0.71 & 98.1 & -2.16 \\
+Boundary / Select & Joint & 255 & \textbf{10.00} & 95.4 & 95.4 & \textbf{-6.23} & 100.0 & -5.28 \\
+Boundary / Select & Extreme & 70 & \textbf{10.00} & 93.5 & 93.5 & -5.99 & 100.0 & \textbf{-10.91} \\
+Membership / Select & Joint & 255 & 0.00 & N.A. & N.A. & +0.00 & N.A. & +0.00 \\
+Membership / Select & Extreme & 70 & 0.00 & N.A. & N.A. & +0.00 & N.A. & +0.00 \\
+\bottomrule
+\end{tabular}
+\caption{Complete seven-definition tail-weight audit: Select. P95 and tail exposure changes are percentage points; cut, exit and downward shares are percentages; gross tail PnL is H3 bp. Definitions and denominators follow Table~\ref{tab:tail_weight_mechanics}. Each cell uses its own matched VIX-aware control. The shared Total/Downside row represents two numerically equivalent definitions, both retained separately in the complete ledger. Other reported statistics and absolute/matched financial metrics are preserved in the complete numerical ledger.}
+\end{table*}
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lllrrrrrr}
+\toprule
+Score / stage & State & $N$ & P95 $|\Delta w|$ & Cuts $>50\%$ & Exits & $\Delta$tail & Downward & Tail PnL \\
+\midrule
+Aleatoric / Allocate & Joint & 255 & 4.43 & 43.2 & 28.2 & -0.67 & 100.0 & -1.12 \\
+Aleatoric / Allocate & Extreme & 70 & 3.44 & 31.6 & 21.1 & -0.54 & 100.0 & +0.33 \\
+Epistemic / Allocate & Joint & 255 & 9.22 & 49.3 & 34.3 & -1.29 & 100.0 & -0.62 \\
+Epistemic / Allocate & Extreme & 70 & \textbf{10.00} & 57.7 & 38.5 & -1.63 & 100.0 & -1.06 \\
+Total/Downside / Allocate & Joint & 255 & 4.44 & 43.4 & 27.4 & -0.67 & 100.0 & -1.13 \\
+Total/Downside / Allocate & Extreme & 70 & 3.47 & 30.4 & 19.6 & -0.53 & 100.0 & +0.28 \\
+Q75 / Allocate & Joint & 255 & 4.44 & 43.4 & 27.4 & -0.67 & 100.0 & -1.13 \\
+Q75 / Allocate & Extreme & 70 & 3.47 & 30.4 & 19.6 & -0.53 & 100.0 & +0.28 \\
+Boundary / Allocate & Joint & 255 & \textbf{10.00} & 36.2 & 29.0 & -2.03 & 100.0 & -2.51 \\
+Boundary / Allocate & Extreme & 70 & \textbf{10.00} & 39.2 & 32.0 & \textbf{-2.37} & 100.0 & \textbf{-4.74} \\
+Membership / Allocate & Joint & 255 & 0.00 & N.A. & N.A. & +0.00 & N.A. & +0.00 \\
+Membership / Allocate & Extreme & 70 & 0.00 & N.A. & N.A. & +0.00 & N.A. & +0.00 \\
+\bottomrule
+\end{tabular}
+\caption{Complete seven-definition tail-weight audit: Allocate. P95 and tail exposure changes are percentage points; cut, exit and downward shares are percentages; gross tail PnL is H3 bp. Definitions and denominators follow Table~\ref{tab:tail_weight_mechanics}. Each cell uses its own matched VIX-aware control. The shared Total/Downside row represents two numerically equivalent definitions, both retained separately in the complete ledger. Other reported statistics and absolute/matched financial metrics are preserved in the complete numerical ledger.}
+\end{table*}
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lllrrrrrr}
+\toprule
+Score / stage & State & $N$ & P95 $|\Delta w|$ & Cuts $>50\%$ & Exits & $\Delta$tail & Downward & Tail PnL \\
+\midrule
+Aleatoric / Both & Joint & 255 & 7.65 & 64.8 & 50.2 & -1.12 & 100.0 & -1.49 \\
+Aleatoric / Both & Extreme & 70 & 8.31 & 64.9 & 52.6 & -1.09 & 100.0 & -1.29 \\
+Epistemic / Both & Joint & 255 & \textbf{10.00} & 69.7 & 63.0 & -2.00 & 100.0 & -1.28 \\
+Epistemic / Both & Extreme & 70 & \textbf{10.00} & 76.9 & 69.2 & -2.27 & 99.8 & -2.96 \\
+Total/Downside / Both & Joint & 255 & 7.66 & 65.1 & 50.0 & -1.12 & 100.0 & -1.50 \\
+Total/Downside / Both & Extreme & 70 & 8.31 & 64.3 & 51.8 & -1.08 & 100.0 & -1.34 \\
+Q75 / Both & Joint & 255 & 7.66 & 65.1 & 50.0 & -1.12 & 100.0 & -1.50 \\
+Q75 / Both & Extreme & 70 & 8.31 & 64.3 & 51.8 & -1.08 & 100.0 & -1.34 \\
+Boundary / Both & Joint & 255 & \textbf{10.00} & 96.1 & 95.9 & \textbf{-6.26} & 100.0 & -5.18 \\
+Boundary / Both & Extreme & 70 & \textbf{10.00} & 94.1 & 93.5 & -6.05 & 100.0 & \textbf{-10.61} \\
+Membership / Both & Joint & 255 & 0.00 & N.A. & N.A. & +0.00 & N.A. & +0.00 \\
+Membership / Both & Extreme & 70 & 0.00 & N.A. & N.A. & +0.00 & N.A. & +0.00 \\
+\bottomrule
+\end{tabular}
+\caption{Complete seven-definition tail-weight audit: Both. P95 and tail exposure changes are percentage points; cut, exit and downward shares are percentages; gross tail PnL is H3 bp. Definitions and denominators follow Table~\ref{tab:tail_weight_mechanics}. Each cell uses its own matched VIX-aware control. The shared Total/Downside row represents two numerically equivalent definitions, both retained separately in the complete ledger. Other reported statistics and absolute/matched financial metrics are preserved in the complete numerical ledger.}
+\end{table*}
+\begin{table*}[!htbp]
+\centering\small
+\begin{tabular}{lllrrrrrr}
+\toprule
+Score / stage & State & $N$ & P95 $|\Delta w|$ & Cuts $>50\%$ & Exits & $\Delta$tail & Downward & Tail PnL \\
+\midrule
+Aleatoric / Reweight & Joint & 255 & 5.18 & 30.5 & 0.0 & -0.28 & 59.6 & -1.24 \\
+Aleatoric / Reweight & Extreme & 70 & 4.92 & 28.1 & 0.0 & -0.24 & 58.5 & -0.94 \\
+Epistemic / Reweight & Joint & 255 & 5.81 & 31.7 & 0.0 & -0.88 & 73.2 & -1.08 \\
+Epistemic / Reweight & Extreme & 70 & 5.05 & 24.4 & 0.0 & -0.76 & 70.9 & -1.47 \\
+Total/Downside / Reweight & Joint & 255 & 5.20 & 30.7 & 0.0 & -0.28 & 59.5 & -1.23 \\
+Total/Downside / Reweight & Extreme & 70 & 4.92 & 28.6 & 0.0 & -0.24 & 58.4 & -0.93 \\
+Q75 / Reweight & Joint & 255 & 5.20 & 30.7 & 0.0 & -0.28 & 59.5 & -1.23 \\
+Q75 / Reweight & Extreme & 70 & 4.92 & 28.6 & 0.0 & -0.24 & 58.4 & -0.93 \\
+Boundary / Reweight & Joint & 255 & \textbf{7.36} & 33.4 & 0.0 & \textbf{-2.80} & 92.9 & -2.31 \\
+Boundary / Reweight & Extreme & 70 & 7.01 & 28.1 & 0.0 & -2.57 & 91.8 & \textbf{-4.62} \\
+Membership / Reweight & Joint & 255 & 0.00 & N.A. & N.A. & +0.00 & N.A. & +0.00 \\
+Membership / Reweight & Extreme & 70 & 0.00 & N.A. & N.A. & +0.00 & N.A. & +0.00 \\
+\bottomrule
+\end{tabular}
+\caption{Complete seven-definition tail-weight audit: Reweight. P95 and tail exposure changes are percentage points; cut, exit and downward shares are percentages; gross tail PnL is H3 bp. Definitions and denominators follow Table~\ref{tab:tail_weight_mechanics}. Each cell uses its own matched VIX-aware control. The shared Total/Downside row represents two numerically equivalent definitions, both retained separately in the complete ledger. Other reported statistics and absolute/matched financial metrics are preserved in the complete numerical ledger.}
+\end{table*}

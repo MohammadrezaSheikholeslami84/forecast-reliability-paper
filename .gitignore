@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+private-input-aliases.json
+__pycache__/
+.ipynb_checkpoints/
+*.log
+*.aux
+*.out
+*.synctex.gz
+.DS_Store

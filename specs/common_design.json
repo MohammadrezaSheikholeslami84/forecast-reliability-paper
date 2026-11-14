@@ -1,0 +1,24 @@
+{
+  "horizon_sessions": 3,
+  "oos_dates": 1566,
+  "folds": 26,
+  "seeds": [
+    84210,
+    84211,
+    84212
+  ],
+  "candidates": 20,
+  "selection_k": 15,
+  "weight_cap": 0.1,
+  "fixed_roundtrip_bps": 6,
+  "turnover_oneway_bps": 3,
+  "ce_evaluation_gamma": 2,
+  "state_counts": [
+    683,
+    479,
+    109,
+    255
+  ],
+  "burden_warmup_dates": 40,
+  "not_confirmatory_holdout": true
+}

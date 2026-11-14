@@ -1,0 +1,128 @@
+\begin{thebibliography}{20}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Carl et~al.(2026)Carl, Kopeliovich, Pokojovy, and
+  Shea}]{carl2026regimes}
+Carl, U.; Kopeliovich, Y.; Pokojovy, M.; and Shea, K. 2026.
+\newblock Regimes Matter: Regime-Based Dynamic Asset Allocation Using Neural
+  Networks.
+\newblock \emph{Financial Analysts Journal}, 82(4): 57--79.
+
+\bibitem[{Cho(2026)}]{cho2026uncertainty}
+Cho, W. 2026.
+\newblock When uncertainty doesn't help: Operator learning ignores belief
+  uncertainty in portfolio optimization.
+\newblock \emph{Finance Research Open}, 2(2): 100107.
+
+\bibitem[{Donti, Amos, and Kolter(2017)}]{donti2017task}
+Donti, P.~L.; Amos, B.; and Kolter, J.~Z. 2017.
+\newblock Task-Based End-to-End Model Learning in Stochastic Optimization.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~30, 5484--5494. Long Beach, California, USA: Curran Associates, Inc.
+
+\bibitem[{Eggen et~al.(2026)Eggen, Espe, Grude, Risstad, and
+  Sandberg}]{eggen2026financial}
+Eggen, S.; Espe, T.~J.; Grude, K.; Risstad, M.; and Sandberg, R. 2026.
+\newblock Financial Time Series Uncertainty: A Review of Probabilistic AI
+  Applications.
+\newblock \emph{Journal of Economic Surveys}, 40(2): 915--953.
+\newblock First published online 5 October 2025.
+
+\bibitem[{Elmachtoub and Grigas(2022)}]{elmachtoub2022smart}
+Elmachtoub, A.~N.; and Grigas, P. 2022.
+\newblock Smart ``Predict, then Optimize''.
+\newblock \emph{Management Science}, 68(1): 9--26.
+
+\bibitem[{Etcil, Koluk{\i}sa, and
+  Bak{\i}r~G{\"u}ng{\"o}r(2026)}]{etcil2026uncertainty}
+Etcil, M.; Koluk{\i}sa, B.; and Bak{\i}r~G{\"u}ng{\"o}r, B. 2026.
+\newblock Uncertainty-aware stock selection and portfolio optimization with
+  deep learning-based return prediction.
+\newblock \emph{Annals of Operations Research}.
+
+\bibitem[{Gal and Ghahramani(2016)}]{gal2016dropout}
+Gal, Y.; and Ghahramani, Z. 2016.
+\newblock Dropout as a Bayesian Approximation: Representing Model Uncertainty
+  in Deep Learning.
+\newblock In \emph{Proceedings of the 33rd International Conference on Machine
+  Learning}, volume~48 of \emph{Proceedings of Machine Learning Research},
+  1050--1059. New York, New York, USA: PMLR.
+
+\bibitem[{Gneiting and Katzfuss(2014)}]{gneiting2014probabilistic}
+Gneiting, T.; and Katzfuss, M. 2014.
+\newblock Probabilistic Forecasting.
+\newblock \emph{Annual Review of Statistics and Its Application}, 1: 125--151.
+
+\bibitem[{Gneiting et~al.(2023)Gneiting, Wolffram, Resin, Kraus, Bracher,
+  Dimitriadis, Hagenmeyer, Jordan, Lerch, Phipps, and
+  Schienle}]{gneiting2023quantiles}
+Gneiting, T.; Wolffram, D.; Resin, J.; Kraus, K.; Bracher, J.; Dimitriadis, T.;
+  Hagenmeyer, V.; Jordan, A.~I.; Lerch, S.; Phipps, K.; and Schienle, M. 2023.
+\newblock Model Diagnostics and Forecast Evaluation for Quantiles.
+\newblock \emph{Annual Review of Statistics and Its Application}, 10: 597--621.
+
+\bibitem[{Hewamalage, Ackermann, and Bergmeir(2023)}]{hewamalage2023evaluation}
+Hewamalage, H.; Ackermann, K.; and Bergmeir, C. 2023.
+\newblock Forecast Evaluation for Data Scientists: Common Pitfalls and Best
+  Practices.
+\newblock \emph{Data Mining and Knowledge Discovery}, 37: 788--832.
+
+\bibitem[{Holm(1979)}]{holm1979simple}
+Holm, S. 1979.
+\newblock A Simple Sequentially Rejective Multiple Test Procedure.
+\newblock \emph{Scandinavian Journal of Statistics}, 6(2): 65--70.
+
+\bibitem[{Kendall and Gal(2017)}]{kendall2017uncertainties}
+Kendall, A.; and Gal, Y. 2017.
+\newblock What Uncertainties Do We Need in Bayesian Deep Learning for Computer
+  Vision?
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~30, 5574--5584. Long Beach, California, USA: Curran Associates, Inc.
+
+\bibitem[{Kouloumpris, Moutsianas, and Vlahavas(2024)}]{kouloumpris2024saber}
+Kouloumpris, E.; Moutsianas, K.; and Vlahavas, I. 2024.
+\newblock {SABER}: Stochastic-Aware Bootstrap Ensemble Ranking for portfolio
+  management.
+\newblock \emph{Expert Systems with Applications}, 249: 123637.
+
+\bibitem[{Ledoit and Wolf(2004)}]{ledoit2004well}
+Ledoit, O.; and Wolf, M. 2004.
+\newblock A Well-Conditioned Estimator for Large-Dimensional Covariance
+  Matrices.
+\newblock \emph{Journal of Multivariate Analysis}, 88(2): 365--411.
+
+\bibitem[{Lin and Sun(2026)}]{lin2026entropic}
+Lin, F.; and Sun, H. 2026.
+\newblock Information-Entropic Deep Learning with Gaussian Process
+  Regularisation for Uncertainty-Aware Quantitative Trading.
+\newblock \emph{Entropy}, 28(5): 485.
+
+\bibitem[{Liu et~al.(2026)Liu, Luo, Wang, and
+  Zhang}]{liu2026uncertaintysorting}
+Liu, Y.; Luo, Y.; Wang, Z.; and Zhang, X. 2026.
+\newblock Uncertainty-Adjusted Sorting for Asset Pricing with Machine Learning.
+\newblock Preprint, arXiv:2601.00593.
+
+\bibitem[{Markowitz(1952)}]{markowitz1952portfolio}
+Markowitz, H. 1952.
+\newblock Portfolio Selection.
+\newblock \emph{The Journal of Finance}, 7(1): 77--91.
+
+\bibitem[{Politis and Romano(1992)}]{politis1992circular}
+Politis, D.~N.; and Romano, J.~P. 1992.
+\newblock A Circular Block-Resampling Procedure for Stationary Data.
+\newblock In LePage, R.; and Billard, L., eds., \emph{Exploring the Limits of
+  Bootstrap}, 263--270. New York, NY, USA: John Wiley \& Sons.
+
+\bibitem[{Rockafellar and Uryasev(2000)}]{rockafellar2000cvar}
+Rockafellar, R.~T.; and Uryasev, S. 2000.
+\newblock Optimization of Conditional Value-at-Risk.
+\newblock \emph{Journal of Risk}, 2(3): 21--41.
+
+\bibitem[{Sanderink(2026)}]{sanderink2026alpha}
+Sanderink, U. 2026.
+\newblock When Alpha Breaks: Two-Level Uncertainty for Safe Deployment of
+  Cross-Sectional Stock Rankers.
+\newblock Preprint, arXiv:2603.13252.
+
+\end{thebibliography}

@@ -1,0 +1,93 @@
+
+\begin{table*}[!htbp]
+\centering
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Policy & Market state & Fixed: difference [95\% CI] & Holm $p$ & Turnover: difference [95\% CI] & Holm $p$ \\
+\midrule
+Epistemic / Reweight & Full OOS & +0.38 [-0.42, +1.14] & 1.000 & +0.42 [-0.34, +1.20] & 1.000 \\
+Epistemic / Reweight & Low / Low & +0.62 [-0.52, +1.86] & 1.000 & +0.67 [-0.49, +1.87] & 1.000 \\
+Epistemic / Reweight & Low / High & +0.18 [-1.20, +1.71] & 1.000 & +0.21 [-1.17, +1.63] & 1.000 \\
+Epistemic / Reweight & High / Low & +1.13 [-1.21, +3.79] & 1.000 & +1.16 [-1.13, +3.65] & 1.000 \\
+Epistemic / Reweight & High / High & +0.03 [-2.31, +2.29] & 1.000 & +0.04 [-2.15, +2.46] & 1.000 \\
+
+Total / Both & Full OOS & -1.42 [-2.73, -0.06] & 1.000 & -1.35 [-2.77, +0.00] & 1.000 \\
+Total / Both & Low / Low & -0.43 [-2.07, +1.32] & 1.000 & -0.35 [-2.08, +1.43] & 1.000 \\
+Total / Both & Low / High & -1.24 [-3.47, +1.20] & 1.000 & -1.19 [-3.37, +1.03] & 1.000 \\
+Total / Both & High / Low & -2.04 [-6.74, +2.52] & 1.000 & -2.00 [-6.41, +2.75] & 1.000 \\
+Total / Both & High / High & -3.52 [-7.91, +1.10] & 1.000 & -3.45 [-7.49, +0.95] & 1.000 \\
+
+Boundary / Allocation & Full OOS & -0.09 [-0.73, +0.58] & 1.000 & -0.09 [-0.73, +0.57] & 1.000 \\
+Boundary / Allocation & Low / Low & +0.12 [-0.63, +0.81] & 1.000 & +0.12 [-0.58, +0.84] & 1.000 \\
+Boundary / Allocation & Low / High & -0.16 [-1.37, +1.10] & 1.000 & -0.16 [-1.46, +1.03] & 1.000 \\
+Boundary / Allocation & High / Low & -0.39 [-1.76, +1.36] & 1.000 & -0.38 [-1.81, +1.24] & 1.000 \\
+Boundary / Allocation & High / High & -0.23 [-2.53, +2.14] & 1.000 & -0.22 [-2.70, +2.05] & 1.000 \\
+
+\bottomrule
+\end{tabular}
+\caption{Conditional score-reassignment diagnostic: certainty equivalent differences, actual policy minus the mean of 99 reassigned-score policies. All differences and confidence limits are H3 basis points. Market states list VIX / uncertainty burden. Fixed cost is 6 bp per H3 observation; turnover cost is 3 bp per one-way target-weight change. Intervals use 2,000 chronological circular-block draws of length 20, selecting one null path per draw, followed by the state mask. Holm correction covers the 30 contrasts within this metric across three policies, two costs and five scopes. Positive ES5 denotes a less negative tail outcome.}
+\label{tab:specificity_ce}
+\end{table*}
+
+\begin{table*}[!htbp]
+\centering
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Policy & Market state & Fixed: difference [95\% CI] & Holm $p$ & Turnover: difference [95\% CI] & Holm $p$ \\
+\midrule
+Epistemic / Reweight & Full OOS & +0.29 [-0.52, +1.03] & 1.000 & +0.32 [-0.43, +1.10] & 1.000 \\
+Epistemic / Reweight & Low / Low & +0.58 [-0.57, +1.83] & 1.000 & +0.63 [-0.54, +1.84] & 1.000 \\
+Epistemic / Reweight & Low / High & +0.09 [-1.32, +1.62] & 1.000 & +0.12 [-1.28, +1.54] & 1.000 \\
+Epistemic / Reweight & High / Low & +1.03 [-1.31, +3.64] & 1.000 & +1.06 [-1.20, +3.45] & 1.000 \\
+Epistemic / Reweight & High / High & -0.23 [-2.46, +1.91] & 1.000 & -0.21 [-2.36, +2.08] & 1.000 \\
+
+Total / Both & Full OOS & -1.61 [-2.93, -0.24] & 0.480 & -1.54 [-2.98, -0.19] & 0.928 \\
+Total / Both & Low / Low & -0.47 [-2.11, +1.28] & 1.000 & -0.40 [-2.13, +1.37] & 1.000 \\
+Total / Both & Low / High & -1.36 [-3.58, +1.08] & 1.000 & -1.31 [-3.51, +0.94] & 1.000 \\
+Total / Both & High / Low & -2.32 [-7.02, +2.19] & 1.000 & -2.28 [-6.69, +2.38] & 1.000 \\
+Total / Both & High / High & -4.21 [-8.72, +0.38] & 1.000 & -4.14 [-8.26, +0.33] & 1.000 \\
+
+Boundary / Allocation & Full OOS & -0.05 [-0.68, +0.63] & 1.000 & -0.05 [-0.68, +0.61] & 1.000 \\
+Boundary / Allocation & Low / Low & +0.13 [-0.63, +0.83] & 1.000 & +0.13 [-0.56, +0.86] & 1.000 \\
+Boundary / Allocation & Low / High & -0.12 [-1.32, +1.12] & 1.000 & -0.12 [-1.40, +1.06] & 1.000 \\
+Boundary / Allocation & High / Low & -0.36 [-1.72, +1.38] & 1.000 & -0.35 [-1.81, +1.29] & 1.000 \\
+Boundary / Allocation & High / High & -0.09 [-2.41, +2.22] & 1.000 & -0.08 [-2.47, +2.13] & 1.000 \\
+
+\bottomrule
+\end{tabular}
+\caption{Conditional score-reassignment diagnostic: mean H3 return differences, actual policy minus the mean of 99 reassigned-score policies. All differences and confidence limits are H3 basis points. Market states list VIX / uncertainty burden. Fixed cost is 6 bp per H3 observation; turnover cost is 3 bp per one-way target-weight change. Intervals use 2,000 chronological circular-block draws of length 20, selecting one null path per draw, followed by the state mask. Holm correction covers the 30 contrasts within this metric across three policies, two costs and five scopes. Positive ES5 denotes a less negative tail outcome.}
+\label{tab:specificity_mean_h3}
+\end{table*}
+
+\begin{table*}[!htbp]
+\centering
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Policy & Market state & Fixed: difference [95\% CI] & Holm $p$ & Turnover: difference [95\% CI] & Holm $p$ \\
+\midrule
+Epistemic / Reweight & Full OOS & +3.36 [-0.15, +8.02] & 1.000 & +3.37 [-0.15, +8.13] & 1.000 \\
+Epistemic / Reweight & Low / Low & +3.47 [-0.42, +7.69] & 1.000 & +3.51 [-0.46, +7.88] & 1.000 \\
+Epistemic / Reweight & Low / High & +3.30 [-2.23, +8.26] & 1.000 & +3.31 [-2.24, +8.75] & 1.000 \\
+Epistemic / Reweight & High / Low & +5.42 [-7.20, +28.03] & 1.000 & +5.44 [-7.18, +25.93] & 1.000 \\
+Epistemic / Reweight & High / High & +7.27 [-5.17, +17.74] & 1.000 & +7.14 [-4.85, +17.90] & 1.000 \\
+
+Total / Both & Full OOS & +3.82 [-4.87, +13.22] & 1.000 & +3.92 [-4.46, +12.57] & 1.000 \\
+Total / Both & Low / Low & +6.00 [-1.75, +13.30] & 1.000 & +6.11 [-1.77, +12.88] & 1.000 \\
+Total / Both & Low / High & +1.37 [-9.14, +15.52] & 1.000 & +1.45 [-8.90, +15.01] & 1.000 \\
+Total / Both & High / Low & +15.93 [-9.94, +49.03] & 1.000 & +16.02 [-8.84, +49.04] & 1.000 \\
+Total / Both & High / High & +9.48 [-18.01, +31.85] & 1.000 & +9.55 [-16.53, +30.69] & 1.000 \\
+
+Boundary / Allocation & Full OOS & -1.30 [-5.74, +2.51] & 1.000 & -1.27 [-5.49, +2.19] & 1.000 \\
+Boundary / Allocation & Low / Low & -0.62 [-3.97, +1.92] & 1.000 & -0.60 [-4.14, +1.96] & 1.000 \\
+Boundary / Allocation & Low / High & -1.10 [-7.24, +5.70] & 1.000 & -1.08 [-7.03, +5.35] & 1.000 \\
+Boundary / Allocation & High / Low & -0.61 [-4.99, +4.70] & 1.000 & -0.64 [-4.55, +4.99] & 1.000 \\
+Boundary / Allocation & High / High & -5.36 [-22.14, +6.44] & 1.000 & -5.46 [-22.71, +6.27] & 1.000 \\
+
+\bottomrule
+\end{tabular}
+\caption{Conditional score-reassignment diagnostic: worst-5\% H3 return differences, actual policy minus the mean of 99 reassigned-score policies. All differences and confidence limits are H3 basis points. Market states list VIX / uncertainty burden. Fixed cost is 6 bp per H3 observation; turnover cost is 3 bp per one-way target-weight change. Intervals use 2,000 chronological circular-block draws of length 20, selecting one null path per draw, followed by the state mask. Holm correction covers the 30 contrasts within this metric across three policies, two costs and five scopes. Positive ES5 denotes a less negative tail outcome.}
+\label{tab:specificity_es5}
+\end{table*}
