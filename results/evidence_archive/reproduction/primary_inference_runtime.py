@@ -138,7 +138,7 @@ def main():
     ret=pd.read_parquet(found['R21_ALL_DATED_RETURNS.parquet'])
     run_primary(ret,out,spec['bootstrap']['replications'],spec['bootstrap']['block_length_dates'],spec['bootstrap']['seed'])
     weight_audit(found['R21_ALL_STOCK_WEIGHTS.parquet'],out)
-    (out/'SEARCH_SELECTION_DISCLOSURE.txt').write_text('The frozen forecaster was selected after a historical search over 5,846 configurations. Reported Sharpe ratios are not deflated for that search; no selection-bias haircut has been applied. The count alone does not identify the effective independent trial count or trial-Sharpe distribution required for an honest deflated Sharpe estimate.')
+    (out/'SEARCH_SELECTION_DISCLOSURE.txt').write_text('The historical research included a search over 5,846 configurations; the exact selection map to this frozen forecaster is not independently established. Reported Sharpe ratios are not deflated for that search; no selection-bias haircut has been applied. The count alone does not identify the effective independent trial count or trial-Sharpe distribution required for an honest deflated Sharpe estimate.')
     compact=[p for p in out.iterdir() if p.suffix in ['.json','.csv','.txt']]
     assert sum(p.stat().st_size for p in compact)<=10485760
     (out/'COMPACT_DOWNLOAD_MANIFEST.json').write_text(json.dumps([{'name':p.name,'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in compact],indent=2))
