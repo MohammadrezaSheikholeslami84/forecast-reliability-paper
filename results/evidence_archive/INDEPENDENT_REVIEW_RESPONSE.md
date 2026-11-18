@@ -1,0 +1,9 @@
+# Independent-review response
+
+P0 — Abstract: fixed gamma2 qualifier, LL-only favorable primary tail support, adverse labels, equivalences and gamma10 point-estimate sign reversal. Actual annual magnitudes use phase compounding. Panel75 verified candidates is distinguished from unverified broad84-name formation. PIT/delist/news-vintage limitations remain substantive. Anonymous frontend independent verification remains unresolved.
+
+P1 — Readability: enlarged labels/cell numbers, moved inference to cell edges, clarified CE fill versus ES5 inference, replaced interval letter codes, added early Appendix navigation. All14 primary tail labels are disclosed as labels, not independent mechanisms. All nine economic measures remain in PRIMARY_112_ALL_NINE_METRICS.csv. New three-score raw error correlations and the350-point figure distinguish error validity from economic value. The new calendar analysis supplies missing risk-specific uncertainty without reusing primary p-values.
+
+P2 — Contribution: fixed forecasts, stage-matched controls, objective-specific temporal inference and a holdings-to-utility account. Active Share, tail cut/exit denominators, phase metrics, costs and score orientation are defined. All140 interval rows remain. No concatenated-market-state drawdown is fabricated. Historical mixed-budget/target baselines remain protocol-tagged in the archive. No training campaign was launched to chase a favorable p-value.
+
+Additional bounded provenance search parsed469 hash-distinct local notebooks and candidate trial-summary CSVs. A20-pass log belongs to an incompatible prospective/rank design; the initial84-name formation timestamp and comparable5846-trial ledger remain absent from the verified primary source chain. Details are retained locally, without publishing identifying filesystem paths.

@@ -1,0 +1,12 @@
+{
+  "status": "PASS_INDEPENDENT_CALENDAR_VALIDATION",
+  "point_estimates_checked": 672,
+  "maximum_absolute_level_or_contrast_error": 2.2737367544323206e-13,
+  "complete_primary_rows": 672,
+  "complete_sensitivity_rows": 2016,
+  "frozen_scientific_artifacts_unchanged": 19,
+  "rw_suffix_algorithm_parity": "PASS against accepted primary runtime on synthetic correlated/equivalent endpoints",
+  "primary_2022_rejections": 14,
+  "short_covid_sortino_nonestimable_sensitivity_rows": 28,
+  "not_confirmatory": true
+}

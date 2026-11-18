@@ -1,13 +1,12 @@
-# Unresolved scientific issues
+# Remaining scientific issues
 
-All specifically missing portfolio experiments requested for this revision have completed and passed their independent checks. The following are evidence limits, not experiments silently marked complete:
+The additional calendar calculations and numerical validation have completed. They do not establish alpha, a fresh holdout or a causal benefit.
 
-1. Executed MC environment overrides and original GPU-hours are not independently recovered. B=20 is reported as the archived configuration.
-2. The original broader panel’s selection date, delisted-constituent coverage and all historical news/sentiment release vintages remain unverified. The two-listing exclusion does not solve full survivorship or feature-vintage validity.
-3. The supervisor’s “four families” can be implemented only as four explicitly named original representatives; three conceptual categories and six observed global numerical weight groups are distinct classifications.
-4. No search-adjusted Sharpe haircut or independent future holdout exists. The paper states this instead of fabricating deflation or relabeling an inspected historical period.
-5. Primary Romano–Wolf results do not transfer to rho, listing-restricted, calendar-year, covariance, target or historical-reference comparisons. The 14 ES5 discoveries include six adverse labels; the largest HH tail estimate is not a 5% family-wise discovery.
-6. New rho runs saved compact returns and runtime feasibility checks, not every full weight vector. Their summaries reconcile independently; this is not an independent full-weight re-audit of every rho portfolio.
-7. Complete original vector figures and printed table cells are archived, but unavailable raw series underlying some historical curves cannot be reconstructed from a figure alone.
-
-These limits are retained in the scientific interpretation. The delivery is an editorial/scientific integration of the available evidence, not a certificate of exact end-to-end historical training replication or live trading validity.
+1. Empirical Deflated Sharpe is not estimable from the recovered artifacts: the genuine comparable 5,846-trial performance ledger and historical selected-strategy trace are missing. The exact DSR notebook exists and formula/phase-parity checks pass. The manuscript uses the supervisor's permitted explicit no-haircut alternative.
+2. The original broad-panel formation date, delisted-name coverage and all historical feature/news release vintages are not verified. A recovered top-50 trailing-liquidity feature-generation implementation does not by itself prove linkage to the frozen primary candidates or vendor sample construction. The rebuilt two-listing restriction is a scoped sensitivity, not a survivorship-free universe.
+3. B=20 is source-supported. A newly located output recording 20 passes belongs to a separate rank/prospective design with no realized 2026 data; it does not establish primary Gaussian-H3 runtime overrides or GPU-hours.
+4. Four requested rho families are shown as four explicitly named representatives. The global weight audit identifies six numeric decision groups, not four. Hard-screening CE loss is 39/40, not universally 40/40; primary CE benefits do not survive adjustment. These are corrections dictated by evidence, not missing computations.
+5. Additional calendar inference is exploratory and uses a separate 224-endpoint within-window/three-window family. The 24-date COVID rejection is not stable across block lengths. Twenty-eight six-date COVID Sortino bootstrap contrasts are nonestimable because some sleeves have no downside observations; no draw was removed to create significance. The complete 672 primary and 2016 sensitivity rows remain reported.
+6. No independent uninspected holdout is available in the recovered equity data. A prospective notebook explicitly records no realized 2026 data. Refitting an inspected historical slice does not create a holdout.
+7. New rho runs did not save every full weight vector; old figures without raw series cannot supply invented granular returns. All printed original evidence remains archived.
+8. Updated anonymous frontend visibility is not independently verified by the available browser tooling. Earlier archive visibility was user-confirmed. A successful git push is not a claim that the anonymous cache was independently checked.

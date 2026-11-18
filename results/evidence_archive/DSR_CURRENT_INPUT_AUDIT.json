@@ -1,0 +1,23 @@
+{
+  "supervisor_requirement": "Deflated Sharpe for the frozen forecaster given 5,846 searched configurations, or explicit no-haircut statement",
+  "nominal_historical_configurations": 5846,
+  "formula_reference": "https://davidhbailey.com/dhbpapers/deflated-sharpe.pdf",
+  "validated_phase_moment_rows": 105,
+  "saved_primary_sharpe_parity": "PASS_2_HEADLINE_COMPARISONS",
+  "no_training": true,
+  "no_optimizer_run": true,
+  "not_a_Delta_Sharpe_bootstrap": true,
+  "primary_CE_ES5_p_values_not_reused": true,
+  "status": "NOT_ESTIMABLE_MISSING_HISTORICAL_INPUTS",
+  "missing_inputs": [
+    "MISSING_SOURCE: Comparable per-configuration Sharpe estimates for the 5,846 historical trials; six group averages do not identify variance across trials.",
+    "MISSING_SOURCE: Historical selection record linking the selected portfolio/forecaster and exact return convention to that search."
+  ],
+  "empirical_DSR_computed": false,
+  "publication_gate": "NO_DSR_CLAIM; retain the supervisor-permitted no-haircut disclosure",
+  "source_hashes": {
+    "PRIMARY_DATE_SEED_MEAN_RETURNS.parquet": "ddcc15e4ecfa5cc4c948fc9ca4576f5ac30099bd82aafdc811a38b5351688a75",
+    "OFFICIAL_CLOCK_PHASE_AND_STATES.csv": "a98e5b4acaf3f3ea03d32cd05b361cb8a8e1cd0ee43e2dab90e2f43d2da27190",
+    "PRIMARY_HEADLINE_COVARIANCE_SENSITIVITY.csv": "60a4a430165d2840bedb08a66fcce3a94319c122bb8550ce62b31963d7d3da67"
+  }
+}

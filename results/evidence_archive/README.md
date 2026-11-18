@@ -30,3 +30,16 @@ Historical equity/reference paths, 33-reference matrices, target comparisons, sh
 The primary joint family has zero CE rejections and 14 labeled ES5 rejections, including eight beneficial and six adverse outcomes. Sensitivity/calendar/target results do not inherit those tests. All nine supervisor-requested standard references are actually cited; metadata and source links are in `REFERENCE_VERIFICATION.csv`.
 
 `SHA256_MANIFEST.csv` fingerprints exact file bytes. No private tokens, signed URLs, user account links, checkpoints or raw licensed prices are published here. The anonymous repository's initial archive visibility was confirmed by the submitting user; automatic browser verification is not claimed.
+
+
+## Additional calendar inference and restored predictive diagnostics
+
+`CALENDAR_PRIMARY_672_MATCHED_COMPARISONS.csv` reports every matched difference and both absolute levels for 2020, 2022 and the original 24-signal-date COVID window. The 2016-row sensitivity ledger adds blocks of 6/12 to primary20. Within each window, two-sided Romano–Wolf covers224 endpoints; Bonferroni across three windows addresses their overlap without assuming independence. The independent validation receipt and exact source hashes accompany the CSVs. These are additional exploratory tests, separate from the primary280-endpoint inference and from historical model-search adjustment.
+
+Ten labeled 2022 volatility improvements and four adverse risk contrasts persist at all three block lengths; equivalent labels are not independent mechanisms. No calendar mean, CE, Sharpe, Sortino, compound-return or drawdown contrast rejects under the new correction. COVID's primary volatility rejection is block-sensitive. Some six-date COVID bootstrap samples contain no downside sleeve observations; all28 affected Sortino contrasts are explicitly nonestimable. No bootstrap draws were removed or replaced to manufacture an interval.
+
+`ERROR_UNCERTAINTY_PLOTTED_350_POINTS.csv` and the restored vector figure show all seven Direct Return scores across ten within-date deciles in full history and four market states. Larger scores mean greater uncertainty/risk. Predictive error ordering, weight response and economic value remain distinct.
+
+`reproduction/deflated_sharpe_audit.py` implements the actual historical-search DSR audit, not a matched DeltaSharpe bootstrap. Formula and saved phase-moment checks passed; `DSR_CURRENT_INPUT_AUDIT.json` keeps empirical DSR closed pending the genuine comparable5846-trial ledger and historical selection trace. No search haircut has been applied. The directly executable reproduction entry points are provided as Python here so the repository retains exactly15 principal notebooks; additional English notebook entry points accompany the manuscript delivery.
+
+Original tables, figures, source fragments and13,668 printed numeric cells remain unchanged. `FINAL_TRANSFER_AUDIT.csv` maps the original133 exhibits to the current synthesis or complete repository evidence. The revised main manuscript uses seven scientific pages; the Appendix occupies ten pages after References.
