@@ -1,0 +1,10 @@
+{
+  "unique_archived_notebook_files_text_inspected": 176,
+  "valid_notebook_JSON_files": 168,
+  "non_JSON_or_malformed_files_searched_as_plain_text": 8,
+  "DSR_or_PSR_source_matches": [],
+  "ZIP_DEFLATED_compression_occurrences_excluded": 11,
+  "new_training": false,
+  "new_statistical_test_run": false,
+  "interpretation": "No validated search-deflated Sharpe result located in these archived files; existing Sharpe, covariance and conditional-score reassignment evidence retained separately."
+}

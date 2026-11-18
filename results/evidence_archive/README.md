@@ -1,13 +1,30 @@
-# Complete historical exhibit evidence
+# Complete numerical evidence and publication mapping
 
-This archive preserves every numerical table and scientific figure from the prior full manuscript:86tables and46scientificfigures, plus the later conceptual overview. Display relocation is not experiment deletion. Original numbers are navigation keys, not a shared protocol.
+This directory preserves all 86 original tables, 46 scientific figures and the conceptual overview. Presentation curation has not removed a unique experimental result. Start with `OLD_EXHIBIT_TO_REPOSITORY.csv` or `FINAL_TRANSFER_AUDIT.csv`: each original ID has its exact source/caption, scientific interpretation, current main-text paragraph or Appendix location, and repository destination.
 
-Start with OLD_EXHIBIT_TO_REPOSITORY.csv. Each entry links an exact source fragment, complete caption/protocol record and, for tables, a lossless cell ledger including headers. Tables are long-form cell grids: tabular_panel,row,column,printed_value,cell_latex. Source fragments preserve multicolumn headers, units, bolding and explanatory text. Figure PDFs retain their original vector content and all visible annotations. Figure annotation CSV and original upstream aggregate numerical tables are included where available; a vector display alone is not claimed to expose an unavailable raw curve series.
+## Current primary study
 
-DifferentK, score clipping, VIXmode, targets, fees, phase aggregation, scopes and inference families must remain separate. Exact captions and source fragments are authoritative. Supporting clipped K20/15 results do not validate primary unclippedK15 inference. Matched reliability controls differ from descriptive financial references.
+- `PRIMARY_112_ALL_NINE_METRICS.csv`: seven reliability definitions × four decision placements × four observed market states, with complete economic/weight metrics.
+- `PRIMARY_K15_ROMANO_WOLF_RESULTS.csv`: all 280 labeled CE/ES5 contrasts, including adverse/insignificant/null outcomes. `PRIMARY_K15_BOOTSTRAP_ALL_CELLS.csv` retains complete intervals. Basic 95% intervals are pointwise; simultaneous max-t intervals are single-step; Romano–Wolf p-values are stepdown-adjusted. Duplicate labels are not independent replications.
+- `PRIMARY_RHO_FOUR_NAMED_REPRESENTATIVES.csv`: all 400 sensitivity summaries, not just the favorable curve. Original rho=0/.5 paths reused; missing intensities rebuilt without training.
+- `SURVIVORSHIP_BOTH_PRIMARY_COMPARISON.csv`: all 35 listing-restricted policy/scope summaries; excludes the two verified post-cutoff listings, not a delisting-complete universe.
+- `PRIMARY_HEADLINE_COVARIANCE_SENSITIVITY.csv`: both headline policies under four covariance estimators and matching controls.
+- `PRIMARY_CE_GAMMA10_SENSITIVITY.csv`: preference re-evaluation of unchanged paths, not reoptimization.
+- `PRIMARY_PHASE_COMPOUNDED_ANNUAL_SCALE.csv`: actual separate-phase growth summaries. Do not multiply nonlinear CE/ES5 or drawdown by an annualization factor.
+- `SUPPORTING_ROBUSTNESS_INDIVIDUAL_SETTINGS.csv`: every setting underlying the compact seed/depth/threshold display, with explicit protocol identifiers. Ranges in the paper are not confidence intervals.
 
-PRIMARY_K15_ROMANO_WOLF_RESULTS.csv contains the new primary paired inference, not newly fitted forecasts. The joint family has280labeled two-sided CE/ES5 hypotheses; duplicate outcomes are not independent replications. Basic95 intervals are pointwise; simultaneous max-t intervals are single-step; Romano-Wolf p-values are stepdown adjusted. Negative evidence is retained.
+## Historical evidence and protocol separation
 
-The mapping records planned relocation until final compiled locations have been checked. Nothing in this archive certifies completion of an unexecuted sensitivity, reconstruction of a survivorship-free universe, independent future holdout, or significance transferred from another protocol. See the method/audit documents and final paper for actual boundaries.
+`tables/T01.csv` through `T86.csv` are lossless cell grids, including headers and exact source LaTeX. `source_exhibits/` preserves complete original fragments; `review_mapping/` retains captions and protocol records. `ALL_ORIGINAL_PRINTED_DATA_CELLS.csv` contains all 13,668 previously printed numeric cells, unchanged. Original vector graphics remain in `figures/`; the redesigned publication figures are separate in `publication_figures/`. Annotation CSVs are included where recovered. A saved vector image is not claimed to recover an unavailable underlying raw curve series.
 
-SHA256_MANIFEST.csv identifies exact artifact bytes. No licensed raw prices, private access tokens, personal paths, model checkpoints or signed download URLs are published here.
+Historical equity/reference paths, 33-reference matrices, target comparisons, shuffle/specificity tests, supporting four-score clipped studies and stock-level economic accounts remain here. Their original K, score transformations, VIX mode, fees, horizon, phase aggregation and inference families are authoritative. In particular, the R14 depth study uses unclipped scores, fixed risk and turnover fees; it is not the clipped R06 sweep and is not the primary g1/fixed-fee design. Historical references have different forecasts/opportunity sets and cannot identify an incremental reliability premium.
+
+## Reproduction and limitations
+
+`redraw_publication_figures.py` redraws the seven publication figures from the compact public CSVs (Python, pandas, numpy and matplotlib). `reproduction/` contains the primary-inference and missing-only sensitivity Python implementations; no extra notebook was added to the 15 principal notebooks. Large upstream predictions, licensed prices and weight ledgers remain in the original execution environment and must be bound by the source hashes before scientific replay. Do not rerun completed jobs merely to reproduce printed results.
+
+`FORECASTER_FEATURES_AND_CHECKPOINT_METADATA.json` records the recovered feature names, architecture shapes and one historical checkpoint's training window. The provenance and unresolved-issues reports distinguish executed facts from source defaults. B=20 is configured; historical overrides/GPU-hours, broader panel construction and all news-release vintages remain unverified. No independent holdout or search-deflated Sharpe is represented as completed.
+
+The primary joint family has zero CE rejections and 14 labeled ES5 rejections, including eight beneficial and six adverse outcomes. Sensitivity/calendar/target results do not inherit those tests. All nine supervisor-requested standard references are actually cited; metadata and source links are in `REFERENCE_VERIFICATION.csv`.
+
+`SHA256_MANIFEST.csv` fingerprints exact file bytes. No private tokens, signed URLs, user account links, checkpoints or raw licensed prices are published here. The anonymous repository's initial archive visibility was confirmed by the submitting user; automatic browser verification is not claimed.
