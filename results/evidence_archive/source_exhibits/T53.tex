@@ -1,0 +1,24 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Policy & Window & SR & $\Delta$SR & Ret. & \shortstack{$\Delta$Cum. return\\(pp)} & Stocks+ & Stocks-- & Fees & \shortstack{$\Delta$ES5\\(H3 bp)} \\
+\midrule
+Epistemic/Reweight & Full OOS & 1.004 & +0.026 & 215.30 & +8.01 & +35.13 & -27.12 & 0.00 & +3.00 \\
+Epistemic/Reweight & 2020 & 1.217 & +0.065 & 35.58 & +1.98 & +5.44 & -3.45 & 0.00 & +17.33 \\
+Epistemic/Reweight & 2022 & -0.466 & -0.054 & -15.07 & -1.17 & +2.33 & -3.50 & 0.00 & -1.22 \\
+Epistemic/Reweight & COVID & -2.417 & +0.254 & -13.10 & +1.13 & +2.13 & -1.00 & 0.00 & +7.16 \\
+Total/Both & Full OOS & 0.925 & -0.053 & 169.27 & -38.03 & +38.75 & -76.78 & 0.00 & +27.78 \\
+Total/Both & 2020 & \textbf{1.276} & +0.124 & 36.02 & +2.42 & +15.35 & -12.93 & 0.00 & +45.81 \\
+Total/Both & 2022 & -0.541 & -0.129 & -14.85 & -0.95 & +5.59 & -6.53 & 0.00 & +45.56 \\
+Total/Both & COVID & -2.550 & +0.121 & -12.41 & +1.81 & +6.47 & -4.66 & 0.00 & +81.96 \\
+\bottomrule
+\end{tabular}
+\caption{Compounded stock-level opportunity-cost accounting. Direct Return, common K=15, VIX scaling and fixed 6-bp fees. Ret. is actual cumulative phase return (percent); its difference and Stocks+/Stocks--/Fees are percentage points. Positive and negative named-stock contributions plus the separate fee term exactly equal $\Delta$Ret. before rounding. $\Delta$ES5 is the whole-policy H3 tail-return change (bp), not a sum of stock ES5. COVID is 20 February--24 March 2020; the windows overlap and are descriptive. Fee differences are zero up to roundoff under equal fixed fees. These controls share forecasts and constraints; they are not the separate historical VIX-only reference.}
+\label{tab:stock_terminal_reconciliation}
+
+\label{preserve:block:29}
+\par
+\par

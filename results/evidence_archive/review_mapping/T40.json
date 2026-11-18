@@ -1,0 +1,28 @@
+{
+  "id": "T40",
+  "kind": "table",
+  "original_number": "40",
+  "original_page": "42",
+  "labels": [
+    "tab:core_states_references",
+    "preserve:block:59"
+  ],
+  "caption_latex": "All 33 financial references. Phase Sharpe in the four observed states. State Sharpe is descriptive; the four state counts are 683/479/109/255. Policy levels are absolute financial outcomes, not matched reliability effects. GMV/Rank-GMV and Historical standard MVO/Standard Deep MVO coincide at the displayed precision; their historical definitions are retained rather than counted as independent evidence.",
+  "source_fragment": "source_exhibits/T40.tex",
+  "source_fragment_sha256": "4221f0ba3ded1ab77f0eefb232a782172b9d0abe4f3e4015b9c16d1fda98ba27",
+  "review": {
+    "id": "T40",
+    "type": "table",
+    "number": 40,
+    "page": 42,
+    "caption": "All 33 financial references. Phase Sharpe in the four observed states. State Sharpe is descriptive; the four state counts are 683/479/109/255. Policy levels are absolute financial outcomes, not matched reliability effects. GMV/Rank-GMV and Historical standard MVO/Standard Deep MV",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "33 historical references show different absolute phase Sharpe by observed state; not matched Reliability increments.",
+    "risk_or_note": "Overwide, duplicate benchmark family T5/T75/T82."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T40.csv",
+  "reported_data_rows": 33,
+  "reported_data_cells": 165
+}

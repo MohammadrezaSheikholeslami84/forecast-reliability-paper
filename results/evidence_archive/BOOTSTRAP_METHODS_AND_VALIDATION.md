@@ -1,0 +1,13 @@
+# Bootstrap methods and independent validation
+
+The existing completed CPU-only statistical job is reused; no predictor inference or portfolio replay occurs here. Exact return and weight SHA256 locks are recorded in PRESPEC_PRIMARY_INFERENCE.json. All280 point estimates independently agree within3.48e-13basispoints.
+
+The paired sampling unit is the full chronological date vector. Three training seeds are averaged within each date before inference. Each of9999 replicates draws circular20-date blocks on the1566-date master clock; market labels travel with dates. Conditional CE and ES5 are recomputed on each draw, including variation in state counts. The112 statecells and28full-window contrasts yield280 two-sided CE/ES5 hypotheses in a single joint family. Duplicate labels are retained transparently, not counted as independent replications.
+
+Romano-Wolf uses centered roots scaled by fixed consistent bootstrap standard errors and the joint maximum over remaining hypotheses, with monotone stepdown adjusted p-values. This is not a nested/double-bootstrap studentization. Reported basic95 intervals are pointwise. Simultaneous95 max-t intervals use a single-step critical value; they are not stepdown-inverted confidence intervals. A pointwise interval excluding zero is not a family-wise discovery.
+
+Zero CE contrasts and14 labeled ES5 contrasts reject at5% Romano-Wolf FWER. Some are negative tail effects. The full-window Total/Both tail improvement has pointwise basic95 interval excluding zero but adjusted p=0.0849: it is not a5% family-wise discovery. State-specific findings must use their own reported adjusted tests.
+
+Annual magnitudes are computed from saved seed-average returns compounded separately on the three original trading phases. CAGR uses the existing84nonoverlapping H3-period/year convention. This differs from daily marked-to-market wealth and from a single recursively rebalanced combined-sleeve NAV. Calendar-year rows include available holdings, and partial2019/2025 are not labeled fullcalendar observations. CE and ES5 remain in basispoints perH3period; neither is mechanically annualized. Earlier prespec84xCE is only a linear utility-rate convention and will not be used as annual CE.
+
+Block-length robustness and finite-sample sensitivity have not yet been recomputed under the new joint family; older supporting-study bootstrap results cannot establish that robustness. The historical inspected sample is exploratory, not a fresh holdout.

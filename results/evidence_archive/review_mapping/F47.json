@@ -1,0 +1,23 @@
+{
+  "id": "F47",
+  "kind": "figure",
+  "original_number": "47",
+  "original_page": "87",
+  "labels": [
+    "fig:research_overview"
+  ],
+  "caption_latex": "Study design: financial time-series forecasts, seven operational reliability scores, four alternative decision placements, matched controls and four observed VIX--uncertainty-burden states. Colors distinguish forecasts (blue), reliability (orange), decisions (green), controls (gray) and evaluation (purple). The placements are alternatives, not consecutive steps; Direct Rank is a separate target study. The common K=15 intervention and financial reference portfolios retain their distinct comparison protocols; 33 references are not 33 equally matched controls.",
+  "source_fragment": "source_exhibits/F47.tex",
+  "source_fragment_sha256": "dd3c1ddf7edb485ec7a9c4be9c8644fc51fc5e9e936b2c38d48c18dd0a03c19d",
+  "review": {
+    "insight": "Later conceptual overview; no independent numerical experiment"
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/02b64702d1a04899.pdf",
+      "sha256": "02b64702d1a048999357a081eb9dbadead2231c9e9ad0d030a12571836d992f8",
+      "original_graphic_reference": "figures/RESEARCH_OVERVIEW_PRINT.pdf"
+    }
+  ]
+}

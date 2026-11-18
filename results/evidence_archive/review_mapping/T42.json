@@ -1,0 +1,27 @@
+{
+  "id": "T42",
+  "kind": "table",
+  "original_number": "42",
+  "original_page": "43",
+  "labels": [
+    "tab:protocol_map"
+  ],
+  "caption_latex": "Protocol map. H3 denotes next-open-to-third-close returns; EW means equal weight. Common atlas estimates use fixed 6-bp fees and seed-average paths. Turnover-cost results remain separate. Supporting inferential intervals do not validate the common atlas. Reference names must be read with their source protocol, not matched by name alone.",
+  "source_fragment": "source_exhibits/T42.tex",
+  "source_fragment_sha256": "2198b37690decfc1096a8fe6899a28380b939e44470e94e4cfe11cfeac5eca51",
+  "review": {
+    "id": "T42",
+    "type": "table",
+    "number": 42,
+    "page": 43,
+    "caption": "Protocol map. H3 denotes next-open-to-third-close returns; EW means equal weight. Common atlas estimates use fixed 6-bp fees and seed-average paths. Turnover-cost results remain separate. Supporting inferential intervals do not validate the common atlas. Reference names must be r",
+    "disposition": "در Appendix کوتاه نگه‌دار",
+    "priority": "K",
+    "insight": "Primary K=15/unclipped, supporting four-score stage-dependent K/clipped, target and fee families are not inferentially interchangeable.",
+    "risk_or_note": "Essential reviewer protection; merge with T2 or retain one page."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T42.csv",
+  "reported_data_rows": 8,
+  "reported_data_cells": 32
+}

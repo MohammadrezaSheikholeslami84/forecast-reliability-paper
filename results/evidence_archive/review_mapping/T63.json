@@ -1,0 +1,30 @@
+{
+  "id": "T63",
+  "kind": "table",
+  "original_number": "63",
+  "original_page": "67",
+  "labels": [
+    "app:delta_ce1",
+    "preserve:block:72",
+    "fig:threefactor_detail",
+    "preserve:block:158"
+  ],
+  "caption_latex": "Supporting clipped four-score Gaussian H3, $g=1$: 64 definition--stage--state CE contrasts, with K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6-bp fees and datewise seed-average inference paths. Values are bp per H3 against same-stage, same-$g$ controls. States list VIX then burden. None of the 128 state CE contrasts across both $g$ modes rejects after Holm adjustment. This family does not test the primary 112-cell common-K=15 atlas (Table~\\ref{tab:protocol_map}).",
+  "source_fragment": "source_exhibits/T63.tex",
+  "source_fragment_sha256": "bcb6353720c4b5cd286938a4c09870fbedf1ffe08e302d29807b54d7214eb9b4",
+  "review": {
+    "id": "T63",
+    "type": "table",
+    "number": 63,
+    "page": 67,
+    "caption": "Supporting clipped four-score Gaussian H3, g = 1: 64 definition–stage–state CE contrasts, with K=20 for Alloca- tion/Reweight and K=15 for Selection/Both, fixed 6-bp fees and datewise seed-average inference paths. Values are bp per H3 against same-stage, same-g controls. States l",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting g=1 complete 64-cell CE atlas can differ from primary by K/clipping and aggregation.",
+    "risk_or_note": "Retain statement only; do not merge cells."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T63.csv",
+  "reported_data_rows": 16,
+  "reported_data_cells": 96
+}

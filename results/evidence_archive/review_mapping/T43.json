@@ -1,0 +1,28 @@
+{
+  "id": "T43",
+  "kind": "table",
+  "original_number": "43",
+  "original_page": "43",
+  "labels": [
+    "tab:harmonized_return",
+    "preserve:block:62"
+  ],
+  "caption_latex": "Harmonized Direct Return economic results: K=15, fixed 6-bp cost, VIX risk scaling disabled, 1,566 dates and three seeds. Mean H3 and CE/ES5 differences are in basis points. Deltas use each score's own no-reliability control. Sortino uses zero-target downside deviation; MDD is the worst chronological H3 phase drawdown including initial capital. Bold denotes favorable positive paired effects, not statistical significance. Gaussian-score policies clip normalized uncertainty; decision-score policies do not. Cross-family rankings therefore do not isolate score definition alone.",
+  "source_fragment": "source_exhibits/T43.tex",
+  "source_fragment_sha256": "f42df1d16f2e0ac2f45ac286f6cd3dcc875c8bd50a78c5ad9f1f15cfe0d62512",
+  "review": {
+    "id": "T43",
+    "type": "table",
+    "number": 43,
+    "page": 43,
+    "caption": "Harmonized Direct Return economic results: K=15, fixed 6-bp cost, VIX risk scaling disabled, 1,566 dates and three seeds. Mean H3 and CE/ES5 differences are in basis points. Deltas use each score’s own no-reliability control. Sortino uses zero-target downside deviation; MDD is th",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "A separate g=0 harmonized Direct Return audit changes optimizer conditions and score clipping.",
+    "risk_or_note": "Do not conflate with g=1 primary atlas; retain one short boundary sentence."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T43.csv",
+  "reported_data_rows": 21,
+  "reported_data_cells": 168
+}

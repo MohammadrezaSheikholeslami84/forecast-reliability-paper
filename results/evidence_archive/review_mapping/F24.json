@@ -1,0 +1,32 @@
+{
+  "id": "F24",
+  "kind": "figure",
+  "original_number": "24",
+  "original_page": "45",
+  "labels": [
+    "fig:new_baselines_covariance_app",
+    "preserve:block:151"
+  ],
+  "caption_latex": "H3 matched baseline and covariance--reliability intensity comparison. Fixed gamma and $g=0$; exploratory turnover-cost replay.",
+  "source_fragment": "source_exhibits/F24.tex",
+  "source_fragment_sha256": "9b270f63f457def87283360168bd59f31f742c7ad9480725c500f78f6859b4f1",
+  "review": {
+    "id": "F24",
+    "type": "figure",
+    "number": 24,
+    "page": 45,
+    "caption": "H3 matched baseline and covariance–reliability intensity comparison. Fixed gamma and g = 0; exploratory turnover- cost replay.",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Etcil-inspired baseline and covariance/intensity sensitivity is g=0 turnover-cost replay, not primary atlas.",
+    "risk_or_note": "A footnoted robustness sentence is enough."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/049721caeb1c4661.pdf",
+      "sha256": "049721caeb1c46612c5c2736e9d7b9ab1a2c0a5598b693be3dedc6ed455490c4",
+      "original_graphic_reference": "figures/new_matched_baselines_risk_model_sensitivity.pdf"
+    }
+  ]
+}

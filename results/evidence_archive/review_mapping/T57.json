@@ -1,0 +1,27 @@
+{
+  "id": "T57",
+  "kind": "table",
+  "original_number": "57",
+  "original_page": "64",
+  "labels": [
+    "preserve:block:51"
+  ],
+  "caption_latex": "Covariance-matched control differences: Reweighting; full OOS; 3-bp one-way target-turnover costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent covariance-specific significance tests. Full absolute financial metrics and all 17 scopes are retained in the numerical supplement.",
+  "source_fragment": "source_exhibits/T57.tex",
+  "source_fragment_sha256": "868d2367173fc5654384b87f7f9abc2651ee22b39bf83c13bf4d0b9d34f06dd0",
+  "review": {
+    "id": "T57",
+    "type": "table",
+    "number": 57,
+    "page": 64,
+    "caption": "Covariance-matched control differences: Reweighting; full OOS; 3-bp one-way target-turnover costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not ind",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Reweighting full OOS turnover-cost covariance dependence repeats fixed-fee version.",
+    "risk_or_note": "Archive."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T57.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

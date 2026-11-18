@@ -1,0 +1,28 @@
+{
+  "id": "T36",
+  "kind": "table",
+  "original_number": "36",
+  "original_page": "40",
+  "labels": [
+    "tab:app_cmp_lvlb",
+    "preserve:block:88"
+  ],
+  "caption_latex": "VIX risk scaling: Off means constant risk aversion ($g=0$); On means VIX-aware risk aversion ($g=1$). Supporting clipped four-score Gaussian H3: low VIX / low burden ($n=683$). Mean net three-session return difference (bp) versus the column comparator. Positive values favor the row policy. Financial benchmarks are common-date comparisons, not controlled uncertainty effects. Fixed 6-bp fees; K=20 for Allocation/Reweight and K=15 for Selection/Both. Rows retain their stated $g$ and three-seed aggregation; see Table~\\ref{tab:protocol_map}.",
+  "source_fragment": "source_exhibits/T36.tex",
+  "source_fragment_sha256": "e17a9018d00914d0c9b640d8f1c11b5e51d11faf509d8f73ac56aa4fb543ae20",
+  "review": {
+    "id": "T36",
+    "type": "table",
+    "number": 36,
+    "page": 40,
+    "caption": "VIX risk scaling: Offmeans constant risk aversion (g = 0); On means VIX-aware risk aversion (g = 1). Supporting clipped four-score Gaussian H3: low VIX / low burden (n = 683). Mean net three-session return difference (bp) versus the column comparator. Positive values favor the ro",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "In LL, VIX gate off/on can coincide because the VIX risk multiplier is inactive.",
+    "risk_or_note": "Structural redundancy; 32-row benchmark matrix adds no new insight."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T36.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 384
+}

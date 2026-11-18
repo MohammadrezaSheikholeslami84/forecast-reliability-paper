@@ -1,0 +1,24 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{Ledoit--Wolf} & \multicolumn{2}{c}{EWMA} & \multicolumn{2}{c}{OAS} & \multicolumn{2}{c}{Sample} \\
+Reliability & $\Delta$SR & \shortstack{$\Delta$Mean\\(H3 bp)} & $\Delta$SR & \shortstack{$\Delta$Mean\\(H3 bp)} & $\Delta$SR & \shortstack{$\Delta$Mean\\(H3 bp)} & $\Delta$SR & \shortstack{$\Delta$Mean\\(H3 bp)} \\
+\midrule
+Aleatoric & -0.051 & -2.82 & -0.076 & -3.28 & -0.055 & -2.88 & -0.057 & -2.90 \\
+Epistemic & -0.006 & -1.24 & -0.036 & -1.86 & -0.009 & -1.32 & -0.013 & -1.41 \\
+Total & -0.053 & -2.86 & -0.079 & -3.33 & \textbf{-0.057} & \textbf{-2.93} & \textbf{-0.059} & \textbf{-2.95} \\
+Calibrated Q75 & -0.053 & -2.86 & -0.079 & -3.33 & \textbf{-0.057} & \textbf{-2.93} & \textbf{-0.059} & \textbf{-2.95} \\
+Boundary instability & -0.043 & -1.18 & -0.039 & -1.17 & -0.047 & -1.28 & -0.052 & -1.40 \\
+Membership risk & -0.015 & -0.16 & -0.003 & +0.05 & -0.017 & -0.22 & -0.018 & -0.24 \\
+Downside Q75 & -0.053 & -2.86 & -0.079 & -3.33 & \textbf{-0.057} & \textbf{-2.93} & \textbf{-0.059} & \textbf{-2.95} \\
+\bottomrule
+\end{tabular}
+\caption{Covariance-matched control differences: Selection + allocation; full OOS; fixed 6-bp costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent covariance-specific significance tests. Full absolute financial metrics and all 17 scopes are retained in the numerical supplement.}
+
+\label{preserve:block:48}
+\par
+\par
+\par\medskip

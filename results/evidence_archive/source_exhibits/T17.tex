@@ -1,0 +1,22 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{3}{c}{Reference Ledoit--Wolf} & \multicolumn{3}{c}{EWMA $(\lambda=.94)$} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Stage / definition ($g=1$) & \shortstack{$\Delta$CE\\(H3 bp)} & \shortstack{$\Delta$ES5\\(H3 bp)} & $\Delta$SR & \shortstack{$\Delta$CE\\(H3 bp)} & \shortstack{$\Delta$ES5\\(H3 bp)} & $\Delta$SR \\
+\midrule
+Optimize / Epistemic & +0.415 & +10.577 & +0.0309 & -0.194 & +5.306 & -0.0027 \\
+Select / Aleatoric & -1.992 & +18.614 & \textbf{-0.0556} & -1.999 & +19.876 & -0.0529 \\
+Reweight / Epistemic & +0.915 & +4.224 & +0.0461 & +0.031 & -2.078 & +0.0009 \\
+Select+optimize / Total & -2.166 & +27.923 & -0.0521 & \textbf{-2.713} & \textbf{+23.543} & \textbf{-0.0781} \\
+\bottomrule
+\end{tabular}
+\caption{Supporting four-score Gaussian H3 sensitivity: clipped scores, K=20 for Allocation/Reweight and K=15 for Selection/Both; $g=1$, $\rho=.5$, VIX threshold .80, $\gamma=10$, 1,566 dates, 26 folds, three seeds and fixed 6-bp fees. Descriptors average seed-level statistics. Each estimator is used for a policy and its own same-stage control. CE/ES5 differences are bp per H3; SR is dimensionless. Definitions differ across rows, so this is not a single-score stage ablation. It is distinct from the common-K=15 atlas; see Table~\ref{tab:protocol_map}.}
+\label{tab:oatstage}
+
+\label{preserve:block:68}
+\par
+\par

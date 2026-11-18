@@ -1,0 +1,31 @@
+{
+  "id": "F34",
+  "kind": "figure",
+  "original_number": "34",
+  "original_page": "52",
+  "labels": [
+    "fig:economic_atlas_continued"
+  ],
+  "caption_latex": "Economic consequences of the mechanism in Figure~\\ref{fig:economic_atlas}. (d) Removed/promoted/retained gross PnL, summed across stocks at each date before averaging; the four states receive equal display weight. (e) Matched full-window changes under fixed 6-bp costs, Direct Return, K=15, no VIX scaling and Both stages, retaining the family-specific operators. Colors are scaled per column in the favorable direction; all 42 raw numeric values are printed, with three decimals for Sharpe/Sortino. (f) All 28 L1 weight-interaction norms (pp); state codes give VIX/burden. Mechanical interaction is distinct from economic significance. These harmonized-family values must not be substituted for the unclipped common-design atlas.",
+  "source_fragment": "source_exhibits/F34.tex",
+  "source_fragment_sha256": "8077c9cf63a3ff8d91f3b8e5a64ff08d1914f623b2fce69f6c32dd2835b2811d",
+  "review": {
+    "id": "F34",
+    "type": "figure",
+    "number": 34,
+    "page": 52,
+    "caption": "Economic consequences of the mechanism in Figure 33. (d) Removed/promoted/retained gross PnL, summed across stocks at each date before averaging; the four states receive equal display weight. (e) Matched full-window changes under fixed 6-bp costs, Direct Return, K=15, no VIX scal",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Removed/Added/Retained gross PnL paired with net CE/ES5 explains why weight response can help tail but hurt utility.",
+    "risk_or_note": "Combine with F33 or existing F1 to avoid triplication."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/b56424d450885f05.pdf",
+      "sha256": "b56424d450885f05d9fed208f07ccb34e86db71d5458e3b44840263099eb9489",
+      "original_graphic_reference": "figures/ECONOMIC_ATLAS_READABLE_CONTINUED.pdf"
+    }
+  ]
+}

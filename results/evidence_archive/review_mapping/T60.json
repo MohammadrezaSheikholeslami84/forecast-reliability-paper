@@ -1,0 +1,28 @@
+{
+  "id": "T60",
+  "kind": "table",
+  "original_number": "60",
+  "original_page": "66",
+  "labels": [
+    "app:jointLVHB",
+    "preserve:block:77"
+  ],
+  "caption_latex": "Supporting clipped joint-state results for LV/HB ($n=479$). Returns and CE are H3 bp; SR contrasts are descriptive. All $p_H$ values refer to the full 128-cell supporting joint-state CE family. Supporting absolute Sharpe levels are study-specific descriptive summaries, not interchangeable estimates from the separate surface display. No state-filtered drawdown is presented. K=20 for Allocation/Reweight and K=15 for Selection/Both; fixed 6-bp fees. See Table~\\ref{tab:protocol_map}.",
+  "source_fragment": "source_exhibits/T60.tex",
+  "source_fragment_sha256": "b6da6aa2a6695b5cbe71635cfb5c4a61851492a9c31049749923c49a461c54e6",
+  "review": {
+    "id": "T60",
+    "type": "table",
+    "number": 60,
+    "page": 66,
+    "caption": "Supporting clipped joint-state results for LV/HB (n = 479). Returns and CE are H3 bp; SR contrasts are descriptive. All pH values refer to the full 128-cell supporting joint-state CE family. Supporting absolute Sharpe levels are study-specific descriptive summaries, not interchan",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting LH state comparisons are a different K/clipping protocol.",
+    "risk_or_note": "Not a clean replication of primary LH cell."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T60.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 320
+}

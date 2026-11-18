@@ -1,0 +1,27 @@
+{
+  "id": "T01",
+  "kind": "table",
+  "original_number": "1",
+  "original_page": "7",
+  "labels": [
+    "tab:main_holdings_utility"
+  ],
+  "caption_latex": "Panel A uses Direct Return, K=15, VIX-aware risk scaling, fixed 6-bp fees and the same 255 joint-stress dates. Active Share is half the L1 policy--control weight difference. Tail P95 uses highest-risk stock--date--seed observations; cut/near-exit rates condition on control weight at least 1\\%. A near exit means policy weight at most 0.1\\%, not a trade from the previous sleeve or a percentage of all holdings. Economic changes are net H3 bp versus the same-stage control. Panel B uses calendar 2020/2022 masks; mean minus covariance term gives cohort CE in the symmetric account in Eq.~\\ref{eq:cohort_bridge}; complete mean/risk/ES5 terms, fees and residuals remain in Appendix Table~\\ref{tab:cohort_economic_channels}. Bold marks descriptive contrasts, not significance.",
+  "source_fragment": "source_exhibits/T01.tex",
+  "source_fragment_sha256": "b8db4923bd6708d1c8b95c18e19825e8c33a6edeb08d48278a7537680ad9ce46",
+  "review": {
+    "id": "T01",
+    "type": "table",
+    "number": 1,
+    "page": 7,
+    "caption": "Panel A uses Direct Return, K=15, VIX-aware risk scaling, fixed 6-bp fees and the same 255 joint-stress dates. Active Share is half the L1 policy–control weight difference. Tail P95 uses highest-risk stock–date–seed observations; cut/near-exit rates condition on control weight at",
+    "disposition": "در متن اصلی نگه‌دار",
+    "priority": "P",
+    "insight": "HH: Epistemic/Reweight moves less capital (AS 6.73%) than Total/Both (18.31%) yet has +1.18 vs -4.07 bp CE; 2020 Added +5.035 vs 2022 -4.464 bp CE.",
+    "risk_or_note": "Key mechanism plus adverse CE/ES5 trade-off; table already in main."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T01.csv",
+  "reported_data_rows": 8,
+  "reported_data_cells": 46
+}

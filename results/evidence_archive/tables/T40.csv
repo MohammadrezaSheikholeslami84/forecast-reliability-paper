@@ -1,0 +1,173 @@
+tabular_panel,row,column,printed_value,cell_latex
+1,1,1,Portfolio,"\toprule
+Portfolio"
+1,1,2,Low VIX Low burden,\shortstack{Low VIX\\Low burden}
+1,1,3,Low VIX High burden,\shortstack{Low VIX\\High burden}
+1,1,4,High VIX Low burden,\shortstack{High VIX\\Low burden}
+1,1,5,High VIX High burden,\shortstack{High VIX\\High burden}
+1,2,1,Adaptive Risk-MVO,"\midrule
+Adaptive Risk-MVO"
+1,2,2,1.029,1.029
+1,2,3,0.081,0.081
+1,2,4,0.064,0.064
+1,2,5,1.746,1.746
+1,3,1,Adaptive Top-10,Adaptive Top-10
+1,3,2,1.025,1.025
+1,3,3,0.429,0.429
+1,3,4,0.206,0.206
+1,3,5,1.969,1.969
+1,4,1,Bear-Gated Reliability MVO,Bear-Gated Reliability MVO
+1,4,2,0.918,0.918
+1,4,3,0.779,0.779
+1,4,4,0.432,0.432
+1,4,5,1.871,1.871
+1,5,1,Bear-Gated Reliability MVO (smoothed),Bear-Gated Reliability MVO (smoothed)
+1,5,2,0.934,0.934
+1,5,3,0.723,0.723
+1,5,4,0.271,0.271
+1,5,5,1.782,1.782
+1,6,1,Black-Litterman,Black-Litterman
+1,6,2,1.107,1.107
+1,6,3,0.114,0.114
+1,6,4,0.025,0.025
+1,6,5,1.394,1.394
+1,7,1,Confidence-gated TC MVO,Confidence-gated TC MVO
+1,7,2,0.792,0.792
+1,7,3,0.726,0.726
+1,7,4,0.450,0.450
+1,7,5,1.720,1.720
+1,8,1,Crash-Gated Reliability MVO,Crash-Gated Reliability MVO
+1,8,2,0.911,0.911
+1,8,3,0.776,0.776
+1,8,4,0.435,0.435
+1,8,5,1.857,1.857
+1,9,1,Crash-Gated Reliability MVO Soft Gate,Crash-Gated Reliability MVO Soft Gate
+1,9,2,0.917,0.917
+1,9,3,0.786,0.786
+1,9,4,0.425,0.425
+1,9,5,1.887,1.887
+1,10,1,Deep Adaptive Top-10,Deep Adaptive Top-10
+1,10,2,0.917,0.917
+1,10,3,0.809,0.809
+1,10,4,0.596,\textbf{0.596}
+1,10,5,1.888,1.888
+1,11,1,Deep Rank Top-10,Deep Rank Top-10
+1,11,2,0.917,0.917
+1,11,3,0.809,0.809
+1,11,4,0.441,0.441
+1,11,5,1.854,1.854
+1,12,1,Deep Robust MVO,Deep Robust MVO
+1,12,2,0.917,0.917
+1,12,3,0.814,0.814
+1,12,4,0.504,0.504
+1,12,5,2.005,\textbf{2.005}
+1,13,1,Drawdown-guarded deep MVO,Drawdown-guarded deep MVO
+1,13,2,0.944,0.944
+1,13,3,0.789,0.789
+1,13,4,0.320,0.320
+1,13,5,1.832,1.832
+1,14,1,Dynamic-Cap MVO,Dynamic-Cap MVO
+1,14,2,0.922,0.922
+1,14,3,0.817,\textbf{0.817}
+1,14,4,0.506,0.506
+1,14,5,2.004,2.004
+1,15,1,Equal Weight,Equal Weight
+1,15,2,0.636,0.636
+1,15,3,0.509,0.509
+1,15,4,-0.425,-0.425
+1,15,5,1.591,1.591
+1,16,1,Extreme-stress memory MVO,Extreme-stress memory MVO
+1,16,2,0.917,0.917
+1,16,3,0.807,0.807
+1,16,4,0.483,0.483
+1,16,5,1.746,1.746
+1,17,1,Full-universe GMV (repriced),Full-universe GMV (repriced)
+1,17,2,0.780,0.780
+1,17,3,-0.079,-0.079
+1,17,4,-0.507,-0.507
+1,17,5,1.310,1.310
+1,18,1,GMV,GMV
+1,18,2,1.078,1.078
+1,18,3,0.037,0.037
+1,18,4,-0.028,-0.028
+1,18,5,1.366,1.366
+1,19,1,GMV (historical candidate pool),GMV (historical candidate pool)
+1,19,2,1.011,1.011
+1,19,3,0.480,0.480
+1,19,4,-0.320,-0.320
+1,19,5,1.796,1.796
+1,20,1,GMV (historical full universe),GMV (historical full universe)
+1,20,2,0.781,0.781
+1,20,3,-0.079,-0.079
+1,20,4,-0.508,-0.508
+1,20,5,1.310,1.310
+1,21,1,HRP,HRP
+1,21,2,1.078,1.078
+1,21,3,0.121,0.121
+1,21,4,0.070,0.070
+1,21,5,1.450,1.450
+1,22,1,Historical VIX-only,Historical VIX-only
+1,22,2,0.919,0.919
+1,22,3,0.814,0.814
+1,22,4,0.494,0.494
+1,22,5,1.867,1.867
+1,23,1,Historical standard MVO,Historical standard MVO
+1,23,2,0.920,0.920
+1,23,3,0.813,0.813
+1,23,4,0.517,0.517
+1,23,5,1.842,1.842
+1,24,1,Inverse Volatility,Inverse Volatility
+1,24,2,0.632,0.632
+1,24,3,0.400,0.400
+1,24,4,-0.440,-0.440
+1,24,5,1.558,1.558
+1,25,1,Minimum CVaR,Minimum CVaR
+1,25,2,1.215,\textbf{1.215}
+1,25,3,0.301,0.301
+1,25,4,0.061,0.061
+1,25,5,1.369,1.369
+1,26,1,QQQ,QQQ
+1,26,2,0.630,0.630
+1,26,3,0.422,0.422
+1,26,4,-0.611,-0.611
+1,26,5,1.653,1.653
+1,27,1,Rank Top-10,Rank Top-10
+1,27,2,1.025,1.025
+1,27,3,0.430,0.430
+1,27,4,0.158,0.158
+1,27,5,1.620,1.620
+1,28,1,Rank-GMV,Rank-GMV
+1,28,2,1.078,1.078
+1,28,3,0.037,0.037
+1,28,4,-0.028,-0.028
+1,28,5,1.366,1.366
+1,29,1,Rank-MVO,Rank-MVO
+1,29,2,1.013,1.013
+1,29,3,0.055,0.055
+1,29,4,-0.062,-0.062
+1,29,5,1.398,1.398
+1,30,1,Return-preserving crash-gated MVO,Return-preserving crash-gated MVO
+1,30,2,0.916,0.916
+1,30,3,0.792,0.792
+1,30,4,0.433,0.433
+1,30,5,1.911,1.911
+1,31,1,Risk Parity / ERC,Risk Parity / ERC
+1,31,2,1.065,1.065
+1,31,3,0.338,0.338
+1,31,4,0.110,0.110
+1,31,5,1.541,1.541
+1,32,1,SPY,SPY
+1,32,2,0.516,0.516
+1,32,3,0.310,0.310
+1,32,4,-0.655,-0.655
+1,32,5,1.419,1.419
+1,33,1,Standard Deep MVO,Standard Deep MVO
+1,33,2,0.920,0.920
+1,33,3,0.813,0.813
+1,33,4,0.517,0.517
+1,33,5,1.842,1.842
+1,34,1,VTI,VTI
+1,34,2,0.310,0.310
+1,34,3,0.193,0.193
+1,34,4,-0.672,-0.672
+1,34,5,1.355,1.355

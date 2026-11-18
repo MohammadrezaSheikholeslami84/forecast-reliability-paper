@@ -1,0 +1,28 @@
+{
+  "id": "T58",
+  "kind": "table",
+  "original_number": "58",
+  "original_page": "65",
+  "labels": [
+    "app:jointHVLB",
+    "preserve:block:78"
+  ],
+  "caption_latex": "Supporting clipped joint-state results for HV/LB ($n=109$). Returns and CE are H3 bp; SR contrasts are descriptive. All $p_H$ values refer to the full 128-cell supporting joint-state CE family. Supporting absolute Sharpe levels are study-specific descriptive summaries, not interchangeable estimates from the separate surface display. No state-filtered drawdown is presented. K=20 for Allocation/Reweight and K=15 for Selection/Both; fixed 6-bp fees. See Table~\\ref{tab:protocol_map}.",
+  "source_fragment": "source_exhibits/T58.tex",
+  "source_fragment_sha256": "e3f02e74156ed9afc0b719a2e08a6a65147327c8e100a82cbd57b781fc77b71c",
+  "review": {
+    "id": "T58",
+    "type": "table",
+    "number": 58,
+    "page": 65,
+    "caption": "Supporting clipped joint-state results for HV/LB (n = 109). Returns and CE are H3 bp; SR contrasts are descriptive. All pH values refer to the full 128-cell supporting joint-state CE family. Supporting absolute Sharpe levels are study-specific descriptive summaries, not interchan",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting HL state comparisons have only 109 dates and unstable ES5 tails.",
+    "risk_or_note": "Reviewer risk disproportionate to extra insight."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T58.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 320
+}

@@ -1,0 +1,27 @@
+{
+  "id": "T34",
+  "kind": "table",
+  "original_number": "34",
+  "original_page": "39",
+  "labels": [
+    "preserve:block:48"
+  ],
+  "caption_latex": "Covariance-matched control differences: Selection + allocation; full OOS; fixed 6-bp costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent covariance-specific significance tests. Full absolute financial metrics and all 17 scopes are retained in the numerical supplement.",
+  "source_fragment": "source_exhibits/T34.tex",
+  "source_fragment_sha256": "ee03cabb3d2d35704513e574dd093f5b7d525c8203b8b11b01eb9d4f24cb7914",
+  "review": {
+    "id": "T34",
+    "type": "table",
+    "number": 34,
+    "page": 39,
+    "caption": "Covariance-matched control differences: Selection + allocation; full OOS; fixed 6-bp costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independen",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Both full OOS covariance robustness varies in magnitude; selection cost remains.",
+    "risk_or_note": "Merge with cross-estimator summary; archive full rows."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T34.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

@@ -1,0 +1,23 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Reliability & SR & $\Delta$SR & \shortstack{Mean return\\(H3 bp)} & \shortstack{$\Delta$Mean\\(H3 bp)} & \shortstack{Cum. return\\(\%)} & \shortstack{$\Delta$Cum. return\\(pp)} & $p_{H,SR}$ & $p_{H,Mean}$ \\
+\midrule
+Aleatoric & 0.918 & -0.036 & 20.48 & -1.14 & 172.05 & -15.51 & 1.000 & 1.000 \\
+Epistemic & 0.957 & -0.004 & 21.80 & -0.12 & 187.81 & -3.91 & 1.000 & 1.000 \\
+Total & 0.916 & -0.039 & 20.42 & -1.19 & 171.34 & -16.32 & 1.000 & 1.000 \\
+Calibrated Q75 & 0.916 & -0.039 & 20.42 & -1.19 & 171.34 & -16.31 & 1.000 & 1.000 \\
+Boundary instability & 0.939 & -0.021 & 21.78 & -0.57 & 184.53 & -12.52 & 1.000 & 1.000 \\
+Membership risk & \textbf{0.978} & +0.000 & 23.05 & +0.13 & 207.30 & +1.17 & 1.000 & 1.000 \\
+Downside Q75 & 0.916 & -0.039 & 20.42 & -1.19 & 171.34 & -16.32 & 1.000 & 1.000 \\
+\bottomrule
+\end{tabular}
+\caption{All seven definitions: Selection, full OOS, fixed 6-bp costs. SR and cumulative return are absolute actual-policy results; differences subtract the mean of 99 conditionally reassigned-score paths. Mean and its difference are H3 bp; cumulative return is percent and its difference is percentage points. Holm adjustments span 280 contrasts per metric across definitions, stages, both fees and five scopes. Total/Downside are separately registered but decision-equivalent; they are not independent economic discoveries. All seven identities are retained in the numerical results.}
+\label{tab:seven_shuffle_all}
+
+\label{preserve:block:37}
+\par
+\par

@@ -1,0 +1,28 @@
+{
+  "id": "T83",
+  "kind": "table",
+  "original_number": "83",
+  "original_page": "78",
+  "labels": [
+    "tab:core_years_direct_return",
+    "preserve:block:54"
+  ],
+  "caption_latex": "Direct Return: all seven definitions and four stages. Cumulative net phase return (percent) by calendar year. Returns average terminal wealth across the three nonoverlapping phases; Policy levels are absolute financial outcomes, not matched reliability effects.",
+  "source_fragment": "source_exhibits/T83.tex",
+  "source_fragment_sha256": "5c64cb2546601aa7c51f89209caa2a10c63c5ae4e55a23b374a0a1a9adca47de",
+  "review": {
+    "id": "T83",
+    "type": "table",
+    "number": 83,
+    "page": 78,
+    "caption": "Direct Return: all seven definitions and four stages. Cumulative net phase return (percent) by calendar year. Returns average terminal wealth across the three nonoverlapping phases; Policy levels are absolute financial outcomes, not matched reliability effects.",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Primary Direct Return absolute year paths show stage ranking reversal: Epistemic Alloc 2020 +32.2% vs Reweight +35.6%; 2022 -13.1% vs -15.1%.",
+    "risk_or_note": "Keep only 2020/2022 cases plus 2020–COVID overlap caveat."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T83.csv",
+  "reported_data_rows": 28,
+  "reported_data_cells": 252
+}

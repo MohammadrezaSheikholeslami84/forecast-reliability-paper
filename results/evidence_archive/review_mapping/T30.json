@@ -1,0 +1,27 @@
+{
+  "id": "T30",
+  "kind": "table",
+  "original_number": "30",
+  "original_page": "37",
+  "labels": [
+    "preserve:block:45"
+  ],
+  "caption_latex": "Covariance-matched control differences: Selection; full OOS; fixed 6-bp costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent covariance-specific significance tests. Full absolute financial metrics and all 17 scopes are retained in the numerical supplement.",
+  "source_fragment": "source_exhibits/T30.tex",
+  "source_fragment_sha256": "db6656747bd60c107194232165326ed9a82d42cf56bbda7198166896de24f274",
+  "review": {
+    "id": "T30",
+    "type": "table",
+    "number": 30,
+    "page": 37,
+    "caption": "Covariance-matched control differences: Selection; full OOS; fixed 6-bp costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent covariance-",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Full-window fixed-fee Selection tends to reduce mean return under multiple covariance estimators.",
+    "risk_or_note": "One compact cross-estimator negative-finding panel."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T30.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

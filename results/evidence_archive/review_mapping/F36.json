@@ -1,0 +1,31 @@
+{
+  "id": "F36",
+  "kind": "figure",
+  "original_number": "36",
+  "original_page": "53",
+  "labels": [
+    "preserve:block:15"
+  ],
+  "caption_latex": "Selection: actual-minus-mean-reassigned Sharpe; Direct Return, fixed 6 bp, 99 paths and 17 scopes. LL/LH/HL/HH denote VIX/burden; Total/Downside coincide. Positive favors actual. Shared symmetric colors describe magnitude, not significance. Panels continue six outcomes; annotations use two decimals.",
+  "source_fragment": "source_exhibits/F36.tex",
+  "source_fragment_sha256": "0a8ee17024ba8effc9837b5611154f6f171433ac022e5a0d8a73b7991b3a6009",
+  "review": {
+    "id": "F36",
+    "type": "figure",
+    "number": 36,
+    "page": 53,
+    "caption": "Selection: actual-minus-mean-reassigned Sharpe; Direct Return, fixed 6 bp, 99 paths and 17 scopes. LL/LH/HL/HH denote VIX/burden; Total/Downside coincide. Positive favors actual. Shared symmetric colors describe magnitude, not signifi- cance. Panels continue six outcomes; annotat",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Selection analogous reassignment heatmap likewise lacks robust corrected gain.",
+    "risk_or_note": "Archive."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/9619ea1d5eafa7b4.pdf",
+      "sha256": "9619ea1d5eafa7b45ab7650da4e6c51643486b9b865556ea0d3bb7381ed16691",
+      "original_graphic_reference": "figures/SHUFFLE_READABLE_SELECTION_ONLY.pdf"
+    }
+  ]
+}

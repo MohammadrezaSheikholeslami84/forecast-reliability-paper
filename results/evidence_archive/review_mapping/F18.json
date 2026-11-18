@@ -1,0 +1,32 @@
+{
+  "id": "F18",
+  "kind": "figure",
+  "original_number": "18",
+  "original_page": "30",
+  "labels": [
+    "fig:named_stock_wealth",
+    "preserve:block:14"
+  ],
+  "caption_latex": "Named-stock channels of the matched cumulative-return difference. Direct Return, common K=15, fixed 6-bp fees and VIX scaling. Displayed positive and negative components are stacked separately; the black diamond is the net policy--control difference. Four illustrative named stocks are shown with all remaining names and fees pooled into a residual, so no contribution is discarded. Effects follow the stated ex-post terminal-wealth convention. Panels use separate vertical ranges. The COVID crash overlaps calendar 2020; bars must not be added across windows. Both positive and negative examples are retained, and Table~\\ref{tab:all_named_stocks_2022} enumerates every named stock for the 2022 Epistemic case.",
+  "source_fragment": "source_exhibits/F18.tex",
+  "source_fragment_sha256": "6c10d55fc1aaf4d970b4437849853b8b4c5a40d658edbbcb48a75bd66d355a4c",
+  "review": {
+    "id": "F18",
+    "type": "figure",
+    "number": 18,
+    "page": 30,
+    "caption": "Named-stock channels of the matched cumulative-return difference. Direct Return, common K=15, fixed 6-bp fees and VIX scaling. Displayed positive and negative components are stacked separately; the black diamond is the net policy–control difference. Four illustrative named stocks",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Named-stock wealth contributions reverse sign for similarly sized cuts; timing matters more than average cut.",
+    "risk_or_note": "One PYPL/XOM case in text/compact appendix, full graphic to repo."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/89c19d229d7611e7.pdf",
+      "sha256": "89c19d229d7611e73bfc02273c6fc9911eb80351537adb48bc570085bace71b1",
+      "original_graphic_reference": "figures/NAMED_STOCK_WEALTH_CHANNELS.pdf"
+    }
+  ]
+}

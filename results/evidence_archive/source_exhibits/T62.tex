@@ -1,0 +1,50 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{llrrrlrr}
+\toprule
+Risk score & Stage & \shortstack{VIX risk\\$g$} & Dates & \shortstack{$\Delta$CE\\(H3 bp)} & 95\% CI & Raw $p$ & Holm $p$ \\
+\midrule
+Aleatoric & Allocation & 0 & 365 & +0.46 & [-5.01, 7.19] & 0.885 & 1.000 \\
+Aleatoric & Selection & 0 & 365 & -3.86 & [-9.48, 0.90] & 0.149 & 1.000 \\
+Aleatoric & Reweighting & 0 & 365 & +1.36 & [-2.33, 5.63] & 0.502 & 1.000 \\
+Aleatoric & Both & 0 & 365 & -4.02 & [-11.80, 3.38] & 0.299 & 1.000 \\
+Epistemic & Allocation & 0 & 365 & +1.26 & [-3.76, 7.38] & 0.651 & 1.000 \\
+Epistemic & Selection & 0 & 365 & -1.70 & [-7.31, 2.87] & 0.513 & 1.000 \\
+Epistemic & Reweighting & 0 & 365 & +1.78 & [-1.31, 5.29] & 0.286 & 1.000 \\
+Epistemic & Both & 0 & 365 & -1.55 & [-8.54, 5.53] & 0.649 & 1.000 \\
+Total & Allocation & 0 & 365 & +0.47 & [-5.02, 7.17] & 0.884 & 1.000 \\
+Total & Selection & 0 & 365 & -3.84 & [-9.47, 0.88] & 0.151 & 1.000 \\
+Total & Reweighting & 0 & 365 & +1.38 & [-2.31, 5.65] & 0.498 & 1.000 \\
+Total & Both & 0 & 365 & -4.03 & [-11.80, 3.38] & 0.299 & 1.000 \\
+Calibrated Q75 & Allocation & 0 & 365 & +0.47 & [-5.02, 7.17] & 0.884 & 1.000 \\
+Calibrated Q75 & Selection & 0 & 365 & -3.84 & [-9.47, 0.88] & 0.151 & 1.000 \\
+Calibrated Q75 & Reweighting & 0 & 365 & +1.38 & [-2.31, 5.65] & 0.498 & 1.000 \\
+Calibrated Q75 & Both & 0 & 365 & -4.03 & [-11.80, 3.38] & 0.299 & 1.000 \\
+\midrule
+Aleatoric & Allocation & 1 & 365 & +0.53 & [-2.87, 4.89] & 0.799 & 1.000 \\
+Aleatoric & Selection & 1 & 365 & \textbf{-4.39} & [-10.41, 0.72] & 0.124 & 1.000 \\
+Aleatoric & Reweighting & 1 & 365 & +1.31 & [-1.73, 4.69] & 0.410 & 1.000 \\
+Aleatoric & Both & 1 & 365 & -3.37 & [-10.83, 3.36] & 0.341 & 1.000 \\
+Epistemic & Allocation & 1 & 365 & +0.72 & [-2.28, 4.40] & 0.671 & 1.000 \\
+Epistemic & Selection & 1 & 365 & -1.82 & [-7.66, 2.99] & 0.490 & 1.000 \\
+Epistemic & Reweighting & 1 & 365 & +2.36 & [-0.43, 5.54] & 0.116 & 1.000 \\
+Epistemic & Both & 1 & 365 & -1.44 & [-8.09, 4.73] & 0.659 & 1.000 \\
+Total & Allocation & 1 & 365 & +0.54 & [-2.87, 4.92] & 0.792 & 1.000 \\
+Total & Selection & 1 & 365 & \textbf{-4.39} & [-10.41, 0.72] & 0.122 & 1.000 \\
+Total & Reweighting & 1 & 365 & +1.33 & [-1.72, 4.72] & 0.406 & 1.000 \\
+Total & Both & 1 & 365 & -3.34 & [-10.80, 3.40] & 0.347 & 1.000 \\
+Calibrated Q75 & Allocation & 1 & 365 & +0.54 & [-2.87, 4.92] & 0.792 & 1.000 \\
+Calibrated Q75 & Selection & 1 & 365 & \textbf{-4.39} & [-10.41, 0.72] & 0.122 & 1.000 \\
+Calibrated Q75 & Reweighting & 1 & 365 & +1.33 & [-1.72, 4.71] & 0.406 & 1.000 \\
+Calibrated Q75 & Both & 1 & 365 & -3.34 & [-10.80, 3.40] & 0.347 & 1.000 \\
+\bottomrule
+\end{tabular}
+\caption{Supporting clipped four-score Gaussian H3, K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6-bp fees. High VIX: complete stage-matched CE tests, in H3 bp. The two state panels together form the 64-test CE family. Corresponding mean-return tests use the same paired bootstrap but are not tabulated here.}
+\label{app:vixHIGH_VIX}
+
+\label{preserve:block:81}
+\par
+\par
+\par\medskip

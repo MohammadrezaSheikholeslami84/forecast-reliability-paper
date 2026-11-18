@@ -1,0 +1,32 @@
+{
+  "id": "F32",
+  "kind": "figure",
+  "original_number": "32",
+  "original_page": "50",
+  "labels": [
+    "fig:named_stocks",
+    "preserve:block:150"
+  ],
+  "caption_latex": "Named-stock attribution under Total uncertainty, joint selection/allocation, Direct Return, K=15 and VIX-aware risk scaling. The twenty names have the largest absolute full-window mean weight change; the same names are shown in all four states. Left: signed mean weight change; right: matched gross H3 PnL contribution. All date--seed observations enter the state denominator, with zero when a name is absent. Ranking by weight response is a descriptive display rule, not ex-ante stock selection or a ranking of profitability.",
+  "source_fragment": "source_exhibits/F32.tex",
+  "source_fragment_sha256": "ac92a23339a12d80a885b1fd613805f9d2336f7a994867f3729007cccc146fde",
+  "review": {
+    "id": "F32",
+    "type": "figure",
+    "number": 32,
+    "page": 50,
+    "caption": "Named-stock attribution under Total uncertainty, joint selection/allocation, Direct Return, K=15 and VIX-aware risk scaling. The twenty names have the largest absolute full-window mean weight change; the same names are shown in all four states. Left: signed mean weight change; ri",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Twenty top average-weight-change named stocks show state-specific upside forgone or avoided, but chosen after inspecting outcomes.",
+    "risk_or_note": "Use one illustrative named pair; selection risk otherwise."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/7062c2d78489f634.pdf",
+      "sha256": "7062c2d78489f634869d353728464e10fa7245c3e7a2f2b10dbd417ccf850218",
+      "original_graphic_reference": "figures/COMMON_NAMED_STOCK_TOTAL_BOTH.pdf"
+    }
+  ]
+}

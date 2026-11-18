@@ -1,0 +1,27 @@
+{
+  "id": "T41",
+  "kind": "table",
+  "original_number": "41",
+  "original_page": "42",
+  "labels": [
+    "preserve:block:141"
+  ],
+  "caption_latex": "Covariance-matched control differences: Reweighting; high VIX/high burden; 3-bp one-way target-turnover costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent covariance-specific significance tests. Full absolute financial metrics and all 17 scopes are retained in the numerical supplement.",
+  "source_fragment": "source_exhibits/T41.tex",
+  "source_fragment_sha256": "65dd9901a3544d5ba65b81d9ea60c937f3230251ae1ebaef86b4d2482ec172d8",
+  "review": {
+    "id": "T41",
+    "type": "table",
+    "number": 41,
+    "page": 42,
+    "caption": "Covariance-matched control differences: Reweighting; high VIX/high burden; 3-bp one-way target-turnover costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity resu",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Reweighting HH under turnover costs is covariance dependent.",
+    "risk_or_note": "Archive after one combined estimator panel."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T41.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

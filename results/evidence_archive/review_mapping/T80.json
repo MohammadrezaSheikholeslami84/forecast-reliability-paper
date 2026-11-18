@@ -1,0 +1,27 @@
+{
+  "id": "T80",
+  "kind": "table",
+  "original_number": "80",
+  "original_page": "75",
+  "labels": [
+    "preserve:block:34"
+  ],
+  "caption_latex": "Joint means high VIX/high burden; Extreme means VIX percentile at least 95\\%. Near exits have policy weight at most 0.1\\%; cut/exit rates require control weight at least 1\\%. Downward is the share of tail reallocation toward lower weights. Complete seven-definition tail-weight audit: Allocate. P95 and tail exposure changes are percentage points; cut, exit and downward shares are percentages; gross tail PnL is H3 bp. Definitions and denominators follow Table~\\ref{tab:tail_weight_mechanics}. Each cell uses its own matched VIX-aware control. The shared Total/Downside row represents two numerically equivalent definitions, both retained separately in the complete ledger. Other reported statistics and absolute/matched financial metrics are preserved in the complete numerical ledger.",
+  "source_fragment": "source_exhibits/T80.tex",
+  "source_fragment_sha256": "a3109591b608fae26b0eedf5993e127462f1960252d79238d880a4c5730199cf",
+  "review": {
+    "id": "T80",
+    "type": "table",
+    "number": 80,
+    "page": 75,
+    "caption": "Joint means high VIX/high burden; Extreme means VIX percentile at least 95%. Near exits have policy weight at most 0.1%; cut/exit rates require control weight at least 1%. Downward is the share of tail reallocation toward lower weights. Complete seven-definition tail-weight audit",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Allocation tail-position cut and exposure effects differ from Selection, Both and Reweighting.",
+    "risk_or_note": "Consolidate key denominators and tail PnL with T3/10/11/71."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T80.csv",
+  "reported_data_rows": 12,
+  "reported_data_cells": 108
+}

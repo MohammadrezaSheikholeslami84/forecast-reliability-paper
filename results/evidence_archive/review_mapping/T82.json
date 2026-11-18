@@ -1,0 +1,28 @@
+{
+  "id": "T82",
+  "kind": "table",
+  "original_number": "82",
+  "original_page": "77",
+  "labels": [
+    "tab:core_states_direct_return",
+    "preserve:block:53"
+  ],
+  "caption_latex": "Direct Return: all seven definitions and four stages. Phase Sharpe in the four observed states. State Sharpe is descriptive; the four state counts are 683/479/109/255. Policy levels are absolute financial outcomes, not matched reliability effects.",
+  "source_fragment": "source_exhibits/T82.tex",
+  "source_fragment_sha256": "e0cd60433fa0cae5bb511dcf3eb19d3dbdc59cc27524eb5b1e816e9104ef9cf9",
+  "review": {
+    "id": "T82",
+    "type": "table",
+    "number": 82,
+    "page": 77,
+    "caption": "Direct Return: all seven definitions and four stages. Phase Sharpe in the four observed states. State Sharpe is descriptive; the four state counts are 683/479/109/255. Policy levels are absolute financial outcomes, not matched reliability effects.",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Primary Direct Return absolute state Sharpe demonstrates objective/risk differences, but absolute SR is not matched ΔCE.",
+    "risk_or_note": "One 2-policy risk summary with state N and no MDD for discontiguous masks."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T82.csv",
+  "reported_data_rows": 28,
+  "reported_data_cells": 168
+}

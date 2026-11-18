@@ -1,0 +1,28 @@
+{
+  "id": "T44",
+  "kind": "table",
+  "original_number": "44",
+  "original_page": "58",
+  "labels": [
+    "tab:core_stress_references",
+    "preserve:block:61"
+  ],
+  "caption_latex": "All 33 financial references. Cumulative net phase return and worst-phase maximum drawdown (percent). Returns average terminal wealth across the three nonoverlapping phases; MDD is the most negative phase drawdown, including initial capital. Positive return and less-negative MDD are preferable. Policy levels are absolute financial outcomes, not matched reliability effects.",
+  "source_fragment": "source_exhibits/T44.tex",
+  "source_fragment_sha256": "9c6010ee0f676076e65db39cdeb649cff62a19918a8ea579d6b0ece27436609d",
+  "review": {
+    "id": "T44",
+    "type": "table",
+    "number": 44,
+    "page": 58,
+    "caption": "All 33 financial references. Cumulative net phase return and worst-phase maximum drawdown (percent). Returns average terminal wealth across the three nonoverlapping phases; MDD is the most negative phase drawdown, including initial capital. Positive return and less-negative MDD a",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Full-window wealth/MDD of 33 references is useful context but does not isolate reliability premium.",
+    "risk_or_note": "Compressed benchmark table or numerical repository."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T44.csv",
+  "reported_data_rows": 33,
+  "reported_data_cells": 297
+}

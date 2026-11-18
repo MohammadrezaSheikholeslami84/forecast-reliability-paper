@@ -1,0 +1,28 @@
+{
+  "id": "T13",
+  "kind": "table",
+  "original_number": "13",
+  "original_page": "17",
+  "labels": [
+    "tab:supporting_terms",
+    "preserve:block:163"
+  ],
+  "caption_latex": "Reading the supporting-study labels. Proxy definitions and uncertainty-burden clocks are model-specific; similarly named measures from different forecasters are not interchangeable or independent replications of the common K=15 design.",
+  "source_fragment": "source_exhibits/T13.tex",
+  "source_fragment_sha256": "d779577b491c491a46d044c4ceb07de2fdbc4e7d30f5d585132aea49a12127b3",
+  "review": {
+    "id": "T13",
+    "type": "table",
+    "number": 13,
+    "page": 17,
+    "caption": "Reading the supporting-study labels. Proxy definitions and uncertainty-burden clocks are model-specific; similarly named measures from different forecasters are not interchangeable or independent replications of the common K=15 design. Ledoit–Wolf EWMA OAS Sample ∆Mean ∆Mean ∆Mea",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Identical names across supporting and primary studies can represent different model/score definitions.",
+    "risk_or_note": "One caption note in T42; separate glossary table unnecessary."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T13.csv",
+  "reported_data_rows": 10,
+  "reported_data_cells": 20
+}

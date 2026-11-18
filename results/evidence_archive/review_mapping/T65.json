@@ -1,0 +1,28 @@
+{
+  "id": "T65",
+  "kind": "table",
+  "original_number": "65",
+  "original_page": "68",
+  "labels": [
+    "tab:covariance_full_reweight",
+    "preserve:block:47"
+  ],
+  "caption_latex": "Covariance-matched control differences: Reweighting; full OOS; fixed 6-bp costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent covariance-specific significance tests. Full absolute financial metrics and all 17 scopes are retained in the numerical supplement.",
+  "source_fragment": "source_exhibits/T65.tex",
+  "source_fragment_sha256": "5c942a789a5b9af47544a8ae7e3b46b61f37b7139c6497ba99323047e8a2d0bb",
+  "review": {
+    "id": "T65",
+    "type": "table",
+    "number": 65,
+    "page": 68,
+    "caption": "Covariance-matched control differences: Reweighting; full OOS; fixed 6-bp costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent covarianc",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Full OOS Epistemic/Reweight ΔSharpe across covariance methods: Ledoit–Wolf +.0261, EWMA -.0025, OAS +.0233, sample +.0208.",
+    "risk_or_note": "Collapse with T61; do not imply estimator-robust gain."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T65.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

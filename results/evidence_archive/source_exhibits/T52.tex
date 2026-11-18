@@ -1,0 +1,54 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{llrrrrrrr}
+\toprule
+Risk score & Stage & \shortstack{VIX risk\\$g$} & SR & $\Delta$SR & \shortstack{Mean return\\(H3 bp)} & \shortstack{Cum.\\return \%} & MDD \% & ES5 bp \\
+\midrule
+No reliability & Allocation & 0 & 1.082 & +0.000 & 33.53 & 30.07 & -31.6 & -659.6 \\
+No reliability & Selection & 0 & 1.122 & +0.000 & 36.38 & 33.11 & -32.0 & -673.3 \\
+Aleatoric & Allocation & 0 & 1.220 & \textbf{+0.138} & 35.95 & 33.39 & -30.4 & -615.1 \\
+Aleatoric & Selection & 0 & 1.189 & +0.067 & 36.56 & 34.15 & -31.7 & -642.6 \\
+Aleatoric & Reweighting & 0 & 1.195 & +0.113 & 36.02 & 33.08 & -31.1 & -631.3 \\
+Aleatoric & Both & 0 & 1.252 & +0.130 & 37.38 & 35.56 & -30.3 & -615.5 \\
+Epistemic & Allocation & 0 & 1.188 & +0.106 & 35.71 & 32.80 & -30.3 & -624.4 \\
+Epistemic & Selection & 0 & 1.193 & +0.071 & 37.27 & 34.45 & -31.7 & -653.4 \\
+Epistemic & Reweighting & 0 & 1.185 & +0.103 & 36.00 & 32.83 & -31.3 & -637.5 \\
+Epistemic & Both & 0 & 1.212 & +0.090 & 37.22 & 34.78 & -30.5 & -630.9 \\
+Total & Allocation & 0 & 1.220 & \textbf{+0.138} & 35.94 & 33.38 & -30.4 & -615.1 \\
+Total & Selection & 0 & 1.190 & +0.068 & 36.61 & 34.18 & -31.7 & -642.6 \\
+Total & Reweighting & 0 & 1.195 & +0.114 & 36.03 & 33.10 & -31.1 & -631.2 \\
+Total & Both & 0 & 1.252 & +0.130 & 37.38 & 35.57 & -30.3 & -615.5 \\
+Calibrated Q75 & Allocation & 0 & 1.220 & \textbf{+0.138} & 35.94 & 33.39 & -30.4 & -615.1 \\
+Calibrated Q75 & Selection & 0 & 1.190 & +0.068 & 36.61 & 34.18 & -31.7 & -642.6 \\
+Calibrated Q75 & Reweighting & 0 & 1.196 & +0.114 & 36.05 & 33.12 & -31.1 & -631.2 \\
+Calibrated Q75 & Both & 0 & 1.252 & +0.130 & 37.38 & 35.57 & -30.3 & -615.5 \\
+\midrule
+No reliability & Allocation & 1 & 1.099 & +0.000 & 33.51 & 29.93 & -31.6 & -657.6 \\
+No reliability & Selection & 1 & 1.143 & +0.000 & 36.72 & 33.56 & -31.9 & -661.6 \\
+Aleatoric & Allocation & 1 & 1.164 & +0.065 & 34.42 & 31.25 & -30.3 & -619.5 \\
+Aleatoric & Selection & 1 & 1.214 & +0.071 & 36.94 & 34.19 & -31.2 & -635.5 \\
+Aleatoric & Reweighting & 1 & 1.181 & +0.082 & 35.27 & 32.08 & -31.3 & -633.8 \\
+Aleatoric & Both & 1 & 1.270 & +0.128 & 38.11 & 36.01 & -29.9 & -610.8 \\
+Epistemic & Allocation & 1 & 1.112 & +0.013 & 33.23 & 29.73 & -30.3 & -622.0 \\
+Epistemic & Selection & 1 & 1.220 & +0.078 & 37.77 & 34.92 & -31.3 & -642.7 \\
+Epistemic & Reweighting & 1 & 1.201 & +0.102 & 35.92 & 32.77 & -31.0 & -630.1 \\
+Epistemic & Both & 1 & 1.208 & +0.065 & 37.05 & 34.31 & -30.3 & -623.6 \\
+Total & Allocation & 1 & 1.164 & +0.065 & 34.42 & 31.25 & -30.3 & -619.5 \\
+Total & Selection & 1 & 1.214 & +0.071 & 36.93 & 34.18 & -31.2 & -635.5 \\
+Total & Reweighting & 1 & 1.181 & +0.082 & 35.28 & 32.09 & -31.3 & -633.7 \\
+Total & Both & 1 & 1.270 & +0.128 & 38.11 & 36.01 & -29.9 & -610.6 \\
+Calibrated Q75 & Allocation & 1 & 1.164 & +0.065 & 34.42 & 31.25 & -30.3 & -619.5 \\
+Calibrated Q75 & Selection & 1 & 1.214 & +0.071 & 36.93 & 34.18 & -31.2 & -635.5 \\
+Calibrated Q75 & Reweighting & 1 & 1.182 & +0.083 & 35.30 & 32.11 & -31.3 & -633.7 \\
+Calibrated Q75 & Both & 1 & 1.270 & +0.128 & 38.11 & 36.01 & -29.9 & -610.6 \\
+\bottomrule
+\end{tabular}
+\caption{Supporting clipped four-score Gaussian H3: calendar 2020; all real uncertainty policies plus the two distinct no-$U$ controls per gate. Return is mean terminal H3-sleeve wealth growth, reset at window start; not daily NAV. Windows select signal dates, so a position may exit after the final signal date. no new year/event significance tests are asserted. K=20 for Allocation/Reweight and K=15 for Selection/Both; fixed 6-bp fees. See Table~\ref{tab:protocol_map}.}
+\label{app:era2020}
+
+\label{preserve:block:83}
+\par
+\par
+\par\medskip

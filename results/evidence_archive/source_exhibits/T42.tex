@@ -1,0 +1,18 @@
+\small
+\begin{tabular}{p{.13\textwidth}p{.22\textwidth}p{.27\textwidth}p{.26\textwidth}}
+\toprule
+Family & Forecast / operator & Cost and aggregation & Comparator / inference \\
+\midrule
+Common & Gaussian H3; K=15; unclipped; $g=1$ primary & Fixed 6 bp; date-wise mean over three seeds; phase statistics & Same-stage, same-date control; descriptive 112-cell atlas \\
+Supporting & Gaussian H3; clipped; K=20 Allocation/Reweight, K=15 Selection/Both & Fixed 6 bp; descriptive seed-statistic averages and seed-mean inference paths remain distinct & Matched stage/$g$ control; 32-policy full CE/ES5, 128-state CE, 24 mean DDD families; ES5 descriptive only \\
+Harmonized & Rank/Return H3; K=15; $g=0$; family-specific clipping & Fixed 6 bp; its own saved-path summaries & Same-family controls; does not isolate target from every score-operator difference \\
+Target & Direct Rank/Return and multitask heads; Top-10 EW & Fixed 6 bp; three seeds and phases & Matched target ablation, separate from MVO target intervals \\
+Reassignment & Common H3; K=15; 99 conditional score paths & Fixed 6 bp and 3-bp target-L1 costs; temporal resampling reported & Actual minus mean reassigned; 90 mean/CE/ES5 and 280-per-metric extended families; interval mixes temporal/path variation; mean-null coverage unestablished \\
+Covariance & Same policy/control forecasts under each estimator & Fixed and turnover costs kept separate & Estimator-matched control; descriptive sensitivity, not independent market replication \\
+References & Saved forecast/universe/holdings rules & Common H3 clock and stated cost; original reference identities & Financial opportunity cost, not a matched reliability intervention \\
+Temporal & Previously inspectable 2025; no fresh 2026 result & Saved policy paths; post-selection evidence & Post-selection analysis; independent replication requires timestamped forecasts and complete configurations \\
+\bottomrule
+\end{tabular}
+\caption{Protocol map. H3 denotes next-open-to-third-close returns; EW means equal weight. Common atlas estimates use fixed 6-bp fees and seed-average paths. Turnover-cost results remain separate. Supporting inferential intervals do not validate the common atlas. Reference names must be read with their source protocol, not matched by name alone.}
+\label{tab:protocol_map}
+\par\medskip

@@ -1,0 +1,36 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{llrrrr}
+\toprule
+Uncertainty & Decision stage & Low--low & Low--high & High--low & High--high \\
+\midrule
+Aleatoric & Allocation & -0.18 & -1.21 & +0.14 & +0.64 \\
+Aleatoric & Selection & -0.53 & -1.94 & -2.10 & -4.55 \\
+Aleatoric & Reweighting & -0.69 & -0.50 & -0.71 & +2.33 \\
+Aleatoric & Select + optimize & -0.92 & -2.27 & -2.83 & -4.45 \\
+
+Epistemic & Allocation & +0.27 & +0.15 & -0.65 & +2.15 \\
+Epistemic & Selection & -0.71 & -0.64 & +0.17 & -2.49 \\
+Epistemic & Reweighting & +0.47 & +0.57 & +0.19 & +2.53 \\
+Epistemic & Select + optimize & -0.83 & -0.20 & -1.47 & -1.53 \\
+
+Total & Allocation & -0.19 & -1.23 & +0.15 & +0.64 \\
+Total & Selection & -0.61 & -1.99 & -2.07 & -4.53 \\
+Total & Reweighting & -0.69 & -0.50 & -0.70 & +2.35 \\
+Total & Select + optimize & -1.00 & -2.34 & -2.83 & -4.46 \\
+
+$U_{.75}$ & Allocation & -0.19 & -1.23 & +0.15 & +0.64 \\
+$U_{.75}$ & Selection & -0.61 & -1.99 & -2.07 & -4.53 \\
+$U_{.75}$ & Reweighting & -0.69 & -0.50 & -0.70 & +2.35 \\
+$U_{.75}$ & Select + optimize & -1.00 & -2.34 & -2.83 & -4.46 \\
+
+\bottomrule
+\end{tabular}
+\caption{Supporting clipped four-score Gaussian H3, $g=0$: 64 definition--stage--state CE contrasts, with K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6-bp fees and datewise seed-average inference paths. Values are bp per H3 against same-stage, same-$g$ controls. States list VIX then burden. None of the 128 state CE contrasts across both $g$ modes rejects after Holm adjustment. This family does not test the primary 112-cell common-K=15 atlas (Table~\ref{tab:protocol_map}).}
+\label{app:delta_ce0}
+
+\label{preserve:block:71}
+\par
+\par

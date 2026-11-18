@@ -1,0 +1,32 @@
+{
+  "id": "F27",
+  "kind": "figure",
+  "original_number": "27",
+  "original_page": "47",
+  "labels": [
+    "fig:marked_equity",
+    "preserve:block:148"
+  ],
+  "caption_latex": "Full 2019--2025 out-of-sample cumulative wealth for five fixed representative policies, using non-overlapping H3 phase 0 and turnover-dependent fees. The 2020 shock/recovery, nested COVID crash, 2022 inflation/rate selloff and 2025 post-selection audit year are marked on the common path. Shading is an evaluation aid, not a fitted switching rule. The depth policies end above the two MVO baselines, but this descriptive ordering combines selection depth, score and allocation choices and does not identify the incremental value of reliability.",
+  "source_fragment": "source_exhibits/F27.tex",
+  "source_fragment_sha256": "64f07bf34b3d2fbce468de96762de6f6eb8a71e7756b86047ebd2ddb4902381a",
+  "review": {
+    "id": "F27",
+    "type": "figure",
+    "number": 27,
+    "page": 47,
+    "caption": "Full 2019–2025 out-of-sample cumulative wealth for five fixed representative policies, using non-overlapping H3 phase 0 and turnover-dependent fees. The 2020 shock/recovery, nested COVID crash, 2022 inflation/rate selloff and 2025 post-selection audit year are marked on the commo",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Phase-0 wealth paths with turnover fee and 2025 post-selection can suggest stronger generality than matched data allow.",
+    "risk_or_note": "Do not present as 2026 validation."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/a9de71f0cb62b3a6.pdf",
+      "sha256": "a9de71f0cb62b3a62863fc386c301ab4864f6385bcf8143848510294f864eca3",
+      "original_graphic_reference": "figures/FIG_FULL_OOS_EQUITY_MARKED_EPISODES.pdf"
+    }
+  ]
+}

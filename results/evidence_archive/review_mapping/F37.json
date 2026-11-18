@@ -1,0 +1,33 @@
+{
+  "id": "F37",
+  "kind": "figure",
+  "original_number": "37",
+  "original_page": "54",
+  "labels": [
+    "fig:specificity",
+    "fig:specificity_summary",
+    "preserve:block:12"
+  ],
+  "caption_latex": "Conditional information-specificity diagnostic. Top: the distribution of full-window certainty equivalent across 99 score-reassignment paths, with the frozen actual assignment marked by a diamond. Bottom: actual-minus-mean-reassigned CE across the full window and four observed states. The same policy, forecasts, constraints and costs are used for actual and reassigned paths. Distributional separation conditional on one market history is distinct from temporal statistical evidence: none of the registered mean-return, CE or ES5 temporal contrasts survives Holm correction.",
+  "source_fragment": "source_exhibits/F37.tex",
+  "source_fragment_sha256": "b97a0c417f7b38314ade13f484ffd65e64bb7c35b89fd6db07217911507edde1",
+  "review": {
+    "id": "F37",
+    "type": "figure",
+    "number": 37,
+    "page": 54,
+    "caption": "Conditional information-specificity diagnostic. Top: the distribution of full-window certainty equivalent across 99 score-reassignment paths, with the frozen actual assignment marked by a diamond. Bottom: actual-minus-mean-reassigned CE across the full window and four observed st",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Distribution of CE under 99 reassigned scores shows actual policy not convincingly separated after proper caveats.",
+    "risk_or_note": "Potential one small negative-inference panel or text, no positive significance."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/ff49513727fce6e1.pdf",
+      "sha256": "ff49513727fce6e157c25becd7b22b55e8544e8341f816f44119aad5da07ac8f",
+      "original_graphic_reference": "figures/SPECIFICITY_FINANCIAL_VALIDATION.pdf"
+    }
+  ]
+}

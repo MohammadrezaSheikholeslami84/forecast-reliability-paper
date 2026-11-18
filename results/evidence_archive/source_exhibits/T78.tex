@@ -1,0 +1,35 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Policy & Market state & Fixed: difference [95\% range] & Holm $p$ & Turnover: difference [95\% range] & Holm $p$ \\
+\midrule
+Epistemic / Reweight & Full OOS & +0.38 [-0.42, +1.14] & 1.000 & +0.42 [-0.34, +1.20] & 1.000 \\
+Epistemic / Reweight & Low / Low & +0.62 [-0.52, +1.86] & 1.000 & +0.67 [-0.49, +1.87] & 1.000 \\
+Epistemic / Reweight & Low / High & +0.18 [-1.20, +1.71] & 1.000 & +0.21 [-1.17, +1.63] & 1.000 \\
+Epistemic / Reweight & High / Low & +1.13 [-1.21, +3.79] & 1.000 & +1.16 [-1.13, +3.65] & 1.000 \\
+Epistemic / Reweight & High / High & +0.03 [-2.31, +2.29] & 1.000 & +0.04 [-2.15, +2.46] & 1.000 \\
+
+Total / Both & Full OOS & -1.42 [-2.73, -0.06] & 1.000 & -1.35 [-2.77, +0.00] & 1.000 \\
+Total / Both & Low / Low & -0.43 [-2.07, +1.32] & 1.000 & -0.35 [-2.08, +1.43] & 1.000 \\
+Total / Both & Low / High & -1.24 [-3.47, +1.20] & 1.000 & -1.19 [-3.37, +1.03] & 1.000 \\
+Total / Both & High / Low & -2.04 [-6.74, +2.52] & 1.000 & -2.00 [-6.41, +2.75] & 1.000 \\
+Total / Both & High / High & -3.52 [-7.91, +1.10] & 1.000 & -3.45 [-7.49, +0.95] & 1.000 \\
+
+Boundary / Allocation & Full OOS & -0.09 [-0.73, +0.58] & 1.000 & -0.09 [-0.73, +0.57] & 1.000 \\
+Boundary / Allocation & Low / Low & +0.12 [-0.63, +0.81] & 1.000 & +0.12 [-0.58, +0.84] & 1.000 \\
+Boundary / Allocation & Low / High & -0.16 [-1.37, +1.10] & 1.000 & -0.16 [-1.46, +1.03] & 1.000 \\
+Boundary / Allocation & High / Low & -0.39 [-1.76, +1.36] & 1.000 & -0.38 [-1.81, +1.24] & 1.000 \\
+Boundary / Allocation & High / High & -0.23 [-2.53, +2.14] & 1.000 & -0.22 [-2.70, +2.05] & 1.000 \\
+
+\bottomrule
+\end{tabular}
+\caption{Intervals combine temporal and randomly sampled null-path variation, not uncertainty in the mean-of-99 null contrast. Conditional score-reassignment diagnostic: certainty equivalent differences, actual policy minus the mean of 99 reassigned-score policies. All differences and confidence limits are H3 basis points. Market states list VIX / uncertainty burden. Fixed cost is 6 bp per H3 observation; turnover cost is 3 bp per one-way target-weight change. Intervals use 2,000 chronological circular-block draws of length 20, selecting one null path per draw, followed by the state mask. Holm correction covers the 30 contrasts within this metric across three policies, two costs and five scopes.}
+\label{tab:specificity_ce}
+
+\label{preserve:block:132}
+\par
+\par

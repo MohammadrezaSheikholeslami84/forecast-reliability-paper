@@ -1,0 +1,28 @@
+{
+  "id": "T47",
+  "kind": "table",
+  "original_number": "47",
+  "original_page": "59",
+  "labels": [
+    "app:full0",
+    "preserve:block:74"
+  ],
+  "caption_latex": "Supporting clipped four-score Gaussian H3; K=20 for Allocation/Reweight, K=15 for Selection/Both, fixed 6-bp fees. Full-window financial and paired uncertainty results, $g=0$. Returns, CE, ES5 and intervals: bp per H3; MDD: percent. Descriptors average seed statistics; inference uses datewise seed-average returns. $p_H$ denotes Holm-adjusted p-values across both $g$ values. ES5 adjusted p-values are descriptive and excluded from significance claims.",
+  "source_fragment": "source_exhibits/T47.tex",
+  "source_fragment_sha256": "6e74180e92bdfcfe053450140a81fb8bf62fd0d0ea3bfb35cc5f83b1d2a3055c",
+  "review": {
+    "id": "T47",
+    "type": "table",
+    "number": 47,
+    "page": 59,
+    "caption": "Supporting clipped four-score Gaussian H3; K=20 for Allocation/Reweight, K=15 for Selection/Both, fixed 6-bp fees. Full-window financial and paired uncertainty results, g = 0. Returns, CE, ES5 and intervals: bp per H3; MDD: percent. Descriptors average seed statistics; inference ",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Clipped four-score g=0 full-period CE/ES5 results are a separate sensitivity family.",
+    "risk_or_note": "Primary story gets diluted; archive."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T47.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 208
+}

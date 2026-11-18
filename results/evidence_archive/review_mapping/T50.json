@@ -1,0 +1,28 @@
+{
+  "id": "T50",
+  "kind": "table",
+  "original_number": "50",
+  "original_page": "61",
+  "labels": [
+    "app:full1",
+    "preserve:block:75"
+  ],
+  "caption_latex": "Supporting clipped four-score Gaussian H3; K=20 for Allocation/Reweight, K=15 for Selection/Both, fixed 6-bp fees. Full-window financial and paired uncertainty results, $g=1$. Returns, CE, ES5 and intervals: bp per H3; MDD: percent. Descriptors average seed statistics; inference uses datewise seed-average returns. $p_H$ denotes Holm-adjusted p-values across both $g$ values. ES5 adjusted p-values are descriptive and excluded from significance claims.",
+  "source_fragment": "source_exhibits/T50.tex",
+  "source_fragment_sha256": "d473622244865fc42d3e1e39fe950ccdef7f378f523b644519c9ad9f6fcd5072",
+  "review": {
+    "id": "T50",
+    "type": "table",
+    "number": 50,
+    "page": 61,
+    "caption": "Supporting clipped four-score Gaussian H3; K=20 for Allocation/Reweight, K=15 for Selection/Both, fixed 6-bp fees. Full-window financial and paired uncertainty results, g = 1. Returns, CE, ES5 and intervals: bp per H3; MDD: percent. Descriptors average seed statistics; inference ",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Clipped four-score g=1 full-period table has different K and seed-aggregation conventions.",
+    "risk_or_note": "Archive rather than presenting competing best results."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T50.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 208
+}

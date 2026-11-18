@@ -1,0 +1,28 @@
+{
+  "id": "T85",
+  "kind": "table",
+  "original_number": "85",
+  "original_page": "80",
+  "labels": [
+    "tab:core_states_direct_rank",
+    "preserve:block:56"
+  ],
+  "caption_latex": "Direct Rank: all seven definitions and four stages. Phase Sharpe in the four observed states. State Sharpe is descriptive; the four state counts are 683/479/109/255. Policy levels are absolute financial outcomes, not matched reliability effects.",
+  "source_fragment": "source_exhibits/T85.tex",
+  "source_fragment_sha256": "4820f571a3d3fe13018a36bfb3d9384ecd6e4825d0849978c61886b5fee01065",
+  "review": {
+    "id": "T85",
+    "type": "table",
+    "number": 85,
+    "page": 80,
+    "caption": "Direct Rank: all seven definitions and four stages. Phase Sharpe in the four observed states. State Sharpe is descriptive; the four state counts are 683/479/109/255. Policy levels are absolute financial outcomes, not matched reliability effects.",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Direct Rank stage×state Sharpe absolute levels differ across states; their forecasts and stage protocols are not primary Return.",
+    "risk_or_note": "Not needed to prove central Reliability question."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T85.csv",
+  "reported_data_rows": 28,
+  "reported_data_cells": 168
+}

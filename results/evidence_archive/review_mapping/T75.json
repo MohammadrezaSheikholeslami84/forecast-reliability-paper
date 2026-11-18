@@ -1,0 +1,27 @@
+{
+  "id": "T75",
+  "kind": "table",
+  "original_number": "75",
+  "original_page": "73",
+  "labels": [
+    "preserve:block:105"
+  ],
+  "caption_latex": "All 33 frozen financial references (all 33 rows): ALL, fixed 6-bp cost. Stocks use preserved historical weights, repriced on the official common H3 clock; ETFs use adjusted execution prices. ",
+  "source_fragment": "source_exhibits/T75.tex",
+  "source_fragment_sha256": "fb32f8dcf77b8d8980bf7fbd0d00ec84505f1951333ab6a46fcc96f474d81193",
+  "review": {
+    "id": "T75",
+    "type": "table",
+    "number": 75,
+    "page": 73,
+    "caption": "All 33 frozen financial references (all 33 rows): ALL, fixed 6-bp cost. Stocks use preserved historical weights, repriced on the official common H3 clock; ETFs use adjusted execution prices. Policy Market state Fixed: difference [95% range] Holm p Turnover: difference [95% range]",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "All 33 absolute reference pathways under same H3 clock have heterogeneous forecasts/opportunity sets.",
+    "risk_or_note": "Numerical archive; short canonical benchmark table only."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T75.csv",
+  "reported_data_rows": 33,
+  "reported_data_cells": 231
+}

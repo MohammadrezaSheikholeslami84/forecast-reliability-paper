@@ -1,0 +1,28 @@
+{
+  "id": "T17",
+  "kind": "table",
+  "original_number": "17",
+  "original_page": "31",
+  "labels": [
+    "tab:oatstage",
+    "preserve:block:68"
+  ],
+  "caption_latex": "Supporting four-score Gaussian H3 sensitivity: clipped scores, K=20 for Allocation/Reweight and K=15 for Selection/Both; $g=1$, $\\rho=.5$, VIX threshold .80, $\\gamma=10$, 1,566 dates, 26 folds, three seeds and fixed 6-bp fees. Descriptors average seed-level statistics. Each estimator is used for a policy and its own same-stage control. CE/ES5 differences are bp per H3; SR is dimensionless. Definitions differ across rows, so this is not a single-score stage ablation. It is distinct from the common-K=15 atlas; see Table~\\ref{tab:protocol_map}.",
+  "source_fragment": "source_exhibits/T17.tex",
+  "source_fragment_sha256": "e1d9395365075a947ecd800c8b41629e27d6d9f1d7cdc18188ef62b8a72d5ed4",
+  "review": {
+    "id": "T17",
+    "type": "table",
+    "number": 17,
+    "page": 31,
+    "caption": "Supporting four-score Gaussian H3 sensitivity: clipped scores, K=20 for Allocation/Reweight and K=15 for Selec- tion/Both; g = 1, ρ = .5, VIX threshold .80, γ = 10, 1,566 dates, 26 folds, three seeds and fixed 6-bp fees. Descriptors average seed-level statistics. Each estimator i",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting ρ/gamma/VIX sensitivity is one-factor-at-a-time and on clipped stage-specific protocol.",
+    "risk_or_note": "Report only robust qualitative boundary if needed."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T17.csv",
+  "reported_data_rows": 4,
+  "reported_data_cells": 28
+}

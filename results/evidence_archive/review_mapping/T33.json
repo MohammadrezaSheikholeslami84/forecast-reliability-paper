@@ -1,0 +1,28 @@
+{
+  "id": "T33",
+  "kind": "table",
+  "original_number": "33",
+  "original_page": "38",
+  "labels": [
+    "tab:state_mechanism",
+    "preserve:block:64"
+  ],
+  "caption_latex": "Supporting clipped four-score Gaussian H3, K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6-bp fees. Economic effects and portfolio mechanism for two illustrative reliability interventions under $g=1$. Each $\\Delta$ is \\emph{policy minus stage-matched no-reliability control} on the same dates, expressed in H3 bp; positive $\\Delta$ES5 means a less-negative lower tail. Active share is $\\frac12\\sum_i|w_i^{\\mathrm{policy}}-w_i^{\\mathrm{control}}|$ averaged across relevant cases and shown as percent of capital, \\emph{not} share of names replaced. Dates are counts of forecast origins; the four groups exclude 40 warm-up dates. Regime contrasts and weight mechanisms are descriptive, not significant causal interactions.",
+  "source_fragment": "source_exhibits/T33.tex",
+  "source_fragment_sha256": "3c3093d8f27ca4c5212fbc21f279a35f23a2d17725e0b30b1d8ec29bb973846c",
+  "review": {
+    "id": "T33",
+    "type": "table",
+    "number": 33,
+    "page": 38,
+    "caption": "Supporting clipped four-score Gaussian H3, K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6-bp fees. Economic effects and portfolio mechanism for two illustrative reliability interventions under g = 1. Each ∆is policy minus stage-matched no-reliability control on",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Four-score clipped interventions display weight/return mechanisms but use unequal candidate budgets.",
+    "risk_or_note": "Do not substitute their effects into primary K=15 text."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T33.csv",
+  "reported_data_rows": 8,
+  "reported_data_cells": 56
+}

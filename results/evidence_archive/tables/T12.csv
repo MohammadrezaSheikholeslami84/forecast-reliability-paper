@@ -1,0 +1,39 @@
+tabular_panel,row,column,printed_value,cell_latex
+1,1,1,Measure,"\toprule
+Measure"
+1,1,2,Placement,Placement
+1,1,3,SR,SR
+1,1,4,DCE (H3 bp),\shortstack{$\Delta$CE\\(H3 bp)}
+1,1,5,DES5 (H3 bp),\shortstack{$\Delta$ES5\\(H3 bp)}
+1,1,6,MDD,MDD
+1,2,1,Aleatoric,"\midrule
+Aleatoric"
+1,2,2,Selection,Selection
+1,2,3,.922,.922
+1,2,4,-1.99,-1.99
+1,2,5,+18.6,+18.6
+1,2,6,-31.2,-31.2
+1,3,1,Epistemic,Epistemic
+1,3,2,Allocation,Allocation
+1,3,3,.938,.938
+1,3,4,+0.41,+0.41
+1,3,5,+10.6,+10.6
+1,3,6,-30.1,-30.1
+1,4,1,Epistemic,Epistemic
+1,4,2,Reweighting,Reweighting
+1,4,3,.953,.953
+1,4,4,+0.92,\textbf{+0.92}
+1,4,5,+4.2,+4.2
+1,4,6,-31.5,-31.5
+1,5,1,Total,Total
+1,5,2,Select + Opt.,Select + Opt.
+1,5,3,.926,.926
+1,5,4,-2.17,\textbf{-2.17}
+1,5,5,+27.9,\textbf{+27.9}
+1,5,6,-31.0,-31.0
+1,6,1,Calib. Q75,Calib. Q75
+1,6,2,Select + Opt.,Select + Opt.
+1,6,3,.926,.926
+1,6,4,-2.17,-2.17
+1,6,5,+27.9,+27.9
+1,6,6,-31.0,-31.0

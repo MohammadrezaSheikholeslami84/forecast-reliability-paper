@@ -1,0 +1,28 @@
+{
+  "id": "T69",
+  "kind": "table",
+  "original_number": "69",
+  "original_page": "70",
+  "labels": [
+    "tab:seven_shuffle_all",
+    "preserve:block:37"
+  ],
+  "caption_latex": "All seven definitions: Selection, full OOS, fixed 6-bp costs. SR and cumulative return are absolute actual-policy results; differences subtract the mean of 99 conditionally reassigned-score paths. Mean and its difference are H3 bp; cumulative return is percent and its difference is percentage points. Holm adjustments span 280 contrasts per metric across definitions, stages, both fees and five scopes. Total/Downside are separately registered but decision-equivalent; they are not independent economic discoveries. All seven identities are retained in the numerical results.",
+  "source_fragment": "source_exhibits/T69.tex",
+  "source_fragment_sha256": "839eea1632246855355960f8aefc26cfd57ac1f6f9ed17fc0dccdcd444bc5816",
+  "review": {
+    "id": "T69",
+    "type": "table",
+    "number": 69,
+    "page": 70,
+    "caption": "All seven definitions: Selection, full OOS, fixed 6-bp costs. SR and cumulative return are absolute actual-policy results; differences subtract the mean of 99 conditionally reassigned-score paths. Mean and its difference are H3 bp; cumulative return is percent and its difference ",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Selection fixed-fee reassignment has no Holm-supported information-specificity benefit.",
+    "risk_or_note": "Archive per-score data."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T69.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

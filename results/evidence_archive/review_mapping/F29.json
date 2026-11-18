@@ -1,0 +1,32 @@
+{
+  "id": "F29",
+  "kind": "figure",
+  "original_number": "29",
+  "original_page": "48",
+  "labels": [
+    "fig:oat",
+    "fig:parameter_sensitivity"
+  ],
+  "caption_latex": "Four \\emph{one-at-a-time} Gaussian H3 parameter sweeps for the same two illustrative reliability placements under VIX-aware risk scaling. Values are policy-minus-same-stage no-reliability $\\Delta$CE in H3 bp, not absolute portfolio performance or an interaction estimate. All five $\\rho$ settings (including zero) are shown. Each panel holds the other reference factors fixed; EWMA covariance nearly eliminates the positive Epistemic Reweight effect. The native market-state evaluation clock stays fixed when the policy VIX threshold varies. The plotted values come from the recorded one-at-a-time policy evaluations; they are not an independently reproduced optimization experiment.",
+  "source_fragment": "source_exhibits/F29.tex",
+  "source_fragment_sha256": "c6cfa11e7b932f16f677927f1926105e97067e5ee515ff256a04cfee2cfcf38c",
+  "review": {
+    "id": "F29",
+    "type": "figure",
+    "number": 29,
+    "page": 48,
+    "caption": "Four one-at-a-time Gaussian H3 parameter sweeps for the same two illustrative reliability placements under VIX- aware risk scaling. Values are policy-minus-same-stage no-reliability ∆CE in H3 bp, not absolute portfolio performance or an interaction estimate. All five ρ settings (",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "One-at-a-time ρ, gamma, K and VIX threshold sensitivity can change CE sign or magnitude.",
+    "risk_or_note": "One compact robustness figure/tiny table, no optimized policy claim."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/9a15e20a8c443409.pdf",
+      "sha256": "9a15e20a8c4434090542883bacca1a0bee31a1c33689845c6972395bd854fd3e",
+      "original_graphic_reference": "figures/PARAMETER_SENSITIVITY_COMPACT.pdf"
+    }
+  ]
+}

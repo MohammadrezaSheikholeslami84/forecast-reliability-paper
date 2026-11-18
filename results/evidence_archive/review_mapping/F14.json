@@ -1,0 +1,31 @@
+{
+  "id": "F14",
+  "kind": "figure",
+  "original_number": "14",
+  "original_page": "28",
+  "labels": [
+    "fig:main_error_value"
+  ],
+  "caption_latex": "Predictive ordering versus economic value. (a) Gaussian Direct Return absolute errors by within-date uncertainty decile, pooled over all 93,960 asset--date--seed records including warm-up dates. Some curves overlap. These raw decile means differ from the partial correlations reported in the text. (b) Four matched high-VIX/high-burden interventions under K=15, VIX scaling and fixed 6-bp fees. Labels give ($\\Delta$CE, $\\Delta$ES5), both H3 bp. The same Total score has different utility consequences in Allocation and Both. Positive point estimates and color do not imply statistical significance. Complete seven-score/target/state diagnostics and equity paths remain in the Appendix.",
+  "source_fragment": "source_exhibits/F14.tex",
+  "source_fragment_sha256": "0ce6f3154f318435fb554b8130869ef6ac0c8dced8cd25e47de2fd12a5220308",
+  "review": {
+    "id": "F14",
+    "type": "figure",
+    "number": 14,
+    "page": 28,
+    "caption": "Predictive ordering versus economic value. (a) Gaussian Direct Return absolute errors by within-date uncertainty decile, pooled over all 93,960 asset–date–seed records including warm-up dates. Some curves overlap. These raw decile means differ from the partial correlations report",
+    "disposition": "در Appendix کوتاه نگه‌دار",
+    "priority": "K",
+    "insight": "Pairs forecast-error ordering with economic CE/ES5, showing Total/Allocation and Total/Both can differ at the same definition.",
+    "risk_or_note": "Retain if legible and not duplicate of F1/F2/T22."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/0b0552b8580929e8.pdf",
+      "sha256": "0b0552b8580929e8bf14a782fe82b65b442d2fc08f85984dfe8f0fb7ae1b2266",
+      "original_graphic_reference": "figures/ERROR_AND_STAGE_VALUE.pdf"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{llrrrrr}
+\toprule
+Reliability placement & Observed market state & Dates & \shortstack{$\Delta$mean H3\\(bp)} & \shortstack{\shortstack{$\Delta$CE\\(H3 bp)}\\(bp)} & \shortstack{\shortstack{$\Delta$ES5\\(H3 bp)}\\(bp)} & \shortstack{Active share\\(\%)} \\
+\midrule
+Epistemic reweighting & Low VIX, low burden & 683 & +0.5 & +0.5 & -7.9 & 10.4 \\
+Epistemic reweighting & Low VIX, high burden & 479 & +0.5 & +0.6 & +5.7 & 9.7 \\
+Epistemic reweighting & High VIX, low burden & 109 & +0.7 & +0.8 & +6.6 & 8.7 \\
+Epistemic reweighting & High VIX, high burden & 255 & +2.9 & +3.1 & +22.9 & 8.6 \\
+
+Total: select and optimize & Low VIX, low burden & 683 & -1.2 & -1.0 & +18.1 & 11.7 \\
+Total: select and optimize & Low VIX, high burden & 479 & -2.8 & -2.3 & +15.0 & 12.3 \\
+Total: select and optimize & High VIX, low burden & 109 & -2.5 & -1.9 & +38.4 & 13.7 \\
+Total: select and optimize & High VIX, high burden & 255 & \textbf{-6.3} & \textbf{-3.9} & \textbf{+60.8} & 18.3 \\
+\bottomrule
+\end{tabular}
+\caption{Supporting clipped four-score Gaussian H3, K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6-bp fees. Economic effects and portfolio mechanism for two illustrative reliability interventions under $g=1$. Each $\Delta$ is \emph{policy minus stage-matched no-reliability control} on the same dates, expressed in H3 bp; positive $\Delta$ES5 means a less-negative lower tail. Active share is $\frac12\sum_i|w_i^{\mathrm{policy}}-w_i^{\mathrm{control}}|$ averaged across relevant cases and shown as percent of capital, \emph{not} share of names replaced. Dates are counts of forecast origins; the four groups exclude 40 warm-up dates. Regime contrasts and weight mechanisms are descriptive, not significant causal interactions.}
+\label{tab:state_mechanism}
+
+\label{preserve:block:64}
+\par
+\par

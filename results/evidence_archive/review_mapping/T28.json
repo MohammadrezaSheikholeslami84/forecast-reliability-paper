@@ -1,0 +1,27 @@
+{
+  "id": "T28",
+  "kind": "table",
+  "original_number": "28",
+  "original_page": "36",
+  "labels": [
+    "preserve:block:140"
+  ],
+  "caption_latex": "Covariance-matched control differences: Allocation; high VIX/high burden; 3-bp one-way target-turnover costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent covariance-specific significance tests. Full absolute financial metrics and all 17 scopes are retained in the numerical supplement.",
+  "source_fragment": "source_exhibits/T28.tex",
+  "source_fragment_sha256": "ff2adaaffb83dd75eed254e56ba9d493b146c493c849bc371d62d2d31ebe8f7a",
+  "review": {
+    "id": "T28",
+    "type": "table",
+    "number": 28,
+    "page": 36,
+    "caption": "Covariance-matched control differences: Allocation; high VIX/high burden; 3-bp one-way target-turnover costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity resul",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "HH Allocation turnover-cost covariance effects are comparator dependent.",
+    "risk_or_note": "One covariance robustness summary enough."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T28.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

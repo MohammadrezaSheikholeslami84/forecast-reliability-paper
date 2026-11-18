@@ -1,0 +1,34 @@
+{
+  "id": "F15",
+  "kind": "figure",
+  "original_number": "15",
+  "original_page": "28",
+  "labels": [
+    "fig:portfolio_comparison",
+    "preserve:block:160",
+    "tab:regimebenchfull",
+    "preserve:block:70"
+  ],
+  "caption_latex": "Compact comparison of the 12 reference and reliability-aware portfolios across the four observed market states (L/L, L/H, H/L, H/H; 683/479/109/255 dates). Cell values are \\emph{absolute} H3 phase Sharpe, not matched reliability effects. The upper six rows are policies/ranking controls; the lower six are standard financial references. The groups can differ in forecasting inputs or investible universe, and state-filtered Sharpe does not describe a deployable switching policy.",
+  "source_fragment": "source_exhibits/F15.tex",
+  "source_fragment_sha256": "47cbb706efd81a606b54079a43bdadaf80183f6e6d8ebdffd77670c780dd2ab6",
+  "review": {
+    "id": "F15",
+    "type": "figure",
+    "number": 15,
+    "page": 28,
+    "caption": "Compact comparison of the 12 reference and reliability-aware portfolios across the four observed market states (L/L, L/H, H/L, H/H; 683/479/109/255 dates). Cell values are absolute H3 phase Sharpe, not matched reliability effects. The upper six rows are policies/ranking controls;",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Absolute Sharpe surface of references by state shows opportunity costs, not incremental reliability gain.",
+    "risk_or_note": "Archive 12-row heatmap."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/19d3187db60f1a3f.pdf",
+      "sha256": "19d3187db60f1a3fe33d6ebf70daa3d4ee1e2ddc6d2d01658f80069b5f68a4f1",
+      "original_graphic_reference": "figures/portfolio_comparison_4_regimes.pdf"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "T70",
+  "kind": "table",
+  "original_number": "70",
+  "original_page": "71",
+  "labels": [
+    "app:vixLOW_VIX",
+    "preserve:block:80"
+  ],
+  "caption_latex": "Supporting clipped four-score Gaussian H3, K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6-bp fees. Low VIX: complete stage-matched CE tests, in H3 bp. The two state panels together form the 64-test CE family. Corresponding mean-return tests use the same paired bootstrap but are not tabulated here.",
+  "source_fragment": "source_exhibits/T70.tex",
+  "source_fragment_sha256": "5ca8a30ac6cb9bd8a92efb7f2a9971de6ad74ce0991f7bcf23b44bafbd8df248",
+  "review": {
+    "id": "T70",
+    "type": "table",
+    "number": 70,
+    "page": 71,
+    "caption": "Supporting clipped four-score Gaussian H3, K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6- bp fees. Low VIX: complete stage-matched CE tests, in H3 bp. The two state panels together form the 64-test CE family. Corresponding mean-return tests use the same paired",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting low-VIX 64-cell CE family is a separate protocol with nonconfirmatory p-values.",
+    "risk_or_note": "Do not duplicate main 112-cell heatmap."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T70.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 256
+}

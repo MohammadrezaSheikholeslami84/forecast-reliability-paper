@@ -1,0 +1,28 @@
+{
+  "id": "T66",
+  "kind": "table",
+  "original_number": "66",
+  "original_page": "69",
+  "labels": [
+    "app:era2022",
+    "preserve:block:84"
+  ],
+  "caption_latex": "Supporting clipped four-score Gaussian H3: calendar 2022; all real uncertainty policies plus the two distinct no-$U$ controls per gate. Return is mean terminal H3-sleeve wealth growth, reset at window start; not daily NAV. Windows select signal dates, so a position may exit after the final signal date. COVID SR is intentionally suppressed; no new year/event significance tests are asserted. K=20 for Allocation/Reweight and K=15 for Selection/Both; fixed 6-bp fees. See Table~\\ref{tab:protocol_map}.",
+  "source_fragment": "source_exhibits/T66.tex",
+  "source_fragment_sha256": "d78912dde161bc3ed856805e7747f1deaa29398c7363e562bd3a68aebd823435",
+  "review": {
+    "id": "T66",
+    "type": "table",
+    "number": 66,
+    "page": 69,
+    "caption": "Supporting clipped four-score Gaussian H3: calendar 2022; all real uncertainty policies plus the two distinct no-U controls per gate. Return is mean terminal H3-sleeve wealth growth, reset at window start; not daily NAV. Windows select signal dates, so a position may exit after t",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting 2022 window growth is a distinct clipped stage-K convention, not a primary matched cohort mechanism.",
+    "risk_or_note": "Archive."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T66.csv",
+  "reported_data_rows": 36,
+  "reported_data_cells": 324
+}

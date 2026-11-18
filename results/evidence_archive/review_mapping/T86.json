@@ -1,0 +1,28 @@
+{
+  "id": "T86",
+  "kind": "table",
+  "original_number": "86",
+  "original_page": "81",
+  "labels": [
+    "tab:core_years_direct_rank",
+    "preserve:block:57"
+  ],
+  "caption_latex": "Direct Rank: all seven definitions and four stages. Cumulative net phase return (percent) by calendar year. Returns average terminal wealth across the three nonoverlapping phases; Policy levels are absolute financial outcomes, not matched reliability effects.",
+  "source_fragment": "source_exhibits/T86.tex",
+  "source_fragment_sha256": "142d6a2231cdaf6e0866a562c3b2a126b6618b6c7432a79b8eba5b0b1283fd31",
+  "review": {
+    "id": "T86",
+    "type": "table",
+    "number": 86,
+    "page": 81,
+    "caption": "Direct Rank: all seven definitions and four stages. Cumulative net phase return (percent) by calendar year. Returns average terminal wealth across the three nonoverlapping phases; Policy levels are absolute financial outcomes, not matched reliability effects.",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Direct Rank annual cumulative return by all stages is a separate extensive target comparison.",
+    "risk_or_note": "A single matched Rank/Return ablation suffices; archive ledger."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T86.csv",
+  "reported_data_rows": 28,
+  "reported_data_cells": 252
+}

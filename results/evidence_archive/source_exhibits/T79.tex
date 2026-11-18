@@ -1,0 +1,34 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+& \multicolumn{2}{c}{Calendar 2020} & \multicolumn{2}{c}{Calendar 2022} & \multicolumn{2}{c}{COVID crash} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Portfolio rule & \shortstack{Cum. net\\return (\%)} & \shortstack{MDD\\(\%)} & \shortstack{Cum. net\\return (\%)} & \shortstack{MDD\\(\%)} & \shortstack{Cum. net\\return (\%)} & \shortstack{MDD\\(\%)} \\
+\midrule
+Rank-forecast portfolio & +42.7 & -33.2 & -11.3 & -26.4 & -14.1 & -33.2 \\
+Rank-forecast portfolio, VIX-only & +38.9 & -33.9 & -12.2 & -27.2 & -15.7 & -33.9 \\
+Mean--variance portfolio & +39.8 & -33.8 & -12.7 & -27.8 & -15.5 & -33.8 \\
+Global minimum-variance portfolio & +25.2 & -33.6 & -10.5 & -26.5 & -12.4 & -33.4 \\
+Equal-weight portfolio & +36.0 & -33.2 & -17.8 & -30.0 & -12.0 & -33.2 \\
+S\&P 500 fund (SPY) & +7.3 & -32.7 & -19.0 & -29.3 & -15.4 & -32.7 \\
+Nasdaq-100 fund (QQQ) & +28.3 & -29.2 & -31.0 & -37.4 & -11.7 & -29.2 \\
+Total U.S. market fund (VTI) & +8.6 & -34.2 & -21.6 & -31.1 & -16.0 & -34.2 \\
+
+
+No reliability: reweight & +29.9 & -31.6 & -14.7 & -29.3 & -14.6 & -31.5 \\
+Epistemic uncertainty: reweight & +32.8 & -30.9 & -15.4 & -30.0 & -13.1 & -30.8 \\
+
+No reliability: select and optimize & +33.6 & -31.7 & -13.9 & -28.7 & -14.2 & -31.6 \\
+Total uncertainty: select and optimize & +36.0 & -29.9 & -14.8 & -28.5 & -12.4 & -29.8 \\
+\bottomrule
+\end{tabular}
+\caption{Supporting clipped four-score Gaussian H3, K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6-bp fees. Crisis-window cumulative net returns and worst phase maximum drawdowns (MDD), both in \%. Cumulative return is the mean terminal wealth growth across three non-overlapping H3 sleeves, so overlapping forecasts are not compounded as independent trades. Shared periods and 6-bp charge; COVID uses 24 signal dates. Drawdowns are \emph{not} daily marked-to-market NAV drawdowns. Policy--control pairs share decision stage and dates; external benchmarks may use different forecasts and universes.}
+\label{tab:crisis_main}
+
+\label{preserve:block:65}
+\par
+\par
+\par\medskip

@@ -1,0 +1,33 @@
+{
+  "id": "F16",
+  "kind": "figure",
+  "original_number": "16",
+  "original_page": "29",
+  "labels": [
+    "fig:supp_k",
+    "fig:selection_depth",
+    "preserve:block:11"
+  ],
+  "caption_latex": "Selection-depth effects on four financial summary statistics. Candidate budget and execution conventions are common to the compared policies. The figures do not reconstruct a cumulative wealth path or daily drawdown.",
+  "source_fragment": "source_exhibits/F16.tex",
+  "source_fragment_sha256": "3715405f955fb81420c96701efca6b607c06943aed2112bb3d768d4d63e93b6b",
+  "review": {
+    "id": "F16",
+    "type": "figure",
+    "number": 16,
+    "page": 29,
+    "caption": "Selection-depth effects on four financial summary statistics. Candidate budget and execution conventions are common to the compared policies. The figures do not reconstruct a cumulative wealth path or daily drawdown. Net change Realized forecast surprise 6 (bp) Predicted-return r",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "K-depth portfolio sensitivity is exploratory, no new definition×stage×regime causal evidence.",
+    "risk_or_note": "Record only caveat or small robustness row."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/32d3cb8c92abf653.pdf",
+      "sha256": "32d3cb8c92abf653b176371801b05413fa478b2a0583a038d654326fbef3a9c5",
+      "original_graphic_reference": "figures/F3_Selection_Depth_Four_Panel.pdf"
+    }
+  ]
+}

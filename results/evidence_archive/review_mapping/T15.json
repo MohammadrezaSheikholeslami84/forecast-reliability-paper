@@ -1,0 +1,27 @@
+{
+  "id": "T15",
+  "kind": "table",
+  "original_number": "15",
+  "original_page": "17",
+  "labels": [
+    "preserve:block:42"
+  ],
+  "caption_latex": "All seven definitions: Allocation, full OOS, 3-bp one-way target-turnover costs. SR and cumulative return are absolute actual-policy results; differences subtract the mean of 99 conditionally reassigned-score paths. Mean and its difference are H3 bp; cumulative return is percent and its difference is percentage points. Holm adjustments span 280 contrasts per metric across definitions, stages, both fees and five scopes. Total/Downside are separately registered but decision-equivalent; they are not independent economic discoveries. All seven identities are retained in the numerical results.",
+  "source_fragment": "source_exhibits/T15.tex",
+  "source_fragment_sha256": "36fe9b92edf4160ddb8468a9b2bc45ce670705ed47270e34f7f5af40fb93e682",
+  "review": {
+    "id": "T15",
+    "type": "table",
+    "number": 15,
+    "page": 17,
+    "caption": "All seven definitions: Allocation, full OOS, 3-bp one-way target-turnover costs. SR and cumulative return are absolute actual-policy results; differences subtract the mean of 99 conditionally reassigned-score paths. Mean and its difference are H3 bp; cumulative return is percent ",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Allocation actual-score vs mean of 99 reassigned paths provides little adjusted evidence of specificity.",
+    "risk_or_note": "Holm family 280 and missing clean mean-null CI; archive full rows."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T15.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

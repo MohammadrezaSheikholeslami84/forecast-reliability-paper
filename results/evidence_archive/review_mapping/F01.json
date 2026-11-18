@@ -1,0 +1,31 @@
+{
+  "id": "F01",
+  "kind": "figure",
+  "original_number": "1",
+  "original_page": "5",
+  "labels": [
+    "fig:weight_economics_bridge"
+  ],
+  "caption_latex": "From uncertainty to capital reallocation and economic value. (A) Signed weight changes by uncertainty quintile (1 = least uncertain) in the high-VIX/high-burden state. (B) Removed, Added and Retained stock gross H3 profit and loss (PnL) across all four states under Total Selection + Allocation; zero contributions enter when a group is absent. (C) Matched CE--ES5 effects across those states for Epistemic Reweight and Total Selection + Allocation. Direct Return, K=15, VIX scaling and fixed 6-bp fees are shared. Stock PnL is gross; CE/ES5 use net policy returns. Colors in (A) identify policies, in (B) stock-action groups and in (C) market states; circles denote Epistemic Reweight and diamonds Total Selection + Allocation. Complete seven-definition results appear in Appendix Figures~\\ref{fig:atlas_selection}--\\ref{fig:atlas_reweight}.",
+  "source_fragment": "source_exhibits/F01.tex",
+  "source_fragment_sha256": "1a754bfc7bf5aa778a1c9d376d8730acc2aa365d735022acfe9c96afdbe7cfdd",
+  "review": {
+    "id": "F01",
+    "type": "figure",
+    "number": 1,
+    "page": 5,
+    "caption": "From uncertainty to capital reallocation and economic value. (A) Signed weight changes by uncertainty quintile (1 = least uncertain) in the high-VIX/high-burden state. (B) Removed, Added and Retained stock gross H3 profit and loss (PnL) across all four states under Total Selectio",
+    "disposition": "در متن اصلی نگه‌دار",
+    "priority": "P",
+    "insight": "Three panels link uncertainty quintile → signed weight response → removed/added/retained gross PnL → net CE/ES5; direct visual of the third contribution.",
+    "risk_or_note": "Keep but simplify panel legend/labels; note gross PnL vs net portfolio."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/3a3c0b5f5ab7cbbc.pdf",
+      "sha256": "3a3c0b5f5ab7cbbc25fc088b4c5796f98246854c9c4a4388307833e76a6db5ce",
+      "original_graphic_reference": "figures/MAIN_STOCK_MECHANISM_FOUR_STATES.pdf"
+    }
+  ]
+}

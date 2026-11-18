@@ -1,0 +1,28 @@
+{
+  "id": "T22",
+  "kind": "table",
+  "original_number": "22",
+  "original_page": "34",
+  "labels": [
+    "tab:recoveredvalidity",
+    "preserve:block:66"
+  ],
+  "caption_latex": "Partial rank association between each \\emph{uncertainty} proxy (larger means less reliable) and realized absolute Gaussian H3 forecast error, conditioned on prediction-score magnitude and lagged 20-session volatility. The 93,960 asset--date--seed rows span 26 chronological folds $\\times$ three model seeds. The last column counts fold--seed blocks with positive descriptive association; the blocks share realized outcomes and are \\emph{not} independent financial experiments or confirmatory tests.",
+  "source_fragment": "source_exhibits/T22.tex",
+  "source_fragment_sha256": "6af442f8299d631e7c13771da8f5114bf73bf40c01c63cf7a6ca22b11c4fa94e",
+  "review": {
+    "id": "T22",
+    "type": "table",
+    "number": 22,
+    "page": 34,
+    "caption": "Partial rank association between each uncertainty proxy (larger means less reliable) and realized absolute Gaussian H3 forecast error, conditioned on prediction-score magnitude and lagged 20-session volatility. The 93,960 asset–date–seed rows span 26 chronological folds × three m",
+    "disposition": "در Appendix کوتاه نگه‌دار",
+    "priority": "K",
+    "insight": "Partial error-ranking correlations: Aleatoric .143, Epistemic .051, Total .144, Q75 .120; 78/78 positive blocks for all except Epistemic 64/78.",
+    "risk_or_note": "Directly tests time-series forecast validity; fold–seed blocks not independent."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T22.csv",
+  "reported_data_rows": 4,
+  "reported_data_cells": 12
+}

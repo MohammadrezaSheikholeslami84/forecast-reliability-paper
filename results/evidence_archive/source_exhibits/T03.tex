@@ -1,0 +1,27 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{lllrrrrrr}
+\toprule
+Risk score & State & Dates & \shortstack{P95 $|\Delta w|$\\(pp)} & \shortstack{Cuts $>50\%$\\(\%)} & \shortstack{Near exits\\(\%)} & \shortstack{$\Delta$Tail\\exposure (pp)} & \shortstack{Reallocation\\down (\%)} & \shortstack{Tail PnL\\(H3 bp)} \\
+\midrule
+Aleatoric & Joint & 255 & 7.65 & 64.8 & 50.2 & -1.12 & 100.0 & -1.49 \\
+Aleatoric & Extreme & 70 & 8.31 & 64.9 & 52.6 & -1.09 & 100.0 & -1.29 \\
+Epistemic & Joint & 255 & \textbf{10.00} & 69.7 & 63.0 & -2.00 & 100.0 & -1.28 \\
+Epistemic & Extreme & 70 & \textbf{10.00} & 76.9 & 69.2 & -2.27 & 99.8 & -2.96 \\
+Total/Downside & Joint & 255 & 7.66 & 65.1 & 50.0 & -1.12 & 100.0 & -1.50 \\
+Total/Downside & Extreme & 70 & 8.31 & 64.3 & 51.8 & -1.08 & 100.0 & -1.34 \\
+Calibrated Q75 & Joint & 255 & 7.66 & 65.1 & 50.0 & -1.12 & 100.0 & -1.50 \\
+Calibrated Q75 & Extreme & 70 & 8.31 & 64.3 & 51.8 & -1.08 & 100.0 & -1.34 \\
+Boundary instability & Joint & 255 & \textbf{10.00} & 96.1 & 95.9 & \textbf{-6.26} & 100.0 & -5.18 \\
+Boundary instability & Extreme & 70 & \textbf{10.00} & 94.1 & 93.5 & -6.05 & 100.0 & \textbf{-10.61} \\
+Membership risk & Joint & 255 & 0.00 & N.A. & N.A. & +0.00 & N.A. & +0.00 \\
+Membership risk & Extreme & 70 & 0.00 & N.A. & N.A. & +0.00 & N.A. & +0.00 \\
+\bottomrule
+\end{tabular}
+\caption{Joint means high VIX/high burden; Extreme means VIX percentile at least 95\%. Near exits have policy weight at most 0.1\%; cut/exit rates require control weight at least 1\%. Downward is the share of tail reallocation toward lower weights. Complete seven-definition tail-weight audit: Both. P95 and tail exposure changes are percentage points; cut, exit and downward shares are percentages; gross tail PnL is H3 bp. Definitions and denominators follow Table~\ref{tab:tail_weight_mechanics}. Each cell uses its own matched VIX-aware control. The shared Total/Downside row represents two numerically equivalent definitions, both retained separately in the complete ledger. Other reported statistics and absolute/matched financial metrics are preserved in the complete numerical ledger.}
+
+\label{preserve:block:35}
+\par
+\par

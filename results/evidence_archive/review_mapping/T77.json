@@ -1,0 +1,29 @@
+{
+  "id": "T77",
+  "kind": "table",
+  "original_number": "77",
+  "original_page": "74",
+  "labels": [
+    "eq:ddd",
+    "app:ddd",
+    "preserve:block:82"
+  ],
+  "caption_latex": "All 24 VIX-by-placement DDD contrasts (Eq.~\\ref{eq:ddd}) of \\emph{matched mean H3 return effects}, in bp. Here $U$ denotes the uncertainty definition, stage contrast is the first placement minus the second, and $g=1$ enables VIX risk scaling. VIX-high and VIX-low pools do \\emph{not} stratify by forecast uncertainty burden. Intervals arise from full-calendar paired circular-block bootstrap; all 24 Holm-adjusted tests are nonsignificant.",
+  "source_fragment": "source_exhibits/T77.tex",
+  "source_fragment_sha256": "c9eb59763d2acb31d2f13ca901a7d826ee3fae1508b2149c93801030e65bc656",
+  "review": {
+    "id": "T77",
+    "type": "table",
+    "number": 77,
+    "page": 74,
+    "caption": "All 24 VIX-by-placement DDD contrasts (Eq. 8) of matched mean H3 return effects, in bp. Here U denotes the uncertainty definition, stage contrast is the first placement minus the second, and g = 1 enables VIX risk scaling. VIX-high and VIX-low pools do not stratify by forecast un",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "24 DDD comparisons concern VIX-by-stage mean return, not the full definition×stage×burden CE interaction.",
+    "risk_or_note": "High risk of over-claiming 3-way significance; archive."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T77.csv",
+  "reported_data_rows": 24,
+  "reported_data_cells": 168
+}

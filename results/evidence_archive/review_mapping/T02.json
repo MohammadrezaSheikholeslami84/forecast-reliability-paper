@@ -1,0 +1,27 @@
+{
+  "id": "T02",
+  "kind": "table",
+  "original_number": "2",
+  "original_page": "12",
+  "labels": [
+    "tab:replication_contract"
+  ],
+  "caption_latex": "Replication contract. Evaluation constants are separated from predictor and data-availability records required for independent reproduction. Summary statistics do not determine unreported training or calibration settings.",
+  "source_fragment": "source_exhibits/T02.tex",
+  "source_fragment_sha256": "142d2c5fb961c6bf44ca32c80ff92aa6167cef18a9b584905ce169ada5ee1306",
+  "review": {
+    "id": "T02",
+    "type": "table",
+    "number": 2,
+    "page": 12,
+    "caption": "Replication contract. Evaluation constants are separated from predictor and data-availability records required for independent reproduction. Summary statistics do not determine unreported training or calibration settings. P95 |∆w| Cuts > 50% Near exits ∆Tail Reallocation Tail PnL",
+    "disposition": "در Appendix کوتاه نگه‌دار",
+    "priority": "K",
+    "insight": "H3 clock, 26 folds, 3 seeds, 20 candidates and K=15 are specified, but some predictor settings, provenance and maturity records are still needed for independent reproduction.",
+    "risk_or_note": "Keep short replication contract; do not present unknown settings as verified."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T02.csv",
+  "reported_data_rows": 10,
+  "reported_data_cells": 20
+}

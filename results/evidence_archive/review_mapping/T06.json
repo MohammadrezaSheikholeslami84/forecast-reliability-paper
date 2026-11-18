@@ -1,0 +1,28 @@
+{
+  "id": "T06",
+  "kind": "table",
+  "original_number": "6",
+  "original_page": "14",
+  "labels": [
+    "tab:all_named_stocks_2022",
+    "preserve:block:30"
+  ],
+  "caption_latex": "Every named candidate stock in the illustrative Epistemic/Reweighting 2022 Direct Return policy, K=15, VIX scaling and fixed 6-bp fees. Alphabetical order is split into two column blocks. $\\Delta w$ is the full-calendar mean weight change (pp), H3 PnL is mean gross stock contribution (bp), ES5 comp. is the worst-five-percent gross contribution (bp), and Wealth is ex-post terminal-wealth contribution (pp). Zeros are retained when the stock is absent; the denominator includes every date and all three seeds. Component ES5 values do not sum to portfolio ES5. These named effects and all other definitions, stages, years and states remain in the numerical supplement.",
+  "source_fragment": "source_exhibits/T06.tex",
+  "source_fragment_sha256": "9f20b0cba1282470ae173ec3a90fa4e9e24c32dca8433123417bcdd221868cf8",
+  "review": {
+    "id": "T06",
+    "type": "table",
+    "number": 6,
+    "page": 14,
+    "caption": "Every named candidate stock in the illustrative Epistemic/Reweighting 2022 Direct Return policy, K=15, VIX scaling and fixed 6-bp fees. Alphabetical order is split into two column blocks. ∆w is the full-calendar mean weight change (pp), H3 PnL is mean gross stock contribution (bp",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Full named-stock Epistemic/Reweight 2022 ledger shows that mean weight change alone cannot infer wealth contribution or tail impact.",
+    "risk_or_note": "Full stock listing is too granular; retain only predeclared PYPL/XOM illustration if needed."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T06.csv",
+  "reported_data_rows": 28,
+  "reported_data_cells": 280
+}

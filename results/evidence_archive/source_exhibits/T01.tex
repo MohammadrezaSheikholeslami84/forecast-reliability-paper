@@ -1,0 +1,26 @@
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+\multicolumn{8}{l}{\textbf{A. Joint stress: 255 high-VIX/high-burden dates}} \\
+Reliability / stage & \shortstack{Active\\share (\%)} & \shortstack{Tail P95\\$|\Delta w|$ (pp)} & \shortstack{Cuts $>50\%$\\(\%)} & \shortstack{Near exits\\(\%)} & \shortstack{$\Delta$Mean\\(H3 bp)} & \shortstack{$\Delta$CE\\(H3 bp)} & \shortstack{$\Delta$ES5\\(H3 bp)} \\
+\midrule
+Epistemic: Reweight & 6.73 & 5.81 & 31.67 & 0.00 & +1.11 & \textbf{+1.18} & +5.35 \\
+Total: Selection + Allocation & 18.31 & 7.66 & 65.09 & 50.00 & -6.48 & \textbf{-4.07} & +60.75 \\
+\bottomrule
+\end{tabular}
+\par
+\begin{tabular}{llrrr}
+\toprule
+\multicolumn{5}{l}{\textbf{B. Total Both: separate calendar-year masks}} \\
+Window & Stock cohort & Mean PnL (H3 bp) & Covariance term (H3 bp) & CE contribution (H3 bp) \\
+\midrule
+2020 & Removed & -4.710 & -2.507 & -2.203 \\
+2020 & Added & +6.964 & +1.930 & \textbf{+5.035} \\
+2020 & Retained & -0.931 & -0.552 & -0.379 \\
+2022 & Removed & -2.137 & -3.021 & \textbf{+0.884} \\
+2022 & Added & -2.075 & +2.389 & \textbf{-4.464} \\
+2022 & Retained & +1.875 & -1.358 & +3.234 \\
+\bottomrule
+\end{tabular}
+\caption{Panel A uses Direct Return, K=15, VIX-aware risk scaling, fixed 6-bp fees and the same 255 joint-stress dates. Active Share is half the L1 policy--control weight difference. Tail P95 uses highest-risk stock--date--seed observations; cut/near-exit rates condition on control weight at least 1\%. A near exit means policy weight at most 0.1\%, not a trade from the previous sleeve or a percentage of all holdings. Economic changes are net H3 bp versus the same-stage control. Panel B uses calendar 2020/2022 masks; mean minus covariance term gives cohort CE in the symmetric account in Eq.~\ref{eq:cohort_bridge}; complete mean/risk/ES5 terms, fees and residuals remain in Appendix Table~\ref{tab:cohort_economic_channels}. Bold marks descriptive contrasts, not significance.}
+\label{tab:main_holdings_utility}

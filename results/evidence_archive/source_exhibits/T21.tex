@@ -1,0 +1,29 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Rule & \shortstack{H3\\SR} & \shortstack{Mean\\H3 (bp)} & \shortstack{ES5\\(\%)} & \shortstack{MDD\\(\%)} \\
+\midrule
+Epistemic Reweight & 0.953 & 20.4 & -4.51 & -31.5 \\
+No-U Reweight & 0.907 & 19.6 & -4.56 & -31.6 \\
+Total Both & 0.926 & 20.2 & -4.57 & -31.0 \\
+No-U Both & 0.978 & 23.1 & -4.85 & -31.7 \\
+
+Rank portfolio & 1.039 & 27.8 & -5.41 & -33.2 \\
+Rank + VIX & 1.004 & 27.0 & -5.48 & -33.9 \\
+MVO & 0.998 & 27.1 & -5.53 & -33.8 \\
+GMV & 0.851 & 17.7 & -4.44 & -33.6 \\
+EW & 0.952 & 23.7 & -5.10 & -33.2 \\
+SPY & 0.494 & 9.9 & -4.47 & -32.7 \\
+QQQ & 0.596 & 15.0 & -5.29 & -39.3 \\
+VTI & 0.384 & 7.9 & -4.62 & -34.2 \\
+\bottomrule
+\end{tabular}
+\caption{Supporting clipped four-score Gaussian H3, K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6-bp fees. Absolute performance over 1,566 common H3 dates (6-bp charge). SR is phase Sharpe, ES5 the \emph{level} of the worst 5\% of returns, and MDD worst-phase drawdown. No-U denotes stage-matched no-reliability controls; Both combines selection and optimization. MVO/GMV/EW denote mean--variance, global minimum variance, and equal weighting; SPY/QQQ/VTI are ETFs. Only matched reliability versus No-U pairs isolate the incremental reliability effect; external forecasts and universes may differ.}
+\label{tab:benchmark_full}
+
+\label{preserve:block:69}
+\par
+\par

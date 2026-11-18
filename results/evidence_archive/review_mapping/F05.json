@@ -1,0 +1,32 @@
+{
+  "id": "F05",
+  "kind": "figure",
+  "original_number": "5",
+  "original_page": "20",
+  "labels": [
+    "fig:validation_direct_return_downside_overpred_q75",
+    "preserve:block:2"
+  ],
+  "caption_latex": "Direct Return: Downside Overpred Q75. Each strip reports density, raw full-data association, within-date error deciles and the four VIX/burden states. Density limits are display-only. Correlations use all 93,960 candidate--date--seed records; states omit burden warm-up dates. Decision-stability scores target a different quantity from return-error magnitude.",
+  "source_fragment": "source_exhibits/F05.tex",
+  "source_fragment_sha256": "3c1aa5211ffc2a582705465abec0b8c42c636bb34eae77371636f9c27842679d",
+  "review": {
+    "id": "F05",
+    "type": "figure",
+    "number": 5,
+    "page": 20,
+    "caption": "Direct Return: Downside Overpred Q75. Each strip reports density, raw full-data association, within-date error deciles and the four VIX/burden states. Density limits are display-only. Correlations use all 93,960 candidate–date–seed records; states omit burden warm-up dates. Decis",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Return Downside Q75 error diagnostic overlaps Total under current positive scaling.",
+    "risk_or_note": "Decision-equivalent; no independent empirical story."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/a5033ecb8f939eee.pdf",
+      "sha256": "a5033ecb8f939eeef8ff4fe02d4d060f8796e5b91d70b7ef789657ae8eebe388",
+      "original_graphic_reference": "figures/DIRECT_RETURN__DOWNSIDE_OVERPRED_Q75.pdf"
+    }
+  ]
+}

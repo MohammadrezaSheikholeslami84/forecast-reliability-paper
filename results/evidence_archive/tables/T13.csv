@@ -1,0 +1,25 @@
+tabular_panel,row,column,printed_value,cell_latex
+1,1,1,Legacy code,"\toprule
+Legacy code"
+1,1,2,Meaning in supporting studies,Meaning in supporting studies
+1,2,1,EPI,"\midrule
+EPI"
+1,2,2,Stochastic-model disagreement,Stochastic-model disagreement
+1,3,1,RES,RES
+1,3,2,Conditional residual-error risk,Conditional residual-error risk
+1,4,1,TOT,TOT
+1,4,2,Combined uncertainty proxy,Combined uncertainty proxy
+1,5,1,Q75,Q75
+1,5,2,Historical error quantile,Historical error quantile
+1,6,1,MD,MD
+1,6,2,Tree-ensemble disagreement,Tree-ensemble disagreement
+1,7,1,IN / Optimize,IN / Optimize
+1,7,2,Expected-return input adjustment,Expected-return input adjustment
+1,8,1,SEL,SEL
+1,8,2,Eligibility or screening,Eligibility or screening
+1,9,1,POST,POST
+1,9,2,Post-allocation weight adjustment,Post-allocation weight adjustment
+1,10,1,BOTH,BOTH
+1,10,2,Selection and allocation,Selection and allocation
+1,11,1,g=0 / g=1,$g=0$ / $g=1$
+1,11,2,Constant / VIX-aware risk scaling,Constant / VIX-aware risk scaling

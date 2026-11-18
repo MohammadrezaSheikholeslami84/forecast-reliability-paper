@@ -1,0 +1,28 @@
+{
+  "id": "T74",
+  "kind": "table",
+  "original_number": "74",
+  "original_page": "72",
+  "labels": [
+    "app:delta_ce0",
+    "preserve:block:71"
+  ],
+  "caption_latex": "Supporting clipped four-score Gaussian H3, $g=0$: 64 definition--stage--state CE contrasts, with K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6-bp fees and datewise seed-average inference paths. Values are bp per H3 against same-stage, same-$g$ controls. States list VIX then burden. None of the 128 state CE contrasts across both $g$ modes rejects after Holm adjustment. This family does not test the primary 112-cell common-K=15 atlas (Table~\\ref{tab:protocol_map}).",
+  "source_fragment": "source_exhibits/T74.tex",
+  "source_fragment_sha256": "10a3505bdb5e6067dd54a7f7e3c576dae6e0e6f774fb5e5c107d1a9ce4adbb68",
+  "review": {
+    "id": "T74",
+    "type": "table",
+    "number": 74,
+    "page": 72,
+    "caption": "Supporting clipped four-score Gaussian H3, g = 0: 64 definition–stage–state CE contrasts, with K=20 for Alloca- tion/Reweight and K=15 for Selection/Both, fixed 6-bp fees and datewise seed-average inference paths. Values are bp per H3 against same-stage, same-g controls. States l",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting g=0 64-cell CE atlas is not the primary g=1 atlas.",
+    "risk_or_note": "Archive alongside T63."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T74.csv",
+  "reported_data_rows": 16,
+  "reported_data_cells": 96
+}

@@ -1,0 +1,28 @@
+{
+  "id": "T67",
+  "kind": "table",
+  "original_number": "67",
+  "original_page": "69",
+  "labels": [
+    "tab:harmonized_rank",
+    "preserve:block:63"
+  ],
+  "caption_latex": "Harmonized Direct Rank economic results: K=15, fixed 6-bp cost, VIX risk scaling disabled, 1,566 dates and three seeds. Mean H3 and CE/ES5 differences are in basis points. Deltas use each score's own no-reliability control. Sortino uses zero-target downside deviation; MDD is the worst chronological H3 phase drawdown including initial capital. Bold denotes favorable positive paired effects, not statistical significance. Gaussian-score policies clip normalized uncertainty; decision-score policies do not. Cross-family rankings therefore do not isolate score definition alone.",
+  "source_fragment": "source_exhibits/T67.tex",
+  "source_fragment_sha256": "e7c41b85cb7353c8d2a82677026e3c0fc78cdf2bf694e973e2f672a06bb4042a",
+  "review": {
+    "id": "T67",
+    "type": "table",
+    "number": 67,
+    "page": 69,
+    "caption": "Harmonized Direct Rank economic results: K=15, fixed 6-bp cost, VIX risk scaling disabled, 1,566 dates and three seeds. Mean H3 and CE/ES5 differences are in basis points. Deltas use each score’s own no-reliability control. Sortino uses zero-target downside deviation; MDD is the ",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Harmonized Direct Rank g=0 fixed-fee results are useful to delimit prediction-target choice, but not same as primary g=1 Return.",
+    "risk_or_note": "Keep only the clean matched Top-10 comparison (F44) as support."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T67.csv",
+  "reported_data_rows": 9,
+  "reported_data_cells": 72
+}

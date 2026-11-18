@@ -1,0 +1,31 @@
+{
+  "id": "F40",
+  "kind": "figure",
+  "original_number": "40",
+  "original_page": "56",
+  "labels": [
+    "preserve:block:18"
+  ],
+  "caption_latex": "Covariance-matched Sharpe differences under Ledoit--Wolf and EWMA. Direct Return, fixed 6-bp fees; each policy uses its own same-estimator no-reliability control. All four placements and five scopes (OOS, LL, LH, HL, HH) are shown; state letters give VIX/burden. Each panel annotates 240 values, rounded to three decimals; leading zeros and cell boundaries separate neighboring values; rounded zeros need not be exact zeros. Total/Downside share a verified outcome row. These are descriptive sensitivity contrasts, not independent covariance-specific significance tests. Complete absolute metrics and other costs remain in the tables.",
+  "source_fragment": "source_exhibits/F40.tex",
+  "source_fragment_sha256": "e914b531d27b624b936e22d91d3d4e580540a9463890971c6c51584589fd8be5",
+  "review": {
+    "id": "F40",
+    "type": "figure",
+    "number": 40,
+    "page": 56,
+    "caption": "Covariance-matched Sharpe differences under Ledoit–Wolf and EWMA. Direct Return, fixed 6-bp fees; each policy uses its own same-estimator no-reliability control. All four placements and five scopes (OOS, LL, LH, HL, HH) are shown; state letters give VIX/burden. Each panel annotat",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Cross-covariance matched Sharpe under Ledoit–Wolf/EWMA shows Reliability delta can reverse sign.",
+    "risk_or_note": "Merge with F41 and T61/65 into 1 compact, legible summary."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/18d9fb5f866f9bf6.pdf",
+      "sha256": "18d9fb5f866f9bf6787a5e198d2f6d613adba484c88dff88e1dd5460820c926b",
+      "original_graphic_reference": "figures/COVARIANCE_READABLE_1.pdf"
+    }
+  ]
+}

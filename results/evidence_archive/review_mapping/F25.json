@@ -1,0 +1,32 @@
+{
+  "id": "F25",
+  "kind": "figure",
+  "original_number": "25",
+  "original_page": "46",
+  "labels": [
+    "fig:supp_standard_risk",
+    "preserve:block:154"
+  ],
+  "caption_latex": "Paired changes in standard zero-target phase Sortino, positive-loss CVaR$_{95}$, H3 volatility and H3 mean return. The two policies are compared with their own same-stage no-reliability controls in each of the four observed VIX/uncertainty-burden states; the underlying fixed-6-bp return paths reproduce original full-sample phase Sharpe and mean-return values. A positive $\\Delta$Sortino is favorable, whereas a negative $\\Delta$CVaR of loss indicates protection. All state comparisons are descriptive rather than a deployable regime-switching strategy.",
+  "source_fragment": "source_exhibits/F25.tex",
+  "source_fragment_sha256": "f493c2da51185fe29dfd4e42f3765788a30bf70634f088de998248680be17013",
+  "review": {
+    "id": "F25",
+    "type": "figure",
+    "number": 25,
+    "page": 46,
+    "caption": "Paired changes in standard zero-target phase Sortino, positive-loss CVaR95, H3 volatility and H3 mean return. The two policies are compared with their own same-stage no-reliability controls in each of the four observed VIX/uncertainty-burden states; the underlying fixed-6-bp retu",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Sortino/CVaR95/volatility/mean tradeoffs for two policies reveal objective dependence across regimes.",
+    "risk_or_note": "Keep a small CE–ES5–Sortino concise summary; CVaR95 equals -ES5."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/34adbb1c46aea6bf.pdf",
+      "sha256": "34adbb1c46aea6bf850384af207d8cd2472f4525534b35fc31370a43251a54ce",
+      "original_graphic_reference": "figures/primary_fixed6bp_standard_risk_regimes.pdf"
+    }
+  ]
+}

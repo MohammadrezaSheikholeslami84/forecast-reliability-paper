@@ -1,0 +1,32 @@
+{
+  "id": "F30",
+  "kind": "figure",
+  "original_number": "30",
+  "original_page": "48",
+  "labels": [
+    "fig:tradeoff",
+    "fig:legacy_tradeoff"
+  ],
+  "caption_latex": "Supporting four-score, clipped fixed-6-bp CE--ES5 trade-off for all 32 interventions. Each mark is a paired comparison with a same-stage no-reliability control; changes in absolute returns and tail returns represent different investor objectives, not independent test replications.",
+  "source_fragment": "source_exhibits/F30.tex",
+  "source_fragment_sha256": "a6aa79a0c0aba170fad369948bf6e3c448ce603f360bd8972afaa6fbfa25833b",
+  "review": {
+    "id": "F30",
+    "type": "figure",
+    "number": 30,
+    "page": 48,
+    "caption": "Supporting four-score, clipped fixed-6-bp CE–ES5 trade-offfor all 32 interventions. Each mark is a paired comparison with a same-stage no-reliability control; changes in absolute returns and tail returns represent different investor objectives, not independent test replications.",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting four-score clipped CE–ES5 frontier overlaps primary objective tradeoff with nonmatching K.",
+    "risk_or_note": "Keep in repository, not central."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/f6dd157be8a925bc.pdf",
+      "sha256": "f6dd157be8a925bc36ee67fbb219e8ad7bf373053d72ad5507acf0802147cb1d",
+      "original_graphic_reference": "figures/economic_objective_tradeoff.pdf"
+    }
+  ]
+}

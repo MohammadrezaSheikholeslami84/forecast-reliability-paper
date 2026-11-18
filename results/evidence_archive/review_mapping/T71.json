@@ -1,0 +1,27 @@
+{
+  "id": "T71",
+  "kind": "table",
+  "original_number": "71",
+  "original_page": "71",
+  "labels": [
+    "tab:tail_weight_mechanics"
+  ],
+  "caption_latex": "Matched weight-response audit: Direct Return, H3, K=15 and fixed 6-bp costs. Joint denotes high VIX/high burden; Extreme denotes VIX percentile at least .95. Tail means the highest-risk one of 20 candidates, with deterministic tie-breaking. Cuts/exits require control weight at least 1\\%; exit means policy weight at most 0.1\\%. The control shares forecasts, covariance and VIX scaling but omits stock reliability. Tail PnL is gross attribution; financial ratios describe the whole policy. Bold highlights matched economic effects, not statistical significance. Downward reallocation is not evidence of value. Complete seven-definition results and denominators are in the Appendix.",
+  "source_fragment": "source_exhibits/T71.tex",
+  "source_fragment_sha256": "dabe99254d0e35bf4dfd4228e80e24ff7871c0324f3ce3f0e6e8fef564a58d00",
+  "review": {
+    "id": "T71",
+    "type": "table",
+    "number": 71,
+    "page": 71,
+    "caption": "Matched weight-response audit: Direct Return, H3, K=15 and fixed 6-bp costs. Joint denotes high VIX/high burden; Extreme denotes VIX percentile at least .95. Tail means the highest-risk one of 20 candidates, with deterministic tie-breaking. Cuts/exits require control weight at le",
+    "disposition": "در Appendix کوتاه نگه‌دار",
+    "priority": "K",
+    "insight": "Same-date tail-weight response: HH Epistemic/Reweight P95 |Δw| 5.81 pp, cuts 31.67%, zero near exits; Total/Both P95 7.66, cuts 65.09%, near exits 50%.",
+    "risk_or_note": "Definitional denominators crucial; preserve compact compared with main Table 1."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T71.csv",
+  "reported_data_rows": 13,
+  "reported_data_cells": 65
+}

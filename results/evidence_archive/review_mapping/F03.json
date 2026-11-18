@@ -1,0 +1,45 @@
+{
+  "id": "F03",
+  "kind": "figure",
+  "original_number": "3",
+  "original_page": "18",
+  "labels": [
+    "fig:validation_direct_return_aleatoric",
+    "fig:validation_direct_return_epistemic",
+    "fig:validation_direct_return_total",
+    "fig:seven_error_return",
+    "preserve:block:0"
+  ],
+  "caption_latex": "Direct Return: Aleatoric, Epistemic, Total. Each strip reports density, raw full-data association, within-date error deciles and the four VIX/burden states. Density limits are display-only. Correlations use all 93,960 candidate--date--seed records; states omit burden warm-up dates. Decision-stability scores target a different quantity from return-error magnitude.",
+  "source_fragment": "source_exhibits/F03.tex",
+  "source_fragment_sha256": "4df583de9d483126ccae90ecccc1d545fef41065e3e77303aab16b82c5c8708c",
+  "review": {
+    "id": "F03",
+    "type": "figure",
+    "number": 3,
+    "page": 18,
+    "caption": "Direct Return: Aleatoric, Epistemic, Total. Each strip reports density, raw full-data association, within-date error deciles and the four VIX/burden states. Density limits are display-only. Correlations use all 93,960 candidate–date–seed records; states omit burden warm-up dates.",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Raw error-density and deciles for Return aleatoric/epistemic/total reveal unequal ordering quality.",
+    "risk_or_note": "Three broad multi-panel plots redundant with T22/F9; archive detailed strips."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/39641a233977237f.pdf",
+      "sha256": "39641a233977237fecdbc2f0abb0e00c60bec3658bc3e9259393c66c64c9d3f5",
+      "original_graphic_reference": "figures/DIRECT_RETURN__ALEATORIC.pdf"
+    },
+    {
+      "file": "figures/74f0e1d2fdddf44f.pdf",
+      "sha256": "74f0e1d2fdddf44f19447c3bf8f5786390e7c04ee13ccd85d548b894dc4d9741",
+      "original_graphic_reference": "figures/DIRECT_RETURN__EPISTEMIC.pdf"
+    },
+    {
+      "file": "figures/437e2c6841cc577e.pdf",
+      "sha256": "437e2c6841cc577e55465ab9f6bab6aa11ea436351239f4e534759c2da11484f",
+      "original_graphic_reference": "figures/DIRECT_RETURN__TOTAL.pdf"
+    }
+  ]
+}

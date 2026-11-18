@@ -1,0 +1,28 @@
+{
+  "id": "T12",
+  "kind": "table",
+  "original_number": "12",
+  "original_page": "17",
+  "labels": [
+    "tab:original_primary_preserved",
+    "preserve:block:131"
+  ],
+  "caption_latex": "Supporting clipped four-score Gaussian H3, $g=1$: K=20 for Allocation/Reweight and K=15 for Selection/Both; 1,566 dates and fixed 6-bp fees. Financial descriptors average seed-level statistics. CE/ES5 differences (bp per H3) use stage-matched controls; SR and MDD (\\%) are absolute levels. Bold is descriptive. These estimates and their inference family are distinct from the primary common-K=15 atlas (Table~\\ref{tab:protocol_map}).",
+  "source_fragment": "source_exhibits/T12.tex",
+  "source_fragment_sha256": "7bca5b5dd42670e97a2c7d60ea35a44d54a275668ef97f717a36938614dde064",
+  "review": {
+    "id": "T12",
+    "type": "table",
+    "number": 12,
+    "page": 17,
+    "caption": "Supporting clipped four-score Gaussian H3, g = 1: K=20 for Allocation/Reweight and K=15 for Selection/Both; 1,566 dates and fixed 6-bp fees. Financial descriptors average seed-level statistics. CE/ES5 differences (bp per H3) use stage-matched controls; SR and MDD (%) are absolute",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Four-score clipped study supplies additional financial outcomes, but K changes by stage and is not the primary seven-score matched design.",
+    "risk_or_note": "Not interchangeable; one protocol sentence is enough."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T12.csv",
+  "reported_data_rows": 5,
+  "reported_data_cells": 30
+}

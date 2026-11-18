@@ -1,0 +1,27 @@
+{
+  "id": "T49",
+  "kind": "table",
+  "original_number": "49",
+  "original_page": "60",
+  "labels": [
+    "preserve:block:38"
+  ],
+  "caption_latex": "All seven definitions: Allocation, full OOS, fixed 6-bp costs. SR and cumulative return are absolute actual-policy results; differences subtract the mean of 99 conditionally reassigned-score paths. Mean and its difference are H3 bp; cumulative return is percent and its difference is percentage points. Holm adjustments span 280 contrasts per metric across definitions, stages, both fees and five scopes. Total/Downside are separately registered but decision-equivalent; they are not independent economic discoveries. All seven identities are retained in the numerical results.",
+  "source_fragment": "source_exhibits/T49.tex",
+  "source_fragment_sha256": "49e5f68d5f917f9c1c0e4e1603e583a6ece67cb41b9750b0bfe878bd9d8cd91a",
+  "review": {
+    "id": "T49",
+    "type": "table",
+    "number": 49,
+    "page": 60,
+    "caption": "All seven definitions: Allocation, full OOS, fixed 6-bp costs. SR and cumulative return are absolute actual-policy results; differences subtract the mean of 99 conditionally reassigned-score paths. Mean and its difference are H3 bp; cumulative return is percent and its difference",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Allocation fixed-fee reassignment table shows no stable corrected information-specificity gain.",
+    "risk_or_note": "One concise inferential statement enough."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T49.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

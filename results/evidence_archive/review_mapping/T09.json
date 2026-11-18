@@ -1,0 +1,28 @@
+{
+  "id": "T09",
+  "kind": "table",
+  "original_number": "9",
+  "original_page": "15",
+  "labels": [
+    "tab:core_years_references",
+    "preserve:block:60"
+  ],
+  "caption_latex": "All 33 financial references. Cumulative net phase return (percent) by calendar year. Returns average terminal wealth across the three nonoverlapping phases; Policy levels are absolute financial outcomes, not matched reliability effects.",
+  "source_fragment": "source_exhibits/T09.tex",
+  "source_fragment_sha256": "4c269d77104e73357b1e52a73c815a004b57c7d62bb4adb627f5a972510cc6dd",
+  "review": {
+    "id": "T09",
+    "type": "table",
+    "number": 9,
+    "page": 15,
+    "caption": "All 33 financial references. Cumulative net phase return (percent) by calendar year. Returns average terminal wealth across the three nonoverlapping phases; Policy levels are absolute financial outcomes, not matched reliability effects.",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Calendar-year performance of 33 historical references changes over time, but does not identify the value of reliability.",
+    "risk_or_note": "Long redundant cross-family results; numerical repository."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T09.csv",
+  "reported_data_rows": 33,
+  "reported_data_cells": 264
+}

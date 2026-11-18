@@ -1,0 +1,20 @@
+\small
+\begin{tabular}{p{.27\textwidth}p{.65\textwidth}}
+\toprule
+Replication component & Evaluation specification and required record \\
+\midrule
+Clock, horizon and target & Signal at session $t$; adjusted next open to third close; 1,566 dates, July 2019--December 2025. \\
+Chronology and seeds & 26 chronological test folds and three trained seeds. Exact train/validation boundaries and H3 purge/embargo require the forecast configuration. \\
+Stochastic prediction & Gaussian mean/variance outputs are fixed across policies. Pass count, architecture and dropout require the matching training configuration. \\
+Feature availability & Each feature must be timestamped before the decision. A feature-level availability manifest is required for independent leakage checks. \\
+Candidate selection & 20 candidates per date; common design retains K=15 eligible stocks under a 10\% cap. Point-in-time eligibility and candidate-ranking records are required. \\
+Covariance & Policy and control share the estimator and history within each comparison. Supporting replay specifies 126 sessions, at least 50 observations and lagged closes; this does not supply every primary training setting. \\
+Burden clock & Median total uncertainty, preceding 126-session reference with 40-date warm-up; early-history membership requires its dated state record. \\
+Calibration maturity & Q75 uses past errors; fitting rows, solver and outcome-maturity cutoffs require the matched calibration record. \\
+Costs and aggregation & Primary fixed 6-bp round trip; turnover fees remain separate. Datewise seed means and H3 phase summaries are distinguished from supporting seed-statistic averages. \\
+Numerical evidence & Printed tables, canonical atlas cells and plot annotations accompany this paper as numerical supplements. Forecast/weight ledgers and complete predictor settings are additionally needed for independent experimental replay. \\
+\bottomrule
+\end{tabular}
+\caption{Replication contract. Evaluation constants are separated from predictor and data-availability records required for independent reproduction. Summary statistics do not determine unreported training or calibration settings.}
+\label{tab:replication_contract}
+\par\medskip

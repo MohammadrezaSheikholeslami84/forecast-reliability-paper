@@ -1,0 +1,33 @@
+{
+  "id": "F06",
+  "kind": "figure",
+  "original_number": "6",
+  "original_page": "20",
+  "labels": [
+    "fig:validation_direct_rank_downside_overpred_q75",
+    "fig:validation_last",
+    "preserve:block:4"
+  ],
+  "caption_latex": "Direct Rank with the frozen past-only return mapping: Downside Overpred Q75. Each strip reports density, raw full-data association, within-date error deciles and the four VIX/burden states. Density limits are display-only. Correlations use all 93,960 candidate--date--seed records; states omit burden warm-up dates. Decision-stability scores target a different quantity from return-error magnitude.",
+  "source_fragment": "source_exhibits/F06.tex",
+  "source_fragment_sha256": "bfdc3ef1e9ad79898c516b275dda43d5bd2c211d1482886a81705458f50a87c3",
+  "review": {
+    "id": "F06",
+    "type": "figure",
+    "number": 6,
+    "page": 20,
+    "caption": "Direct Rank with the frozen past-only return mapping: Downside Overpred Q75. Each strip reports density, raw full-data association, within-date error deciles and the four VIX/burden states. Density limits are display-only. Correlations use all 93,960 candidate–date–seed records; ",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Rank Downside error diagnostic is a separate prediction-target family.",
+    "risk_or_note": "Off central Return primary; archive."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/aff51ddacb3a7a70.pdf",
+      "sha256": "aff51ddacb3a7a703b37e61f498175f76ef1c15ce7066d7ffff21da0bd72b301",
+      "original_graphic_reference": "figures/DIRECT_RANK__DOWNSIDE_OVERPRED_Q75.pdf"
+    }
+  ]
+}

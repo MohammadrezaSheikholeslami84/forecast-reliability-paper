@@ -1,0 +1,28 @@
+{
+  "id": "T37",
+  "kind": "table",
+  "original_number": "37",
+  "original_page": "40",
+  "labels": [
+    "tab:cohort_economic_channels",
+    "preserve:block:31"
+  ],
+  "caption_latex": "Economic channels of Total Selection+Allocation relative to its matched control, Direct Return, K=15, VIX scaling and fixed 6-bp fees. Entries use H3 bp or CE-equivalent bp. The risk term is the symmetric variance contribution multiplied by evaluation risk aversion divided by two (equal to one here), not return volatility. CE contribution equals mean contribution minus the variance term at evaluation risk aversion two. The ES5 term uses each policy's own realized worst-five-percent dates; it includes tail-membership changes and is not a causal marginal stock effect. Three cohorts, explicit fees and saved numerical residuals reconcile the whole-policy contrasts. Calm L/L denotes all observed low-VIX/low-burden dates, not one contiguous investment period.",
+  "source_fragment": "source_exhibits/T37.tex",
+  "source_fragment_sha256": "d0a2f86f7a63c6f75f0c65809b6d6ac72caa4219597607e12d22e0f0aa8406b2",
+  "review": {
+    "id": "T37",
+    "type": "table",
+    "number": 37,
+    "page": 40,
+    "caption": "Economic channels of Total Selection+Allocation relative to its matched control, Direct Return, K=15, VIX scaling and fixed 6-bp fees. Entries use H3 bp or CE-equivalent bp. The risk term is the symmetric variance contribution multiplied by evaluation risk aversion divided by two",
+    "disposition": "در Appendix کوتاه نگه‌دار",
+    "priority": "K",
+    "insight": "2020 Added +5.035 bp CE offsets Removed -2.203; 2022 Added -4.464, Removed +.884, Retained +3.234; mean and covariance mechanisms reverse.",
+    "risk_or_note": "Strongest economic causal-accounting *description*; avoid causal claims; keep full cohort decomposition."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T37.csv",
+  "reported_data_rows": 9,
+  "reported_data_cells": 54
+}

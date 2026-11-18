@@ -1,0 +1,27 @@
+{
+  "id": "T10",
+  "kind": "table",
+  "original_number": "10",
+  "original_page": "16",
+  "labels": [
+    "preserve:block:33"
+  ],
+  "caption_latex": "Joint means high VIX/high burden; Extreme means VIX percentile at least 95\\%. Near exits have policy weight at most 0.1\\%; cut/exit rates require control weight at least 1\\%. Downward is the share of tail reallocation toward lower weights. Complete seven-definition tail-weight audit: Select. P95 and tail exposure changes are percentage points; cut, exit and downward shares are percentages; gross tail PnL is H3 bp. Definitions and denominators follow Table~\\ref{tab:tail_weight_mechanics}. Each cell uses its own matched VIX-aware control. The shared Total/Downside row represents two numerically equivalent definitions, both retained separately in the complete ledger. Other reported statistics and absolute/matched financial metrics are preserved in the complete numerical ledger.",
+  "source_fragment": "source_exhibits/T10.tex",
+  "source_fragment_sha256": "8f2bfc4511a54189bbaae896959c73debec44bd5f6c67f92d3543fe15a651899",
+  "review": {
+    "id": "T10",
+    "type": "table",
+    "number": 10,
+    "page": 16,
+    "caption": "Joint means high VIX/high burden; Extreme means VIX percentile at least 95%. Near exits have policy weight at most 0.1%; cut/exit rates require control weight at least 1%. Downward is the share of tail reallocation toward lower weights. Complete seven-definition tail-weight audit",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Selection tail-weight reductions are stronger for Boundary than for dispersion scores; tail-stock PnL can remain negative.",
+    "risk_or_note": "Merge 4 stage tail tables, do not equate cut with benefit."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T10.csv",
+  "reported_data_rows": 12,
+  "reported_data_cells": 108
+}

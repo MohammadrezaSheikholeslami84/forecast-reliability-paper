@@ -1,0 +1,28 @@
+{
+  "id": "T64",
+  "kind": "table",
+  "original_number": "64",
+  "original_page": "68",
+  "labels": [
+    "tab:oat",
+    "preserve:block:67"
+  ],
+  "caption_latex": "Exploratory one-at-a-time Gaussian H3 sensitivity with absolute Sharpe and mean net return alongside matched changes. Every row preserves 1,566 dates, 26 folds, three seeds and a fixed 6-bp charge. Each intervention is compared with its same-stage, same-VIX-mode no-reliability control under the covariance and parameter settings of that row. The reference uses VIX threshold .80, $\\rho=.50$, Ledoit--Wolf and $\\gamma=10$. Epistemic Reweight retains 20 candidates; Total Select + optimize retains 15. This is a within-policy sensitivity analysis, not an equal-cardinality cross-policy ranking. Higher CE/ES5 is favorable, while no confidence or independent-holdout claim is made. Complete absolute and matched risk metrics accompany the machine-readable tables.",
+  "source_fragment": "source_exhibits/T64.tex",
+  "source_fragment_sha256": "c34e5a9d4d5393bbebee700a260bf368b1561908e0ea12394804a9577998f063",
+  "review": {
+    "id": "T64",
+    "type": "table",
+    "number": 64,
+    "page": 68,
+    "caption": "Exploratory one-at-a-time Gaussian H3 sensitivity with absolute Sharpe and mean net return alongside matched changes. Every row preserves 1,566 dates, 26 folds, three seeds and a fixed 6-bp charge. Each intervention is compared with its same-stage, same-VIX-mode no-reliability co",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "One-at-a-time sensitivity of ρ, gamma, K, VIX threshold shows reliability strength and risk penalty can trade CE for tail protection.",
+    "risk_or_note": "Keep 1 small selected sensitivity panel; not optimized grid."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T64.csv",
+  "reported_data_rows": 24,
+  "reported_data_cells": 168
+}

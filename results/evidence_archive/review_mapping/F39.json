@@ -1,0 +1,31 @@
+{
+  "id": "F39",
+  "kind": "figure",
+  "original_number": "39",
+  "original_page": "55",
+  "labels": [
+    "fig:shuffle_reweight_readable"
+  ],
+  "caption_latex": "Reweighting: actual-minus-mean-reassigned Sharpe; Direct Return, fixed 6 bp, 99 paths and 17 scopes. LL/LH/HL/HH denote VIX/burden; Total/Downside coincide. Positive favors actual. Shared symmetric colors describe magnitude, not significance. Panels continue six outcomes; annotations use two decimals.",
+  "source_fragment": "source_exhibits/F39.tex",
+  "source_fragment_sha256": "989dbcb8f85f98183a070451e894e6d02764b44e3ca92d4d1f474ebfe723a46a",
+  "review": {
+    "id": "F39",
+    "type": "figure",
+    "number": 39,
+    "page": 55,
+    "caption": "Reweighting: actual-minus-mean-reassigned Sharpe; Direct Return, fixed 6 bp, 99 paths and 17 scopes. LL/LH/HL/HH denote VIX/burden; Total/Downside coincide. Positive favors actual. Shared symmetric colors describe magnitude, not signifi- cance. Panels continue six outcomes; annot",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Reweight analogous reassignment Sharpe heatmap repeats same 99-path test.",
+    "risk_or_note": "Archive."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/75a522e8730a606a.pdf",
+      "sha256": "75a522e8730a606acb6c93a450928640a713128fccd3b3cd5d2d683a8ef779b5",
+      "original_graphic_reference": "figures/SHUFFLE_READABLE_POST_ALLOCATION.pdf"
+    }
+  ]
+}

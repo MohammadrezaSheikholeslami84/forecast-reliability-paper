@@ -1,0 +1,28 @@
+{
+  "id": "T07",
+  "kind": "table",
+  "original_number": "7",
+  "original_page": "14",
+  "labels": [
+    "tab:specificity_es5",
+    "preserve:block:134"
+  ],
+  "caption_latex": "Intervals combine temporal and randomly sampled null-path variation, not uncertainty in the mean-of-99 null contrast. Conditional score-reassignment diagnostic: worst-5\\% H3 return differences, actual policy minus the mean of 99 reassigned-score policies. All differences and confidence limits are H3 basis points. Market states list VIX / uncertainty burden. Fixed cost is 6 bp per H3 observation; turnover cost is 3 bp per one-way target-weight change. Intervals use 2,000 chronological circular-block draws of length 20, selecting one null path per draw, followed by the state mask. Holm correction covers the 30 contrasts within this metric across three policies, two costs and five scopes. Positive ES5 denotes a less negative tail outcome.",
+  "source_fragment": "source_exhibits/T07.tex",
+  "source_fragment_sha256": "0dc698fdb58445942d0b791e6241c8d90af070432549bcbaf877f786b5062232",
+  "review": {
+    "id": "T07",
+    "type": "table",
+    "number": 7,
+    "page": 14,
+    "caption": "Intervals combine temporal and randomly sampled null-path variation, not uncertainty in the mean-of-99 null contrast. Conditional score-reassignment diagnostic: worst-5% H3 return differences, actual policy minus the mean of 99 reassigned-score policies. All differences and confi",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Reassigned-score ES5 contrasts do not furnish confirmatory tail-specific evidence because uncertainty estimates combine null-path and time variation.",
+    "risk_or_note": "Incorrect to use as CI for actual minus average of 99 paths; retain explicit limitation."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T07.csv",
+  "reported_data_rows": 15,
+  "reported_data_cells": 90
+}

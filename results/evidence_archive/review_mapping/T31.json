@@ -1,0 +1,28 @@
+{
+  "id": "T31",
+  "kind": "table",
+  "original_number": "31",
+  "original_page": "37",
+  "labels": [
+    "tab:app_cmp_hvlb",
+    "preserve:block:90"
+  ],
+  "caption_latex": "VIX risk scaling: Off means constant risk aversion ($g=0$); On means VIX-aware risk aversion ($g=1$). Supporting clipped four-score Gaussian H3: high VIX / low burden ($n=109$). Mean net three-session return difference (bp) versus the column comparator. Positive values favor the row policy. Financial benchmarks are common-date comparisons, not controlled uncertainty effects. Fixed 6-bp fees; K=20 for Allocation/Reweight and K=15 for Selection/Both. Rows retain their stated $g$ and three-seed aggregation; see Table~\\ref{tab:protocol_map}.",
+  "source_fragment": "source_exhibits/T31.tex",
+  "source_fragment_sha256": "1185ea83dab95aaac95b76bf755b4ab5e5d205fa97daac87f924461e07d374d4",
+  "review": {
+    "id": "T31",
+    "type": "table",
+    "number": 31,
+    "page": 37,
+    "caption": "VIX risk scaling: Offmeans constant risk aversion (g = 0); On means VIX-aware risk aversion (g = 1). Supporting clipped four-score Gaussian H3: high VIX / low burden (n = 109). Mean net three-session return difference (bp) versus the column comparator. Positive values favor the r",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting HL mean-return comparisons use only 109 state dates.",
+    "risk_or_note": "Few tail observations; unnecessary large state matrix."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T31.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 384
+}

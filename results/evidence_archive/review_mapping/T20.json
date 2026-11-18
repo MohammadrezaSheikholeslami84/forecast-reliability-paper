@@ -1,0 +1,28 @@
+{
+  "id": "T20",
+  "kind": "table",
+  "original_number": "20",
+  "original_page": "33",
+  "labels": [
+    "tab:app_cmp_2020",
+    "preserve:block:92"
+  ],
+  "caption_latex": "VIX risk scaling: Off means constant risk aversion ($g=0$); On means VIX-aware risk aversion ($g=1$). Supporting clipped four-score Gaussian H3: calendar 2020 ($n=246$). Mean net three-session return difference (bp) versus the column comparator. Positive values favor the row policy. Financial benchmarks are common-date comparisons, not controlled uncertainty effects. Fixed 6-bp fees; K=20 for Allocation/Reweight and K=15 for Selection/Both. Rows retain their stated $g$ and three-seed aggregation; see Table~\\ref{tab:protocol_map}.",
+  "source_fragment": "source_exhibits/T20.tex",
+  "source_fragment_sha256": "c259f075b76d7ad3210ad5787e346215e5cd40b131c71258a799971547c2fac2",
+  "review": {
+    "id": "T20",
+    "type": "table",
+    "number": 20,
+    "page": 33,
+    "caption": "VIX risk scaling: Offmeans constant risk aversion (g = 0); On means VIX-aware risk aversion (g = 1). Supporting clipped four-score Gaussian H3: calendar 2020 (n = 246). Mean net three-session return difference (bp) versus the column comparator. Positive values favor the row polic",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting 2020 mean-return comparisons vary with VIX gating and comparator.",
+    "risk_or_note": "2020 absolute results cannot be interpreted as primary matched reliability effects."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T20.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 384
+}

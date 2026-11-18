@@ -1,0 +1,27 @@
+{
+  "id": "T46",
+  "kind": "table",
+  "original_number": "46",
+  "original_page": "59",
+  "labels": [
+    "preserve:block:40"
+  ],
+  "caption_latex": "All seven definitions: Selection + allocation, full OOS, fixed 6-bp costs. SR and cumulative return are absolute actual-policy results; differences subtract the mean of 99 conditionally reassigned-score paths. Mean and its difference are H3 bp; cumulative return is percent and its difference is percentage points. Holm adjustments span 280 contrasts per metric across definitions, stages, both fees and five scopes. Total/Downside are separately registered but decision-equivalent; they are not independent economic discoveries. All seven identities are retained in the numerical results.",
+  "source_fragment": "source_exhibits/T46.tex",
+  "source_fragment_sha256": "c4c68f9d4a51f0c046d383bc89cb8027f9058a4d328c9f2ce18ae7964431a340",
+  "review": {
+    "id": "T46",
+    "type": "table",
+    "number": 46,
+    "page": 59,
+    "caption": "All seven definitions: Selection + allocation, full OOS, fixed 6-bp costs. SR and cumulative return are absolute actual-policy results; differences subtract the mean of 99 conditionally reassigned-score paths. Mean and its difference are H3 bp; cumulative return is percent and it",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Seven definitions Both fixed-fee conditional reassignment lacks Holm-supported superiority.",
+    "risk_or_note": "Keep one null-test summary rather than full per-score table."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T46.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

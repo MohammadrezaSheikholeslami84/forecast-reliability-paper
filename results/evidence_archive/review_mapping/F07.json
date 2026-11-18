@@ -1,0 +1,45 @@
+{
+  "id": "F07",
+  "kind": "figure",
+  "original_number": "7",
+  "original_page": "21",
+  "labels": [
+    "fig:validation_direct_rank_aleatoric",
+    "fig:validation_direct_rank_epistemic",
+    "fig:validation_direct_rank_total",
+    "fig:seven_error_rank",
+    "preserve:block:3"
+  ],
+  "caption_latex": "Direct Rank with the frozen past-only return mapping: Aleatoric, Epistemic, Total. Each strip reports density, raw full-data association, within-date error deciles and the four VIX/burden states. Density limits are display-only. Correlations use all 93,960 candidate--date--seed records; states omit burden warm-up dates. Decision-stability scores target a different quantity from return-error magnitude.",
+  "source_fragment": "source_exhibits/F07.tex",
+  "source_fragment_sha256": "506ec21b7cf60479a92910e71ab8098de1e64633d865baa3bc2210bcc0c63e67",
+  "review": {
+    "id": "F07",
+    "type": "figure",
+    "number": 7,
+    "page": 21,
+    "caption": "Direct Rank with the frozen past-only return mapping: Aleatoric, Epistemic, Total. Each strip reports density, raw full-data association, within-date error deciles and the four VIX/burden states. Density limits are display-only. Correlations use all 93,960 candidate–date–seed rec",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Rank aleatoric/epistemic/total raw density differs from Return score-error relationship.",
+    "risk_or_note": "Keep only Rank/Return matched comparison in F44."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/0ce880d7d0999646.pdf",
+      "sha256": "0ce880d7d0999646eeb7cf9748bda585f3c65e1c7147a2ff9aa8f6996366628f",
+      "original_graphic_reference": "figures/DIRECT_RANK__ALEATORIC.pdf"
+    },
+    {
+      "file": "figures/588a24589be3e8d9.pdf",
+      "sha256": "588a24589be3e8d9f45a11a13a5e56f21f78fc3d2dfd8f01538bb1e9bdc21cc3",
+      "original_graphic_reference": "figures/DIRECT_RANK__EPISTEMIC.pdf"
+    },
+    {
+      "file": "figures/3ba6d9dbd3d66789.pdf",
+      "sha256": "3ba6d9dbd3d667892ea7be80ce4fdf5955e5e8e43d81a013bbeb0d9eff378421",
+      "original_graphic_reference": "figures/DIRECT_RANK__TOTAL.pdf"
+    }
+  ]
+}

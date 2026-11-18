@@ -1,0 +1,27 @@
+{
+  "id": "T05",
+  "kind": "table",
+  "original_number": "5",
+  "original_page": "13",
+  "labels": [
+    "preserve:block:86"
+  ],
+  "caption_latex": "All eight historical benchmarks on the primary \\emph{native} four-state masks. These are descriptive contextual performance statistics, not same-forecast intervention contrasts. ES5 is negative for adverse tail outcomes. Regime drawdown is omitted because filtered dates do not form an actual contiguous portfolio trajectory.",
+  "source_fragment": "source_exhibits/T05.tex",
+  "source_fragment_sha256": "0ec18fe417f1a0a2e7933f6a075f14062de5d46d3cdf83393df884fab3d9f9d4",
+  "review": {
+    "id": "T05",
+    "type": "table",
+    "number": 5,
+    "page": 13,
+    "caption": "All eight historical benchmarks on the primary native four-state masks. These are descriptive contextual performance statistics, not same-forecast intervention contrasts. ES5 is negative for adverse tail outcomes. Regime drawdown is omitted because filtered dates do not form an a",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Eight historical benchmarks provide absolute contextual state performance; they are not same-forecast reliability counterfactuals.",
+    "risk_or_note": "Keep 2-3 benchmarks only and one caveat."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T05.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 192
+}

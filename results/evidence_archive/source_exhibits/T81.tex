@@ -1,0 +1,47 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Stage & Reliability & \shortstack{Full OOS\\Return} & \shortstack{Full OOS\\MDD} & \shortstack{2020\\Return} & \shortstack{2020\\MDD} & \shortstack{2022\\Return} & \shortstack{2022\\MDD} & \shortstack{COVID\\Return} & \shortstack{COVID\\MDD} \\
+\midrule
+Selection & Aleatoric & +138.2 & -32.2 & +33.5 & -32.1 & -14.2 & -31.1 & -13.3 & -32.1 \\
+Selection & Epistemic & +163.1 & -32.3 & +34.7 & -32.3 & -15.0 & -29.8 & \textbf{-11.7} & -32.3 \\
+Selection & Total & +138.1 & -32.2 & +33.4 & -32.1 & -14.2 & -31.1 & -13.3 & -32.1 \\
+Selection & \shortstack{Calibrated\\Q75} & +138.1 & -32.2 & +33.4 & -32.1 & -14.2 & -31.1 & -13.3 & -32.1 \\
+Selection & \shortstack{Boundary\\instability} & +177.8 & \textbf{-32.1} & \textbf{+34.7} & \textbf{-32.1} & \textbf{-13.3} & \textbf{-26.8} & -12.5 & \textbf{-32.1} \\
+Selection & \shortstack{Membership\\risk} & \textbf{+183.3} & -32.6 & +34.6 & -32.5 & -14.9 & -31.9 & -13.6 & -32.5 \\
+Selection & \shortstack{Downside\\Q75} & +138.1 & -32.2 & +33.4 & -32.1 & -14.2 & -31.1 & -13.3 & -32.1 \\
+\midrule
+Allocation & Aleatoric & +169.6 & -32.2 & \textbf{+35.0} & -32.1 & -14.1 & -31.8 & \textbf{-13.0} & -32.1 \\
+Allocation & Epistemic & \textbf{+188.6} & -32.5 & +34.9 & -32.5 & \textbf{-13.9} & \textbf{-30.5} & -13.4 & -32.4 \\
+Allocation & Total & +169.6 & \textbf{-32.2} & +35.0 & \textbf{-32.1} & -14.1 & -31.8 & -13.0 & \textbf{-32.1} \\
+Allocation & \shortstack{Calibrated\\Q75} & +169.6 & \textbf{-32.2} & +35.0 & \textbf{-32.1} & -14.1 & -31.8 & -13.0 & \textbf{-32.1} \\
+Allocation & \shortstack{Boundary\\instability} & +179.9 & -32.6 & +34.3 & -32.6 & -15.8 & -30.5 & -13.5 & -32.5 \\
+Allocation & \shortstack{Membership\\risk} & +178.1 & -32.5 & +34.0 & -32.5 & -15.2 & -31.6 & -13.5 & -32.5 \\
+Allocation & \shortstack{Downside\\Q75} & +169.6 & \textbf{-32.2} & +35.0 & \textbf{-32.1} & -14.1 & -31.8 & -13.0 & \textbf{-32.1} \\
+\midrule
+Reweighting & Aleatoric & +181.0 & -32.8 & +35.9 & -32.2 & -16.1 & -32.3 & -13.0 & -32.2 \\
+Reweighting & Epistemic & +189.2 & -33.4 & +34.7 & -32.4 & -16.1 & -32.9 & -13.5 & -32.4 \\
+Reweighting & Total & +181.0 & -32.8 & +35.9 & \textbf{-32.2} & -16.1 & -32.3 & \textbf{-13.0} & \textbf{-32.2} \\
+Reweighting & \shortstack{Calibrated\\Q75} & +181.0 & -32.8 & \textbf{+35.9} & \textbf{-32.2} & -16.1 & -32.3 & \textbf{-13.0} & \textbf{-32.2} \\
+Reweighting & \shortstack{Boundary\\instability} & \textbf{+189.4} & -32.8 & +34.9 & -32.8 & -15.9 & \textbf{-30.3} & -13.9 & -32.8 \\
+Reweighting & \shortstack{Membership\\risk} & +185.0 & \textbf{-32.6} & +34.7 & -32.6 & \textbf{-15.5} & -31.5 & -13.7 & -32.6 \\
+Reweighting & \shortstack{Downside\\Q75} & +181.0 & -32.8 & +35.9 & \textbf{-32.2} & -16.1 & -32.3 & \textbf{-13.0} & \textbf{-32.2} \\
+\midrule
+\shortstack{Selection +\\allocation} & Aleatoric & +137.5 & -31.6 & +31.7 & -31.6 & -13.8 & -30.3 & -12.7 & -31.6 \\
+\shortstack{Selection +\\allocation} & Epistemic & +165.2 & -32.3 & +33.6 & -32.3 & -15.4 & -30.0 & \textbf{-11.7} & -32.3 \\
+\shortstack{Selection +\\allocation} & Total & +137.2 & \textbf{-31.6} & +31.7 & \textbf{-31.6} & -13.7 & -30.3 & -12.7 & \textbf{-31.6} \\
+\shortstack{Selection +\\allocation} & \shortstack{Calibrated\\Q75} & +137.2 & \textbf{-31.6} & +31.7 & \textbf{-31.6} & -13.7 & -30.3 & -12.7 & \textbf{-31.6} \\
+\shortstack{Selection +\\allocation} & \shortstack{Boundary\\instability} & +176.5 & -31.9 & \textbf{+35.1} & -31.9 & \textbf{-13.4} & \textbf{-26.7} & -12.5 & -31.9 \\
+\shortstack{Selection +\\allocation} & \shortstack{Membership\\risk} & \textbf{+178.1} & -32.5 & +34.0 & -32.5 & -15.2 & -31.6 & -13.5 & -32.5 \\
+\shortstack{Selection +\\allocation} & \shortstack{Downside\\Q75} & +137.2 & \textbf{-31.6} & +31.7 & \textbf{-31.6} & -13.7 & -30.3 & -12.7 & \textbf{-31.6} \\
+\bottomrule
+\end{tabular}
+\caption{Direct Rank: all seven definitions and four stages. Cumulative net phase return and worst-phase maximum drawdown (percent). Returns average terminal wealth across the three nonoverlapping phases; MDD is the most negative phase drawdown, including initial capital. Positive return and less-negative MDD are preferable. Policy levels are absolute financial outcomes, not matched reliability effects.}
+\label{tab:core_stress_direct_rank}
+
+\label{preserve:block:58}
+\par
+\par

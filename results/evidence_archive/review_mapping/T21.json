@@ -1,0 +1,28 @@
+{
+  "id": "T21",
+  "kind": "table",
+  "original_number": "21",
+  "original_page": "33",
+  "labels": [
+    "tab:benchmark_full",
+    "preserve:block:69"
+  ],
+  "caption_latex": "Supporting clipped four-score Gaussian H3, K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6-bp fees. Absolute performance over 1,566 common H3 dates (6-bp charge). SR is phase Sharpe, ES5 the \\emph{level} of the worst 5\\% of returns, and MDD worst-phase drawdown. No-U denotes stage-matched no-reliability controls; Both combines selection and optimization. MVO/GMV/EW denote mean--variance, global minimum variance, and equal weighting; SPY/QQQ/VTI are ETFs. Only matched reliability versus No-U pairs isolate the incremental reliability effect; external forecasts and universes may differ.",
+  "source_fragment": "source_exhibits/T21.tex",
+  "source_fragment_sha256": "1677b7fb6e2eb88aad80c2ed96c5b2d378c0856319896511a5eec4185f87c6a5",
+  "review": {
+    "id": "T21",
+    "type": "table",
+    "number": 21,
+    "page": 33,
+    "caption": "Supporting clipped four-score Gaussian H3, K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6-bp fees. Absolute performance over 1,566 common H3 dates (6-bp charge). SR is phase Sharpe, ES5 the level of the worst 5% of returns, and MDD worst-phase drawdown. No-U de",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting four-score full-window economic metrics are descriptive and follow another K/clipping convention.",
+    "risk_or_note": "Redundant with T12/T47/T50."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T21.csv",
+  "reported_data_rows": 12,
+  "reported_data_cells": 60
+}

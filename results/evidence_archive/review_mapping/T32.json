@@ -1,0 +1,28 @@
+{
+  "id": "T32",
+  "kind": "table",
+  "original_number": "32",
+  "original_page": "38",
+  "labels": [
+    "tab:app_cmp_lvhb",
+    "preserve:block:89"
+  ],
+  "caption_latex": "VIX risk scaling: Off means constant risk aversion ($g=0$); On means VIX-aware risk aversion ($g=1$). Supporting clipped four-score Gaussian H3: low VIX / high burden ($n=479$). Mean net three-session return difference (bp) versus the column comparator. Positive values favor the row policy. Financial benchmarks are common-date comparisons, not controlled uncertainty effects. Fixed 6-bp fees; K=20 for Allocation/Reweight and K=15 for Selection/Both. Rows retain their stated $g$ and three-seed aggregation; see Table~\\ref{tab:protocol_map}.",
+  "source_fragment": "source_exhibits/T32.tex",
+  "source_fragment_sha256": "c25ca1c25ff53dbebf00cac13339c1d1386262df650065c3492803d41155b303",
+  "review": {
+    "id": "T32",
+    "type": "table",
+    "number": 32,
+    "page": 38,
+    "caption": "VIX risk scaling: Offmeans constant risk aversion (g = 0); On means VIX-aware risk aversion (g = 1). Supporting clipped four-score Gaussian H3: low VIX / high burden (n = 479). Mean net three-session return difference (bp) versus the column comparator. Positive values favor the r",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting LH mean-return comparisons depend on gate/comparator definition.",
+    "risk_or_note": "No independent primary contribution."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T32.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 384
+}

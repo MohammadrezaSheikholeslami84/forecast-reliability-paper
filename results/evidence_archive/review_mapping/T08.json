@@ -1,0 +1,29 @@
+{
+  "id": "T08",
+  "kind": "table",
+  "original_number": "8",
+  "original_page": "15",
+  "labels": [
+    "tab:complete_financial_main",
+    "tab:common_financial_context",
+    "preserve:block:32"
+  ],
+  "caption_latex": "Common-clock financial opportunity costs over 1,566 OOS dates, with a fixed 6-bp charge. The seven reliability definitions use Direct Return, K=15, joint selection/allocation and VIX risk scaling. Total and Downside share one verified identical policy row. Historical strategies retain their frozen weights and original universes. Sharpe and Sortino average the three H3 phase ratios; cumulative return averages terminal phase wealth and MDD is the worst phase drawdown. Different forecasting inputs and universes preclude a causal reliability interpretation of cross-family differences. The Appendix retains all stages, targets, years, states, costs and 33 historical references.",
+  "source_fragment": "source_exhibits/T08.tex",
+  "source_fragment_sha256": "8a34eb9754ea7bda11d23aac588ac21f41775c4d8b089055b8c5d925f687f7c3",
+  "review": {
+    "id": "T08",
+    "type": "table",
+    "number": 8,
+    "page": 15,
+    "caption": "Common-clock financial opportunity costs over 1,566 OOS dates, with a fixed 6-bp charge. The seven reliability definitions use Direct Return, K=15, joint selection/allocation and VIX risk scaling. Total and Downside share one verified identical policy row. Historical strategies r",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Full-window absolute performance versus historical MVO/ETF opportunity sets can differ from the matched reliability gain.",
+    "risk_or_note": "Summarize comparator mismatch in main; keep compact risk benchmark table if desired."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T08.csv",
+  "reported_data_rows": 14,
+  "reported_data_cells": 98
+}

@@ -1,0 +1,32 @@
+{
+  "id": "F33",
+  "kind": "figure",
+  "original_number": "33",
+  "original_page": "51",
+  "labels": [
+    "fig:economic_atlas",
+    "preserve:block:149"
+  ],
+  "caption_latex": "Error validity and capital movement in a separate Gaussian factorial diagnostic. (A) Partial rank correlations on 91,560 classified records: Aleatoric .143, Epistemic .049, Total .143, Q75 .119. Table~\\ref{tab:recoveredvalidity} instead uses all 93,960 records; the difference is 40 warm-up dates $\\times$ 20 stocks $\\times$ three seeds. (B,C) Both-stage weight changes and removal frequencies pool VIX-risk modes and average the four definitions. Each frequency is the fraction of recorded candidate-stock observations marked removed within its score bin, with no 1\\% control-weight condition. These are distinct from Table~\\ref{tab:main_holdings_utility} near-exits. Bin 1 has the lowest uncertainty; states list VIX/burden. The summaries describe error ordering and weight response, not a utility premium.",
+  "source_fragment": "source_exhibits/F33.tex",
+  "source_fragment_sha256": "404505c5c6fe0e24e556908c07ab528f028ef67d6c4261a9f398956556cc9105",
+  "review": {
+    "id": "F33",
+    "type": "figure",
+    "number": 33,
+    "page": 51,
+    "caption": "Error validity and capital movement in a separate Gaussian factorial diagnostic. (A) Partial rank correlations on 91,560 classified records: Aleatoric .143, Epistemic .049, Total .143, Q75 .119. Table 22 instead uses all 93,960 records; the difference is 40 warm-up dates × 20 sto",
+    "disposition": "در Appendix کوتاه نگه‌دار",
+    "priority": "K",
+    "insight": "Error validity → weight shifts → removal quintiles; HH removal rises 0.2% Q1 to 22.3% Q5 (separate pooled diagnostic).",
+    "risk_or_note": "Key decision faithfulness; distinguish pooled g and 91,560 state records from primary 93,960."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/36bd31eb296af971.pdf",
+      "sha256": "36bd31eb296af9717ba5ab165bc7fcdbb230f9113b1aac3ef3996714467b728c",
+      "original_graphic_reference": "figures/ECONOMIC_ATLAS_READABLE.pdf"
+    }
+  ]
+}

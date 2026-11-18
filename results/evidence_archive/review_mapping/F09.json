@@ -1,0 +1,32 @@
+{
+  "id": "F09",
+  "kind": "figure",
+  "original_number": "9",
+  "original_page": "23",
+  "labels": [
+    "fig:error_regime",
+    "preserve:block:152"
+  ],
+  "caption_latex": "Forecast error versus reliability using the frozen Gaussian H3 predictions. Coverage means the fraction of forecasts retained, not quantile calibration coverage. Top: mean absolute error when retaining progressively more forecasts ranked from lowest to highest uncertainty over the full 1,566-date OOS audit. Lower panels: within-date uncertainty-decile curves in each observed VIX/burden state. Aleatoric, total and calibrated-Q75 rankings overlap closely; epistemic disagreement is weaker in several states. The 40 pre-recorded burden warm-up dates are excluded only from the state panels. This is an evaluation-only diagnostic, not a fitted switching rule.",
+  "source_fragment": "source_exhibits/F09.tex",
+  "source_fragment_sha256": "fa2b0514fc10acc626ee93ab5029130f0de4a45f146e57dff57ab312dc53e1f0",
+  "review": {
+    "id": "F09",
+    "type": "figure",
+    "number": 9,
+    "page": 23,
+    "caption": "Forecast error versus reliability using the frozen Gaussian H3 predictions. Coverage means the fraction of forecasts retained, not quantile calibration coverage. Top: mean absolute error when retaining progressively more forecasts ranked from lowest to highest uncertainty over th",
+    "disposition": "در Appendix کوتاه نگه‌دار",
+    "priority": "K",
+    "insight": "Risk–coverage curves show how mean absolute error changes when retaining low-uncertainty forecasts; regime curves show imperfect ordering.",
+    "risk_or_note": "Strong Time-Series link; coverage here retention fraction, not 75% quantile coverage."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/69ea7af38ffab37f.pdf",
+      "sha256": "69ea7af38ffab37ffc4554b22a086208a82174d0ffbcb08363f0ddc73893f19b",
+      "original_graphic_reference": "figures/error_reliability_overall_and_regimes.pdf"
+    }
+  ]
+}

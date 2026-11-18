@@ -1,0 +1,27 @@
+{
+  "id": "T68",
+  "kind": "table",
+  "original_number": "68",
+  "original_page": "70",
+  "labels": [
+    "preserve:block:95"
+  ],
+  "caption_latex": "Supporting-model scores: model disagreement (EPI), residual risk (RES), combined risk (TOT), historical error quantile (Q75), and tree-ensemble disagreement (MD). VIX risk scaling: Off means constant risk aversion ($g=0$); On means VIX-aware risk aversion ($g=1$). Secondary neural direct return: full out-of-sample period ($n=1{,}566$ dates). Mean net three-session return difference (bp) versus the column comparator. Positive values favor the row policy. The alternative-forecast market-burden definition differs from the primary study.",
+  "source_fragment": "source_exhibits/T68.tex",
+  "source_fragment_sha256": "1713eeab746a99c4cedebee09970096c3294c383ccb7a97cf9b673e38a72e1c2",
+  "review": {
+    "id": "T68",
+    "type": "table",
+    "number": 68,
+    "page": 70,
+    "caption": "Supporting-model scores: model disagreement (EPI), residual risk (RES), combined risk (TOT), historical error quantile (Q75), and tree-ensemble disagreement (MD). VIX risk scaling: Offmeans constant risk aversion (g = 0); On means VIX-aware risk aversion (g = 1). Secondary neural",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Alternate models EPI/RES/TOT/Q75/MD create different score semantics and cannot simply be pooled.",
+    "risk_or_note": "Too distant from core seven definitions."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T68.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 384
+}

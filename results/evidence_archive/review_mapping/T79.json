@@ -1,0 +1,28 @@
+{
+  "id": "T79",
+  "kind": "table",
+  "original_number": "79",
+  "original_page": "75",
+  "labels": [
+    "tab:crisis_main",
+    "preserve:block:65"
+  ],
+  "caption_latex": "Supporting clipped four-score Gaussian H3, K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6-bp fees. Crisis-window cumulative net returns and worst phase maximum drawdowns (MDD), both in \\%. Cumulative return is the mean terminal wealth growth across three non-overlapping H3 sleeves, so overlapping forecasts are not compounded as independent trades. Shared periods and 6-bp charge; COVID uses 24 signal dates. Drawdowns are \\emph{not} daily marked-to-market NAV drawdowns. Policy--control pairs share decision stage and dates; external benchmarks may use different forecasts and universes.",
+  "source_fragment": "source_exhibits/T79.tex",
+  "source_fragment_sha256": "a279ca68a7a6cb7654c1a58ed7f50f764be6b7b558af18c28b002f39bc22e6b4",
+  "review": {
+    "id": "T79",
+    "type": "table",
+    "number": 79,
+    "page": 75,
+    "caption": "Supporting clipped four-score Gaussian H3, K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6-bp fees. Crisis-window cumulative net returns and worst phase maximum drawdowns (MDD), both in %. Cumulative return is the mean terminal wealth growth across three non-ove",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting clipped four-score crisis wealth/MDD on small 24-date window.",
+    "risk_or_note": "Incompatible with primary and temporally overlapping 2020; archive."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T79.csv",
+  "reported_data_rows": 12,
+  "reported_data_cells": 84
+}

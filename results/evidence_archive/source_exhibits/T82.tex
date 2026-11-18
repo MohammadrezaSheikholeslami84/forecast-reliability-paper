@@ -1,0 +1,47 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{llrrrr}
+\toprule
+Stage & Reliability & \shortstack{Low VIX\\Low burden} & \shortstack{Low VIX\\High burden} & \shortstack{High VIX\\Low burden} & \shortstack{High VIX\\High burden} \\
+\midrule
+Selection & Aleatoric & 0.857 & 0.769 & 0.202 & 1.751 \\
+Selection & Epistemic & 0.820 & 0.828 & 0.263 & 1.808 \\
+Selection & Total & 0.852 & 0.766 & 0.202 & 1.751 \\
+Selection & \shortstack{Calibrated\\Q75} & 0.852 & 0.766 & 0.202 & 1.751 \\
+Selection & \shortstack{Boundary\\instability} & 0.845 & 0.811 & 0.174 & 1.787 \\
+Selection & \shortstack{Membership\\risk} & \textbf{0.873} & \textbf{0.842} & \textbf{0.279} & \textbf{1.849} \\
+Selection & \shortstack{Downside\\Q75} & 0.852 & 0.766 & 0.202 & 1.751 \\
+\midrule
+Allocation & Aleatoric & 0.851 & 0.861 & 0.271 & 1.894 \\
+Allocation & Epistemic & 0.850 & \textbf{0.901} & 0.265 & 1.859 \\
+Allocation & Total & 0.850 & 0.861 & 0.271 & \textbf{1.894} \\
+Allocation & \shortstack{Calibrated\\Q75} & 0.850 & 0.861 & 0.271 & \textbf{1.894} \\
+Allocation & \shortstack{Boundary\\instability} & 0.860 & 0.811 & \textbf{0.296} & 1.774 \\
+Allocation & \shortstack{Membership\\risk} & \textbf{0.861} & 0.839 & 0.287 & 1.806 \\
+Allocation & \shortstack{Downside\\Q75} & 0.850 & 0.861 & 0.271 & \textbf{1.894} \\
+\midrule
+Reweighting & Aleatoric & 0.848 & 0.847 & 0.261 & 1.877 \\
+Reweighting & Epistemic & \textbf{0.906} & \textbf{0.877} & \textbf{0.286} & \textbf{1.879} \\
+Reweighting & Total & 0.848 & 0.847 & 0.261 & 1.877 \\
+Reweighting & \shortstack{Calibrated\\Q75} & 0.848 & 0.847 & 0.261 & 1.877 \\
+Reweighting & \shortstack{Boundary\\instability} & 0.853 & 0.843 & 0.253 & 1.824 \\
+Reweighting & \shortstack{Membership\\risk} & 0.857 & 0.852 & 0.271 & 1.836 \\
+Reweighting & \shortstack{Downside\\Q75} & 0.848 & 0.847 & 0.261 & 1.877 \\
+\midrule
+\shortstack{Selection +\\allocation} & Aleatoric & 0.853 & 0.767 & 0.173 & 1.827 \\
+\shortstack{Selection +\\allocation} & Epistemic & 0.830 & \textbf{0.854} & 0.241 & \textbf{1.847} \\
+\shortstack{Selection +\\allocation} & Total & 0.847 & 0.763 & 0.173 & 1.829 \\
+\shortstack{Selection +\\allocation} & \shortstack{Calibrated\\Q75} & 0.847 & 0.763 & 0.173 & 1.829 \\
+\shortstack{Selection +\\allocation} & \shortstack{Boundary\\instability} & 0.849 & 0.791 & 0.179 & 1.792 \\
+\shortstack{Selection +\\allocation} & \shortstack{Membership\\risk} & \textbf{0.861} & 0.839 & \textbf{0.287} & 1.806 \\
+\shortstack{Selection +\\allocation} & \shortstack{Downside\\Q75} & 0.847 & 0.763 & 0.173 & 1.829 \\
+\bottomrule
+\end{tabular}
+\caption{Direct Return: all seven definitions and four stages. Phase Sharpe in the four observed states. State Sharpe is descriptive; the four state counts are 683/479/109/255. Policy levels are absolute financial outcomes, not matched reliability effects.}
+\label{tab:core_states_direct_return}
+
+\label{preserve:block:53}
+\par
+\par

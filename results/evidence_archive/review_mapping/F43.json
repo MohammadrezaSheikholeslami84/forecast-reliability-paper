@@ -1,0 +1,31 @@
+{
+  "id": "F43",
+  "kind": "figure",
+  "original_number": "43",
+  "original_page": "83",
+  "labels": [
+    "preserve:block:162"
+  ],
+  "caption_latex": "CE differences of the seven Direct Return selection/allocation policies against eight financial references over full OOS, COVID and 2022, with VIX risk scaling and fixed 6-bp fees. Color scales are panel-specific and numerical units are H3 basis points. The complete machine-readable comparison includes all stages, targets, 33 references, years, regimes and both costs.",
+  "source_fragment": "source_exhibits/F43.tex",
+  "source_fragment_sha256": "4bc3834ab74a7ead6a07e314b39e90e632ceff9abff9223625dbeffa797b60ba",
+  "review": {
+    "id": "F43",
+    "type": "figure",
+    "number": 43,
+    "page": 83,
+    "caption": "CE differences of the seven Direct Return selection/allocation policies against eight financial references over full OOS, COVID and 2022, with VIX risk scaling and fixed 6-bp fees. Color scales are panel-specific and numerical units are H3 basis points. The complete machine-reada",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "CE vs eight historical references in OOS/COVID/2022 includes nonmatching opportunity sets and overlapping windows.",
+    "risk_or_note": "Avoid presenting as causal reliability gains."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/34e9b95bddf7ceae.pdf",
+      "sha256": "34e9b95bddf7ceae0a066d7df07093ed6988a1c62cfacbb9489a06bcdff853c9",
+      "original_graphic_reference": "figures/ALL_BASELINE_OPPORTUNITY_COST_HEATMAP.pdf"
+    }
+  ]
+}

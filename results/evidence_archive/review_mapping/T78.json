@@ -1,0 +1,28 @@
+{
+  "id": "T78",
+  "kind": "table",
+  "original_number": "78",
+  "original_page": "74",
+  "labels": [
+    "tab:specificity_ce",
+    "preserve:block:132"
+  ],
+  "caption_latex": "Intervals combine temporal and randomly sampled null-path variation, not uncertainty in the mean-of-99 null contrast. Conditional score-reassignment diagnostic: certainty equivalent differences, actual policy minus the mean of 99 reassigned-score policies. All differences and confidence limits are H3 basis points. Market states list VIX / uncertainty burden. Fixed cost is 6 bp per H3 observation; turnover cost is 3 bp per one-way target-weight change. Intervals use 2,000 chronological circular-block draws of length 20, selecting one null path per draw, followed by the state mask. Holm correction covers the 30 contrasts within this metric across three policies, two costs and five scopes.",
+  "source_fragment": "source_exhibits/T78.tex",
+  "source_fragment_sha256": "45298938cd75621efb808ec515933504f37e3d1d647f07129409060cc24cfd2e",
+  "review": {
+    "id": "T78",
+    "type": "table",
+    "number": 78,
+    "page": 74,
+    "caption": "Intervals combine temporal and randomly sampled null-path variation, not uncertainty in the mean-of-99 null contrast. Conditional score-reassignment diagnostic: certainty equivalent differences, actual policy minus the mean of 99 reassigned-score policies. All differences and con",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "CE reassignment actual-minus-mean of 99 paths not significant after Holm; interval target is ambiguous.",
+    "risk_or_note": "One explicit caution, archive detailed intervals."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T78.csv",
+  "reported_data_rows": 15,
+  "reported_data_cells": 90
+}

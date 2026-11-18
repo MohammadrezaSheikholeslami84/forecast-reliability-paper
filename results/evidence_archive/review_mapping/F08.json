@@ -1,0 +1,43 @@
+{
+  "id": "F08",
+  "kind": "figure",
+  "original_number": "8",
+  "original_page": "22",
+  "labels": [
+    "fig:validation_direct_rank_calibrated_q75",
+    "fig:validation_direct_rank_boundary_instability",
+    "fig:validation_direct_rank_membership_risk"
+  ],
+  "caption_latex": "Direct Rank with the frozen past-only return mapping: Calibrated Q75, Boundary Instability, Membership Risk. Each strip reports density, raw full-data association, within-date error deciles and the four VIX/burden states. Density limits are display-only. Correlations use all 93,960 candidate--date--seed records; states omit burden warm-up dates. Decision-stability scores target a different quantity from return-error magnitude.",
+  "source_fragment": "source_exhibits/F08.tex",
+  "source_fragment_sha256": "33ccf49e3c6f773ec0650ad45792e5c63becad66d0d6c9221cf17ef5872594b0",
+  "review": {
+    "id": "F08",
+    "type": "figure",
+    "number": 8,
+    "page": 22,
+    "caption": "Direct Rank with the frozen past-only return mapping: Calibrated Q75, Boundary Instability, Membership Risk. Each strip reports density, raw full-data association, within-date error deciles and the four VIX/burden states. Density limits are display-only. Correlations use all 93,9",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Rank Q75/Boundary/Membership error curves speak to target difference not primary economic value.",
+    "risk_or_note": "Archive detailed strips."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/6db4016f6c2b87b8.pdf",
+      "sha256": "6db4016f6c2b87b811b7c08c9a6922b0bdc650bc50ca72cb06dad2cdf7d75f8e",
+      "original_graphic_reference": "figures/DIRECT_RANK__CALIBRATED_Q75.pdf"
+    },
+    {
+      "file": "figures/061fb64ca4726ee6.pdf",
+      "sha256": "061fb64ca4726ee69d5aa07bd8c598ae163f7799b0c31bf2795b001424f5ba8e",
+      "original_graphic_reference": "figures/DIRECT_RANK__BOUNDARY_INSTABILITY.pdf"
+    },
+    {
+      "file": "figures/90986d29b85972a1.pdf",
+      "sha256": "90986d29b85972a1c5f70093933c6be4c1af8444bc3ccac7d9b8b03a2a544517",
+      "original_graphic_reference": "figures/DIRECT_RANK__MEMBERSHIP_RISK.pdf"
+    }
+  ]
+}

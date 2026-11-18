@@ -1,0 +1,32 @@
+{
+  "id": "F31",
+  "kind": "figure",
+  "original_number": "31",
+  "original_page": "49",
+  "labels": [
+    "fig:stock_weight_interaction",
+    "preserve:block:13"
+  ],
+  "caption_latex": "State-conditioned Selection--Allocation interactions under the common K=15 design, fixed 6-bp fees and VIX risk scaling. Left: mean stock-weight interaction L1 norm (pp), first summed across stocks at each date/seed. Right: CE interaction between four complete matched policies (H3 bp). A large mechanical interaction need not produce a favorable economic contrast. Each target has its own forecasts and compatible scores. L/H means low VIX/high uncertainty burden. Color scales are panel-specific; numerical values define magnitude, not statistical significance. Total and Downside share one verified outcome row.",
+  "source_fragment": "source_exhibits/F31.tex",
+  "source_fragment_sha256": "e5bdd73aa7741b9d1a795f73267c3b8e48b2a8ebc03fd01ef3cd2ebeaa5b33aa",
+  "review": {
+    "id": "F31",
+    "type": "figure",
+    "number": 31,
+    "page": 49,
+    "caption": "State-conditioned Selection–Allocation interactions under the common K=15 design, fixed 6-bp fees and VIX risk scaling. Left: mean stock-weight interaction L1 norm (pp), first summed across stocks at each date/seed. Right: CE interaction between four complete matched policies (H3",
+    "disposition": "در Appendix کوتاه نگه‌دار",
+    "priority": "K",
+    "insight": "Stage interaction is not additive: Boundary HH factorial CE interaction +2.34 bp although matched Boundary/Both CE -2.27.",
+    "risk_or_note": "Useful operator mechanism, caveat nonadditivity ≠ profit/causal 3-way interaction."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/b7d64795ac866f78.pdf",
+      "sha256": "b7d64795ac866f782cd480afb356e03b31a96fb5761e4ebd34c4da6021ceabb4",
+      "original_graphic_reference": "figures/STOCK_WEIGHT_ECONOMIC_INTERACTION.pdf"
+    }
+  ]
+}

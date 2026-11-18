@@ -1,0 +1,32 @@
+{
+  "id": "F21",
+  "kind": "figure",
+  "original_number": "21",
+  "original_page": "44",
+  "labels": [
+    "fig:temporal_pnl_both",
+    "preserve:block:26"
+  ],
+  "caption_latex": "Year- and crisis-conditioned position PnL for the single decision stage named in the panel. Values are gross H3 bp contributions relative to matched controls; absent positions contribute zero to the common date/seed denominator. All definitions are retained numerically and equivalent Total/Downside outcomes share a visual row. COVID overlaps 2020. These mean contributions are distinct from compounded wealth or causal stock effects.",
+  "source_fragment": "source_exhibits/F21.tex",
+  "source_fragment_sha256": "3632b0e0d10c9a0a0f377e63449dc5860cd51406bfd389e363c91d9ab2cb6044",
+  "review": {
+    "id": "F21",
+    "type": "figure",
+    "number": 21,
+    "page": 44,
+    "caption": "Year- and crisis-conditioned position PnL for the single decision stage named in the panel. Values are gross H3 bp contributions relative to matched controls; absent positions contribute zero to the common date/seed denominator. All definitions are retained numerically and equiva",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Year/crisis position PnL for Selection shows selection costs, but panels are repeated over four stages.",
+    "risk_or_note": "Replace 4 figures by one 2020-versus-2022 cohort summary."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/b9dd5d15d0203188.pdf",
+      "sha256": "b9dd5d15d02031886b3456925dc3a68ac8d9296f79fed51edacfb451fe7ecfb5",
+      "original_graphic_reference": "figures/TEMPORAL_POSITION_PNL_BOTH.pdf"
+    }
+  ]
+}

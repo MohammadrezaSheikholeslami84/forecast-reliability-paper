@@ -1,0 +1,32 @@
+{
+  "id": "F19",
+  "kind": "figure",
+  "original_number": "19",
+  "original_page": "30",
+  "labels": [
+    "fig:supp_risk_regimes",
+    "preserve:block:153"
+  ],
+  "caption_latex": "Four-dimensional risk/return attribution for the equal-$K$ factorial experiment across observed VIX/burden regimes; signed differences versus the same 15-stock no-reliability control. Sharpe refers to the established H3 phase metric; volatility is the dispersion of H3 returns. Turnover-dependent fee assumptions are held fixed across policy pairs.",
+  "source_fragment": "source_exhibits/F19.tex",
+  "source_fragment_sha256": "bc2b51781f4c39c840ead8f7e416fd7a6f715ec709184a66402b739086a466ab",
+  "review": {
+    "id": "F19",
+    "type": "figure",
+    "number": 19,
+    "page": 30,
+    "caption": "Four-dimensional risk/return attribution for the equal-K factorial experiment across observed VIX/burden regimes; signed differences versus the same 15-stock no-reliability control. Sharpe refers to the established H3 phase metric; volatility is the dispersion of H3 returns. Turn",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Factorial 4-dimensional risk/return interaction surfaces overlap F31 and main 112-cell atlas.",
+    "risk_or_note": "Retain one interaction mechanism (F31), avoid two."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/85238ff0b94a51e2.pdf",
+      "sha256": "85238ff0b94a51e29860a55ecf44fdb1872eb2876af8b87987686bb9894122de",
+      "original_graphic_reference": "figures/supplementary_risk_by_regime.pdf"
+    }
+  ]
+}

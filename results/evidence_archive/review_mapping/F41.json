@@ -1,0 +1,31 @@
+{
+  "id": "F41",
+  "kind": "figure",
+  "original_number": "41",
+  "original_page": "57",
+  "labels": [
+    "fig:cov_oas_sample_readable"
+  ],
+  "caption_latex": "Covariance-matched Sharpe differences under OAS and sample covariance. Direct Return, fixed 6-bp fees; each policy uses its own same-estimator no-reliability control. All four placements and five scopes (OOS, LL, LH, HL, HH) are shown; state letters give VIX/burden. Each panel annotates 240 values, rounded to three decimals; leading zeros and cell boundaries separate neighboring values; rounded zeros need not be exact zeros. Total/Downside share a verified outcome row. These are descriptive sensitivity contrasts, not independent covariance-specific significance tests. Complete absolute metrics and other costs remain in the tables.",
+  "source_fragment": "source_exhibits/F41.tex",
+  "source_fragment_sha256": "374fd62afba8ee62d81dbd6bfa11d34c0c1167e4339dd9ae9e4b2b4fc91cb367",
+  "review": {
+    "id": "F41",
+    "type": "figure",
+    "number": 41,
+    "page": 57,
+    "caption": "Covariance-matched Sharpe differences under OAS and sample covariance. Direct Return, fixed 6-bp fees; each policy uses its own same-estimator no-reliability control. All four placements and five scopes (OOS, LL, LH, HL, HH) are shown; state letters give VIX/burden. Each panel an",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "OAS/sample covariance panel elaborates F40; full sweep may be archived.",
+    "risk_or_note": "Retain OAS/sample values in compact table, not second heatmap page."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/9b230c6c77b69d0d.pdf",
+      "sha256": "9b230c6c77b69d0d0b218dbfe3a1d2786c91e9f3365053cca8f00387a6a2cdb6",
+      "original_graphic_reference": "figures/COVARIANCE_READABLE_2.pdf"
+    }
+  ]
+}

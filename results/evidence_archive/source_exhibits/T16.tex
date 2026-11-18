@@ -1,0 +1,26 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering
+
+\small
+\begin{tabular}{lrrr}
+\toprule
+Forecast output (horizon) & \shortstack{Policy\\configs.} & \shortstack{Avg.\\Sharpe} & \shortstack{Configs.\\above MVO} \\
+\midrule
+Direct rank (1 session) & 1,066 & 0.977 & 462 \\
+Rank-to-return (1 session) & 1,186 & 0.771 & 0 \\
+Rank-to-return (3 sessions) & 1,186 & 0.747 & 0 \\
+Raw score mapped (1 session) & 1,186 & 0.487 & 0 \\
+Raw score mapped (3 sessions) & 1,186 & 0.615 & 0 \\
+
+Gaussian return (3 sessions) & 36 & 0.946 & 3 \\
+\bottomrule
+\end{tabular}
+\caption{Historical, \emph{descriptive} comparison of 5,846 searched portfolio configurations, \emph{not} a matched target ablation. ``Avg. Sharpe'' averages the configurations in each row; ``Configs. above MVO'' counts those exceeding that family's historical mean--variance reference, not a significance test. Rank-to-return maps the rank output to cardinal returns; raw-score mapping calibrates the rank-trained network's unranked head. Horizons, estimators and allocation protocols differ; the Gaussian H3 results are from a separate experiment.}
+\label{tab:rank}
+
+\label{preserve:block:27}
+\par
+\par
+\par\medskip

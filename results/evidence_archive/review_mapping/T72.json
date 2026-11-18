@@ -1,0 +1,27 @@
+{
+  "id": "T72",
+  "kind": "table",
+  "original_number": "72",
+  "original_page": "72",
+  "labels": [
+    "preserve:block:138"
+  ],
+  "caption_latex": "Covariance-matched control differences: Selection + allocation; high VIX/high burden; fixed 6-bp costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent covariance-specific significance tests. Full absolute financial metrics and all 17 scopes are retained in the numerical supplement.",
+  "source_fragment": "source_exhibits/T72.tex",
+  "source_fragment_sha256": "76d2ccc077ede67e16ad4c1858e4d977999373156d61c429707b0f26c0ecf518",
+  "review": {
+    "id": "T72",
+    "type": "table",
+    "number": 72,
+    "page": 72,
+    "caption": "Covariance-matched control differences: Selection + allocation; high VIX/high burden; fixed 6-bp costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, no",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "HH Both under Ledoit–Wolf vs others changes mean/Sharpe and tail, not universal robustness.",
+    "risk_or_note": "Merge as part of T61/65."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T72.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

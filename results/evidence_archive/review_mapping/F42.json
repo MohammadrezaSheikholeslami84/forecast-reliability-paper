@@ -1,0 +1,32 @@
+{
+  "id": "F42",
+  "kind": "figure",
+  "original_number": "42",
+  "original_page": "82",
+  "labels": [
+    "fig:rank_wealth",
+    "preserve:block:10"
+  ],
+  "caption_latex": "Direct Rank counterpart under the same K=15, H3 phase-0 clock and fixed 6-bp fee. All seven definitions and the fixed historical references remain. Pink: COVID; gold: 2022. Reference curves provide financial context, not matched reliability effects.",
+  "source_fragment": "source_exhibits/F42.tex",
+  "source_fragment_sha256": "f05e470d735ad13b55c0ad09becbe5e195d419239d16095fe20d2585ccb74681",
+  "review": {
+    "id": "F42",
+    "type": "figure",
+    "number": 42,
+    "page": 82,
+    "caption": "Direct Rank counterpart under the same K=15, H3 phase-0 clock and fixed 6-bp fee. All seven definitions and the fixed historical references remain. Pink: COVID; gold: 2022. Reference curves provide financial context, not matched reliability effects.",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Direct Rank equity paths versus references use historical opportunity sets; not the clean Rank/Return ablation.",
+    "risk_or_note": "Archive."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/d3632643ecbef454.pdf",
+      "sha256": "d3632643ecbef4542adcd220cb70021e797120038d351f63e697a030bb7be312",
+      "original_graphic_reference": "figures/EQUITY_ALL_SCORES_CORE_BASELINES_DIRECT_RANK.pdf"
+    }
+  ]
+}

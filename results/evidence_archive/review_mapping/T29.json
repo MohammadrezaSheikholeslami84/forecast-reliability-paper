@@ -1,0 +1,28 @@
+{
+  "id": "T29",
+  "kind": "table",
+  "original_number": "29",
+  "original_page": "36",
+  "labels": [
+    "tab:app_cmp_2022",
+    "preserve:block:93"
+  ],
+  "caption_latex": "VIX risk scaling: Off means constant risk aversion ($g=0$); On means VIX-aware risk aversion ($g=1$). Supporting clipped four-score Gaussian H3: calendar 2022 ($n=247$). Mean net three-session return difference (bp) versus the column comparator. Positive values favor the row policy. Financial benchmarks are common-date comparisons, not controlled uncertainty effects. Fixed 6-bp fees; K=20 for Allocation/Reweight and K=15 for Selection/Both. Rows retain their stated $g$ and three-seed aggregation; see Table~\\ref{tab:protocol_map}.",
+  "source_fragment": "source_exhibits/T29.tex",
+  "source_fragment_sha256": "8a7441559966d2f1875d41c2c8edf86dea45d276300e2df9cb41b558019ec1e0",
+  "review": {
+    "id": "T29",
+    "type": "table",
+    "number": 29,
+    "page": 36,
+    "caption": "VIX risk scaling: Offmeans constant risk aversion (g = 0); On means VIX-aware risk aversion (g = 1). Supporting clipped four-score Gaussian H3: calendar 2022 (n = 247). Mean net three-session return difference (bp) versus the column comparator. Positive values favor the row polic",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting 2022 gate/comparator comparison is descriptive, not clean primary score effect.",
+    "risk_or_note": "Different candidate depth; archive."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T29.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 384
+}

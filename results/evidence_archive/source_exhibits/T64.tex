@@ -1,0 +1,51 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\textbf{(a) Epistemic / Reweight}\par
+\begin{tabular}{lrrrrrr}
+\toprule
+Scenario & Sharpe & $\Delta$SR & \shortstack{Mean return\\(H3 bp)} & \shortstack{$\Delta$Mean\\(H3 bp)} & $\Delta$CE (bp) & $\Delta$ES5 (bp) \\
+\midrule
+VIX .75 & 0.951 & +0.0468 & 20.37 & +0.89 & +0.936 & +3.956 \\
+Reference & 0.953 & +0.0461 & 20.44 & +0.87 & +0.915 & +4.224 \\
+VIX .85 & 0.954 & +0.0435 & 20.47 & +0.80 & +0.856 & +3.983 \\
+$\rho=0$ & 0.907 & +0.0000 & 19.57 & +0.00 & +0.000 & +0.000 \\
+$\rho=.25$ & 0.934 & +0.0274 & 20.04 & +0.46 & +0.514 & +3.165 \\
+$\rho=.75$ & 0.964 & +0.0574 & 20.74 & +1.17 & +1.195 & +4.239 \\
+$\rho=1$ & 0.972 & \textbf{+0.0653} & 21.00 & \textbf{+1.42} & \textbf{+1.417} & +3.611 \\
+Sample covariance & 0.953 & +0.0418 & 20.36 & +0.79 & +0.833 & +3.891 \\
+OAS covariance & 0.954 & +0.0434 & 20.43 & +0.81 & +0.856 & +4.102 \\
+EWMA $(.94)$ & 0.993 & +0.0009 & 21.11 & +0.04 & +0.031 & -2.078 \\
+$\gamma=5$ & 0.982 & +0.0446 & 21.81 & +0.61 & +0.768 & \textbf{+8.065} \\
+$\gamma=20$ & 0.957 & +0.0450 & 20.01 & +0.99 & +0.975 & +1.233 \\
+\bottomrule
+\end{tabular}
+\medskip
+\textbf{(b) Total / Select + optimize}\par
+\begin{tabular}{lrrrrrr}
+\toprule
+Scenario & Sharpe & $\Delta$SR & \shortstack{Mean return\\(H3 bp)} & \shortstack{$\Delta$Mean\\(H3 bp)} & $\Delta$CE (bp) & $\Delta$ES5 (bp) \\
+\midrule
+VIX .75 & 0.926 & -0.0537 & 20.21 & -2.86 & -2.192 & +27.240 \\
+Reference & 0.926 & -0.0521 & 20.21 & -2.84 & -2.166 & +27.923 \\
+VIX .85 & 0.923 & -0.0596 & 20.15 & -3.02 & -2.343 & +27.514 \\
+$\rho=0$ & 0.978 & +0.0000 & 23.05 & +0.00 & +0.000 & +0.000 \\
+$\rho=.25$ & 0.961 & -0.0172 & 21.72 & -1.33 & -0.966 & +16.102 \\
+$\rho=.75$ & 0.933 & -0.0451 & 19.87 & -3.19 & -2.311 & +39.072 \\
+$\rho=1$ & 0.910 & -0.0677 & 19.11 & \textbf{-3.94} & \textbf{-2.946} & \textbf{+43.242} \\
+Sample covariance & 0.932 & -0.0577 & 20.33 & -2.92 & -2.269 & +26.770 \\
+OAS covariance & 0.928 & -0.0560 & 20.28 & -2.90 & -2.238 & +27.401 \\
+EWMA $(.94)$ & 0.960 & \textbf{-0.0781} & 21.05 & -3.32 & -2.713 & +23.543 \\
+$\gamma=5$ & 0.923 & -0.0457 & 20.45 & -2.97 & -2.171 & +29.899 \\
+$\gamma=20$ & 0.939 & -0.0634 & 20.28 & -2.94 & -2.338 & +24.534 \\
+\bottomrule
+\end{tabular}
+\medskip
+\caption{Exploratory one-at-a-time Gaussian H3 sensitivity with absolute Sharpe and mean net return alongside matched changes. Every row preserves 1,566 dates, 26 folds, three seeds and a fixed 6-bp charge. Each intervention is compared with its same-stage, same-VIX-mode no-reliability control under the covariance and parameter settings of that row. The reference uses VIX threshold .80, $\rho=.50$, Ledoit--Wolf and $\gamma=10$. Epistemic Reweight retains 20 candidates; Total Select + optimize retains 15. This is a within-policy sensitivity analysis, not an equal-cardinality cross-policy ranking. Higher CE/ES5 is favorable, while no confidence or independent-holdout claim is made. Complete absolute and matched risk metrics accompany the machine-readable tables.}
+\label{tab:oat}
+
+\label{preserve:block:67}
+\par
+\par
+\par\medskip

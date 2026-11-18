@@ -1,0 +1,28 @@
+{
+  "id": "T35",
+  "kind": "table",
+  "original_number": "35",
+  "original_page": "39",
+  "labels": [
+    "tab:app_cmp_full",
+    "preserve:block:87"
+  ],
+  "caption_latex": "VIX risk scaling: Off means constant risk aversion ($g=0$); On means VIX-aware risk aversion ($g=1$). Supporting clipped four-score Gaussian H3: full out-of-sample period ($n=1{,}566$ dates). Mean net three-session return difference (bp) versus the column comparator. Positive values favor the row policy. Financial benchmarks are common-date comparisons, not controlled uncertainty effects. Fixed 6-bp fees; K=20 for Allocation/Reweight and K=15 for Selection/Both. Rows retain their stated $g$ and three-seed aggregation; see Table~\\ref{tab:protocol_map}.",
+  "source_fragment": "source_exhibits/T35.tex",
+  "source_fragment_sha256": "6fe366034c54e1efeea0d43bcdafb653ab2b58145a0bc4f932d64f93f9eed30e",
+  "review": {
+    "id": "T35",
+    "type": "table",
+    "number": 35,
+    "page": 39,
+    "caption": "VIX risk scaling: Offmeans constant risk aversion (g = 0); On means VIX-aware risk aversion (g = 1). Supporting clipped four-score Gaussian H3: full out-of-sample period (n = 1,566 dates). Mean net three-session return difference (bp) versus the column comparator. Positive values",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting full-window two-gate mean-return tables are not paired CE proof for the seven-definition atlas.",
+    "risk_or_note": "Compress or archive."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T35.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 384
+}

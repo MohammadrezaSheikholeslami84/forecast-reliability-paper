@@ -1,0 +1,31 @@
+{
+  "id": "F45",
+  "kind": "figure",
+  "original_number": "45",
+  "original_page": "85",
+  "labels": [
+    "preserve:block:161"
+  ],
+  "caption_latex": "Harmonized saved-path economic comparisons. All panels use fixed 6-bp costs, H3 timing and VIX risk scaling disabled. (a,b) Full-window CE changes against score- and stage-matched controls at K=15; this separate study retains three decision-score families for Direct Rank; the complete seven-definition comparison is reported separately. (c) Both-stage Direct Return effects in the four VIX/uncertainty-burden states. (d) Separate selection-depth study with K=12,15,18,20. Gaussian-score and decision-score normalizations differ; these are within-family effects, not an isolated cross-family score ranking. Positive values favor the intervention; no new significance claim is made.",
+  "source_fragment": "source_exhibits/F45.tex",
+  "source_fragment_sha256": "937f81b32c301d099a46880451e8036a28ce7fb18ba993cf6799d78be04474ad",
+  "review": {
+    "id": "F45",
+    "type": "figure",
+    "number": 45,
+    "page": 85,
+    "caption": "Harmonized saved-path economic comparisons. All panels use fixed 6-bp costs, H3 timing and VIX risk scaling disabled. (a,b) Full-window CE changes against score- and stage-matched controls at K=15; this separate study retains three decision-score families for Direct Rank; the com",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "g=0 harmonized score-family CE comparisons depend on clipped Gaussian/decision-score settings.",
+    "risk_or_note": "Not proof for primary g=1 atlas."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/e303d1a3f67bb29b.pdf",
+      "sha256": "e303d1a3f67bb29bb0db47b5a1df097caeafa7f7b6ff16bcdeca006b800902b6",
+      "original_graphic_reference": "figures/HARMONIZED_RELIABILITY_STAGE_REGIME_READABLE.pdf"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "F26",
+  "kind": "figure",
+  "original_number": "26",
+  "original_page": "46",
+  "labels": [
+    "fig:temporal_pnl_selection_only",
+    "preserve:block:25"
+  ],
+  "caption_latex": "Year- and crisis-conditioned position PnL for the single decision stage named in the panel. Values are gross H3 bp contributions relative to matched controls; absent positions contribute zero to the common date/seed denominator. All definitions are retained numerically and equivalent Total/Downside outcomes share a visual row. COVID overlaps 2020. These mean contributions are distinct from compounded wealth or causal stock effects.",
+  "source_fragment": "source_exhibits/F26.tex",
+  "source_fragment_sha256": "fcbc41baec6d0f83db64a7d5251e3a261d5fc65059a64b253672c59dababa3ce",
+  "review": {
+    "id": "F26",
+    "type": "figure",
+    "number": 26,
+    "page": 46,
+    "caption": "Year- and crisis-conditioned position PnL for the single decision stage named in the panel. Values are gross H3 bp contributions relative to matched controls; absent positions contribute zero to the common date/seed denominator. All definitions are retained numerically and equiva",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Both year/crisis PnL panels reproduce opportunity cost and crisis variation.",
+    "risk_or_note": "T37 already gives clearer quantitative cohort decomposition."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/fc20bae0cb3c2c98.pdf",
+      "sha256": "fc20bae0cb3c2c9893f714adb374650ed0627fccfe089fe41c2a6fa05310afdb",
+      "original_graphic_reference": "figures/TEMPORAL_POSITION_PNL_SELECTION_ONLY.pdf"
+    }
+  ]
+}

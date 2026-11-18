@@ -1,0 +1,39 @@
+tabular_panel,row,column,printed_value,cell_latex
+1,1,1,Family,"\toprule
+Family"
+1,1,2,Forecast / operator,Forecast / operator
+1,1,3,Cost and aggregation,Cost and aggregation
+1,1,4,Comparator / inference,Comparator / inference
+1,2,1,Common,"\midrule
+Common"
+1,2,2,Gaussian H3; K=15; unclipped; g=1 primary,Gaussian H3; K=15; unclipped; $g=1$ primary
+1,2,3,Fixed 6 bp; date-wise mean over three seeds; phase statistics,Fixed 6 bp; date-wise mean over three seeds; phase statistics
+1,2,4,"Same-stage, same-date control; descriptive 112-cell atlas","Same-stage, same-date control; descriptive 112-cell atlas"
+1,3,1,Supporting,Supporting
+1,3,2,"Gaussian H3; clipped; K=20 Allocation/Reweight, K=15 Selection/Both","Gaussian H3; clipped; K=20 Allocation/Reweight, K=15 Selection/Both"
+1,3,3,Fixed 6 bp; descriptive seed-statistic averages and seed-mean inference paths remain distinct,Fixed 6 bp; descriptive seed-statistic averages and seed-mean inference paths remain distinct
+1,3,4,"Matched stage/g control; 32-policy full CE/ES5, 128-state CE, 24 mean DDD families; ES5 descriptive only","Matched stage/$g$ control; 32-policy full CE/ES5, 128-state CE, 24 mean DDD families; ES5 descriptive only"
+1,4,1,Harmonized,Harmonized
+1,4,2,Rank/Return H3; K=15; g=0; family-specific clipping,Rank/Return H3; K=15; $g=0$; family-specific clipping
+1,4,3,Fixed 6 bp; its own saved-path summaries,Fixed 6 bp; its own saved-path summaries
+1,4,4,Same-family controls; does not isolate target from every score-operator difference,Same-family controls; does not isolate target from every score-operator difference
+1,5,1,Target,Target
+1,5,2,Direct Rank/Return and multitask heads; Top-10 EW,Direct Rank/Return and multitask heads; Top-10 EW
+1,5,3,Fixed 6 bp; three seeds and phases,Fixed 6 bp; three seeds and phases
+1,5,4,"Matched target ablation, separate from MVO target intervals","Matched target ablation, separate from MVO target intervals"
+1,6,1,Reassignment,Reassignment
+1,6,2,Common H3; K=15; 99 conditional score paths,Common H3; K=15; 99 conditional score paths
+1,6,3,Fixed 6 bp and 3-bp target-L1 costs; temporal resampling reported,Fixed 6 bp and 3-bp target-L1 costs; temporal resampling reported
+1,6,4,Actual minus mean reassigned; 90 mean/CE/ES5 and 280-per-metric extended families; interval mixes temporal/path variation; mean-null coverage unestablished,Actual minus mean reassigned; 90 mean/CE/ES5 and 280-per-metric extended families; interval mixes temporal/path variation; mean-null coverage unestablished
+1,7,1,Covariance,Covariance
+1,7,2,Same policy/control forecasts under each estimator,Same policy/control forecasts under each estimator
+1,7,3,Fixed and turnover costs kept separate,Fixed and turnover costs kept separate
+1,7,4,"Estimator-matched control; descriptive sensitivity, not independent market replication","Estimator-matched control; descriptive sensitivity, not independent market replication"
+1,8,1,References,References
+1,8,2,Saved forecast/universe/holdings rules,Saved forecast/universe/holdings rules
+1,8,3,Common H3 clock and stated cost; original reference identities,Common H3 clock and stated cost; original reference identities
+1,8,4,"Financial opportunity cost, not a matched reliability intervention","Financial opportunity cost, not a matched reliability intervention"
+1,9,1,Temporal,Temporal
+1,9,2,Previously inspectable 2025; no fresh 2026 result,Previously inspectable 2025; no fresh 2026 result
+1,9,3,Saved policy paths; post-selection evidence,Saved policy paths; post-selection evidence
+1,9,4,Post-selection analysis; independent replication requires timestamped forecasts and complete configurations,Post-selection analysis; independent replication requires timestamped forecasts and complete configurations

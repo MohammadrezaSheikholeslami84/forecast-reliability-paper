@@ -1,0 +1,28 @@
+{
+  "id": "T04",
+  "kind": "table",
+  "original_number": "4",
+  "original_page": "13",
+  "labels": [
+    "tab:dated_removed_added_examples",
+    "preserve:block:147"
+  ],
+  "caption_latex": "Dated stock-action illustrations for Total Selection+Allocation, Direct Return, K=15 and VIX scaling. Each year/state/action reports the largest absolute gross contributor, which may be positive or negative; this is an ex-post display rule, not stock selection. $N_{act}$ counts action observations over three seeds. Stock H3 is the mean subsequent stock return on those observations (bp), $\\Delta w$ is the conditional mean weight change (pp), PnL is the all-calendar mean matched contribution (bp), and Frequency is percent of calendar seed-dates. L/L identifies calm low-VIX/low-burden dates. Action returns are not annual buy-and-hold returns. The complete table retains all names, years, states, definitions, placements and individual seeds.",
+  "source_fragment": "source_exhibits/T04.tex",
+  "source_fragment_sha256": "f20c2c34da2ffa2a48b31dfc9238b230042cfaba32a7547b3c57dffcecd36539",
+  "review": {
+    "id": "T04",
+    "type": "table",
+    "number": 4,
+    "page": 13,
+    "caption": "Dated stock-action illustrations for Total Selection+Allocation, Direct Return, K=15 and VIX scaling. Each year/state/action reports the largest absolute gross contributor, which may be positive or negative; this is an ex-post dis- play rule, not stock selection. Nact counts acti",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Selected named stock actions can have either positive or negative ex-post contribution, even in the same year and state.",
+    "risk_or_note": "Chosen by largest absolute realized contribution: explicitly illustrative, vulnerable to cherry-picking; repository."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T04.csv",
+  "reported_data_rows": 16,
+  "reported_data_cells": 128
+}

@@ -1,0 +1,27 @@
+{
+  "id": "T61",
+  "kind": "table",
+  "original_number": "61",
+  "original_page": "66",
+  "labels": [
+    "preserve:block:137"
+  ],
+  "caption_latex": "Covariance-matched control differences: Reweighting; high VIX/high burden; fixed 6-bp costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent covariance-specific significance tests. Full absolute financial metrics and all 17 scopes are retained in the numerical supplement.",
+  "source_fragment": "source_exhibits/T61.tex",
+  "source_fragment_sha256": "cd63634176da0e3e28af4efa62fc41ced374af35bccb1ec2e997d842a8032d37",
+  "review": {
+    "id": "T61",
+    "type": "table",
+    "number": 61,
+    "page": 66,
+    "caption": "Covariance-matched control differences: Reweighting; high VIX/high burden; fixed 6-bp costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independe",
+    "disposition": "در Appendix کوتاه نگه‌دار",
+    "priority": "K",
+    "insight": "HH Epistemic/Reweight mean/Sharpe changes flip from +1.11 bp/+0.031 with Ledoit–Wolf to -.42 bp/-.025 with EWMA.",
+    "risk_or_note": "Directly limits generality; display with matched estimator controls."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T61.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

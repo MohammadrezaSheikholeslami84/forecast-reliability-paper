@@ -1,0 +1,25 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{llrrrrrr}
+\toprule
+Reliability score & Stage & \shortstack{Mean return\\(H3 bp)} & Sharpe & Sortino & \shortstack{$\Delta$CE\\(H3 bp)} & \shortstack{$\Delta$ES5\\(H3 bp)} & MDD (\%) \\
+\midrule
+Boundary instability & Selection & 20.67 & 0.947 & 1.434 & -0.17 & \textbf{+11.39} & -32.02 \\
+Boundary instability & Allocation & 21.69 & 0.936 & 1.429 & \textbf{+0.36} & -5.58 & -32.66 \\
+Boundary instability & Both & 20.59 & 0.939 & 1.420 & -0.28 & \textbf{+10.81} & -31.84 \\
+Downside overprediction & Selection & 17.57 & 0.844 & 1.275 & -2.92 & \textbf{+27.99} & -32.29 \\
+Downside overprediction & Allocation & 20.33 & 0.905 & 1.382 & -0.78 & \textbf{+0.61} & -32.25 \\
+Downside overprediction & Both & 17.58 & 0.839 & 1.265 & -2.97 & \textbf{+26.31} & -32.05 \\
+Membership risk & Selection & 21.09 & 0.940 & 1.441 & +0.00 & +0.00 & -32.65 \\
+Membership risk & Allocation & 20.99 & 0.929 & 1.419 & -0.15 & -1.16 & -32.60 \\
+Membership risk & Both & 20.99 & 0.929 & 1.419 & -0.15 & -1.16 & -32.60 \\
+\bottomrule
+\end{tabular}
+\caption{Harmonized Direct Rank economic results: K=15, fixed 6-bp cost, VIX risk scaling disabled, 1,566 dates and three seeds. Mean H3 and CE/ES5 differences are in basis points. Deltas use each score's own no-reliability control. Sortino uses zero-target downside deviation; MDD is the worst chronological H3 phase drawdown including initial capital. Bold denotes favorable positive paired effects, not statistical significance. Gaussian-score policies clip normalized uncertainty; decision-score policies do not. Cross-family rankings therefore do not isolate score definition alone.}
+\label{tab:harmonized_rank}
+
+\label{preserve:block:63}
+\par
+\par

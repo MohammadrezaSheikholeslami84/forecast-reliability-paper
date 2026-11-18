@@ -1,0 +1,57 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{llrrr}
+\toprule
+\multicolumn{5}{l}{\textbf{A. Absolute financial performance}} \\
+Risk score & Stage & \shortstack{Mean return\\(H3 bp)} & Sharpe & \shortstack{Max drawdown\\(\%)} \\
+\midrule
+Aleatoric & Allocation & 19.20 & 0.906 & -31.3 \\
+Aleatoric & Selection & 20.86 & 0.913 & -31.7 \\
+Aleatoric & Reweighting & 19.62 & 0.910 & -31.3 \\
+Aleatoric & Both & 20.21 & 0.911 & -31.4 \\
+Epistemic & Allocation & 20.34 & 0.943 & -31.7 \\
+Epistemic & Selection & 22.06 & 0.944 & -31.9 \\
+Epistemic & Reweighting & 20.73 & 0.947 & -31.7 \\
+Epistemic & Both & 22.01 & 0.960 & -32.2 \\
+Total & Allocation & 19.19 & 0.906 & -31.3 \\
+Total & Selection & 20.81 & 0.911 & -31.7 \\
+Total & Reweighting & 19.62 & 0.911 & -31.3 \\
+Total & Both & 20.16 & 0.909 & -31.4 \\
+Calibrated Q75 & Allocation & 19.19 & 0.906 & -31.3 \\
+Calibrated Q75 & Selection & 20.81 & 0.911 & -31.7 \\
+Calibrated Q75 & Reweighting & 19.63 & 0.911 & -31.3 \\
+Calibrated Q75 & Both & 20.16 & 0.909 & -31.4 \\
+\bottomrule
+\end{tabular}
+\par
+\begin{tabular}{llrlrrlr}
+\toprule
+\multicolumn{8}{l}{\textbf{B. Matched effects and reported inference}} \\
+Risk score & Stage & \shortstack{$\Delta$CE\\(H3 bp)} & \shortstack{CE interval\\95\% CI} & $p_H$ & \shortstack{$\Delta$ES5\\(H3 bp)} & \shortstack{ES5 interval\\95\% CI} & $p_H$ \\
+\midrule
+Aleatoric & Allocation & -0.50 & [-2.00, 1.38] & 1.000 & +16.62 & [5.32, 30.93] & 0.198 \\
+Aleatoric & Selection & -1.87 & [-3.68, -0.09] & 1.000 & +18.64 & [9.11, 28.29] & 0.026 \\
+Aleatoric & Reweighting & -0.23 & [-1.45, 1.13] & 1.000 & +8.57 & [1.03, 18.70] & 0.553 \\
+Aleatoric & Both & -2.27 & [-4.61, 0.28] & 1.000 & \textbf{+28.77} & [13.02, 44.87] & 0.057 \\
+Epistemic & Allocation & +0.54 & [-0.92, 2.20] & 1.000 & +12.49 & [0.77, 28.05] & 0.553 \\
+Epistemic & Selection & -0.82 & [-2.28, 0.54] & 1.000 & +13.01 & [3.04, 22.61] & 0.161 \\
+Epistemic & Reweighting & +0.78 & [-0.49, 2.10] & 1.000 & +4.63 & [-3.31, 15.16] & 0.677 \\
+Epistemic & Both & -0.70 & [-2.68, 1.34] & 1.000 & +19.15 & [4.23, 35.00] & 0.198 \\
+Total & Allocation & -0.50 & [-2.01, 1.38] & 1.000 & +16.63 & [5.32, 30.89] & 0.198 \\
+Total & Selection & -1.91 & [-3.71, -0.16] & 1.000 & +18.64 & [9.11, 28.29] & 0.026 \\
+Total & Reweighting & -0.23 & [-1.45, 1.13] & 1.000 & +8.61 & [1.03, 18.73] & 0.553 \\
+Total & Both & \textbf{-2.33} & [-4.66, 0.20] & 1.000 & +28.75 & [13.03, 44.84] & 0.057 \\
+Calibrated Q75 & Allocation & -0.50 & [-2.01, 1.38] & 1.000 & +16.63 & [5.32, 30.89] & 0.198 \\
+Calibrated Q75 & Selection & -1.91 & [-3.71, -0.16] & 1.000 & +18.64 & [9.11, 28.29] & 0.026 \\
+Calibrated Q75 & Reweighting & -0.23 & [-1.44, 1.13] & 1.000 & +8.61 & [1.03, 18.73] & 0.553 \\
+Calibrated Q75 & Both & \textbf{-2.33} & [-4.66, 0.20] & 1.000 & +28.75 & [13.03, 44.84] & 0.057 \\
+\bottomrule
+\end{tabular}
+\caption{Supporting clipped four-score Gaussian H3; K=20 for Allocation/Reweight, K=15 for Selection/Both, fixed 6-bp fees. Full-window financial and paired uncertainty results, $g=0$. Returns, CE, ES5 and intervals: bp per H3; MDD: percent. Descriptors average seed statistics; inference uses datewise seed-average returns. $p_H$ denotes Holm-adjusted p-values across both $g$ values. ES5 adjusted p-values are descriptive and excluded from significance claims.}
+\label{app:full0}
+
+\label{preserve:block:74}
+\par
+\par

@@ -1,0 +1,44 @@
+{
+  "id": "F04",
+  "kind": "figure",
+  "original_number": "4",
+  "original_page": "19",
+  "labels": [
+    "fig:validation_direct_return_calibrated_q75",
+    "fig:validation_direct_return_boundary_instability",
+    "fig:validation_direct_return_membership_risk",
+    "preserve:block:1"
+  ],
+  "caption_latex": "Direct Return: Calibrated Q75, Boundary Instability, Membership Risk. Each strip reports density, raw full-data association, within-date error deciles and the four VIX/burden states. Density limits are display-only. Correlations use all 93,960 candidate--date--seed records; states omit burden warm-up dates. Decision-stability scores target a different quantity from return-error magnitude.",
+  "source_fragment": "source_exhibits/F04.tex",
+  "source_fragment_sha256": "0a8a4190ad6f59fc2dea83fe3df7d9115e37ccb4d398302968f347b4e688e439",
+  "review": {
+    "id": "F04",
+    "type": "figure",
+    "number": 4,
+    "page": 19,
+    "caption": "Direct Return: Calibrated Q75, Boundary Instability, Membership Risk. Each strip reports density, raw full-data association, within-date error deciles and the four VIX/burden states. Density limits are display-only. Correlations use all 93,960 candidate–date–seed records; states ",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Return Q75, Boundary and Membership have different error-ordering shapes; decision scores need not rank absolute error.",
+    "risk_or_note": "Capture one sentence, archive density strips."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/215753250873091f.pdf",
+      "sha256": "215753250873091f88bb7180c76515b6cb0d326c5322c1a9599092e4c7bed3af",
+      "original_graphic_reference": "figures/DIRECT_RETURN__CALIBRATED_Q75.pdf"
+    },
+    {
+      "file": "figures/53c8c4d2cf299721.pdf",
+      "sha256": "53c8c4d2cf29972168744e01eba72502386ae187ef74f3cc898bc704e920de7b",
+      "original_graphic_reference": "figures/DIRECT_RETURN__BOUNDARY_INSTABILITY.pdf"
+    },
+    {
+      "file": "figures/e00aba05301ddafb.pdf",
+      "sha256": "e00aba05301ddafbc66873ececbba3ed690dbed5370cccd6b9292c679ede3470",
+      "original_graphic_reference": "figures/DIRECT_RETURN__MEMBERSHIP_RISK.pdf"
+    }
+  ]
+}

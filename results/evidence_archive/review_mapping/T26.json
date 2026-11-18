@@ -1,0 +1,27 @@
+{
+  "id": "T26",
+  "kind": "table",
+  "original_number": "26",
+  "original_page": "35",
+  "labels": [
+    "preserve:block:139"
+  ],
+  "caption_latex": "Covariance-matched control differences: Selection; high VIX/high burden; 3-bp one-way target-turnover costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent covariance-specific significance tests. Full absolute financial metrics and all 17 scopes are retained in the numerical supplement.",
+  "source_fragment": "source_exhibits/T26.tex",
+  "source_fragment_sha256": "a95b0a2ba1121e9912a27c1de45414c8893cd502b34f727172cf86c28b8c586a",
+  "review": {
+    "id": "T26",
+    "type": "table",
+    "number": 26,
+    "page": 35,
+    "caption": "Covariance-matched control differences: Selection; high VIX/high burden; 3-bp one-way target-turnover costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity result",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "HH Selection turnover-cost covariance sensitivity has varied descriptive magnitudes.",
+    "risk_or_note": "Merge with T18/T30."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T26.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

@@ -1,0 +1,180 @@
+tabular_panel,row,column,printed_value,cell_latex
+1,1,1,Stage,"\toprule
+Stage"
+1,1,2,Reliability,Reliability
+1,1,3,Low VIX Low burden,\shortstack{Low VIX\\Low burden}
+1,1,4,Low VIX High burden,\shortstack{Low VIX\\High burden}
+1,1,5,High VIX Low burden,\shortstack{High VIX\\Low burden}
+1,1,6,High VIX High burden,\shortstack{High VIX\\High burden}
+1,2,1,Selection,"\midrule
+Selection"
+1,2,2,Aleatoric,Aleatoric
+1,2,3,0.864,0.864
+1,2,4,0.471,0.471
+1,2,5,0.118,0.118
+1,2,6,1.833,1.833
+1,3,1,Selection,Selection
+1,3,2,Epistemic,Epistemic
+1,3,3,0.815,0.815
+1,3,4,0.665,\textbf{0.665}
+1,3,5,0.402,\textbf{0.402}
+1,3,6,1.864,1.864
+1,4,1,Selection,Selection
+1,4,2,Total,Total
+1,4,3,0.867,0.867
+1,4,4,0.466,0.466
+1,4,5,0.118,0.118
+1,4,6,1.832,1.832
+1,5,1,Selection,Selection
+1,5,2,Calibrated Q75,\shortstack{Calibrated\\Q75}
+1,5,3,0.867,0.867
+1,5,4,0.466,0.466
+1,5,5,0.118,0.118
+1,5,6,1.832,1.832
+1,6,1,Selection,Selection
+1,6,2,Boundary in stability,\shortstack{Boundary\\instability}
+1,6,3,0.918,0.918
+1,6,4,0.621,0.621
+1,6,5,0.345,0.345
+1,6,6,1.983,\textbf{1.983}
+1,7,1,Selection,Selection
+1,7,2,Membership risk,\shortstack{Membership\\risk}
+1,7,3,0.959,\textbf{0.959}
+1,7,4,0.630,0.630
+1,7,5,0.366,0.366
+1,7,6,1.830,1.830
+1,8,1,Selection,Selection
+1,8,2,Downside Q75,\shortstack{Downside\\Q75}
+1,8,3,0.867,0.867
+1,8,4,0.466,0.466
+1,8,5,0.118,0.118
+1,8,6,1.832,1.832
+1,9,1,Allocation,"\midrule
+Allocation"
+1,9,2,Aleatoric,Aleatoric
+1,9,3,0.880,0.880
+1,9,4,0.568,0.568
+1,9,5,0.398,0.398
+1,9,6,1.872,\textbf{1.872}
+1,10,1,Allocation,Allocation
+1,10,2,Epistemic,Epistemic
+1,10,3,0.951,\textbf{0.951}
+1,10,4,0.686,\textbf{0.686}
+1,10,5,0.395,0.395
+1,10,6,1.865,1.865
+1,11,1,Allocation,Allocation
+1,11,2,Total,Total
+1,11,3,0.880,0.880
+1,11,4,0.568,0.568
+1,11,5,0.399,\textbf{0.399}
+1,11,6,1.871,1.871
+1,12,1,Allocation,Allocation
+1,12,2,Calibrated Q75,\shortstack{Calibrated\\Q75}
+1,12,3,0.880,0.880
+1,12,4,0.568,0.568
+1,12,5,0.399,\textbf{0.399}
+1,12,6,1.871,1.871
+1,13,1,Allocation,Allocation
+1,13,2,Boundary in stability,\shortstack{Boundary\\instability}
+1,13,3,0.872,0.872
+1,13,4,0.631,0.631
+1,13,5,0.386,0.386
+1,13,6,1.861,1.861
+1,14,1,Allocation,Allocation
+1,14,2,Membership risk,\shortstack{Membership\\risk}
+1,14,3,0.936,0.936
+1,14,4,0.607,0.607
+1,14,5,0.353,0.353
+1,14,6,1.833,1.833
+1,15,1,Allocation,Allocation
+1,15,2,Downside Q75,\shortstack{Downside\\Q75}
+1,15,3,0.880,0.880
+1,15,4,0.568,0.568
+1,15,5,0.399,\textbf{0.399}
+1,15,6,1.871,1.871
+1,16,1,Reweighting,"\midrule
+Reweighting"
+1,16,2,Aleatoric,Aleatoric
+1,16,3,0.912,0.912
+1,16,4,0.636,0.636
+1,16,5,0.336,0.336
+1,16,6,1.859,1.859
+1,17,1,Reweighting,Reweighting
+1,17,2,Epistemic,Epistemic
+1,17,3,0.937,0.937
+1,17,4,0.665,\textbf{0.665}
+1,17,5,0.371,0.371
+1,17,6,1.847,1.847
+1,18,1,Reweighting,Reweighting
+1,18,2,Total,Total
+1,18,3,0.912,0.912
+1,18,4,0.636,0.636
+1,18,5,0.336,0.336
+1,18,6,1.860,1.860
+1,19,1,Reweighting,Reweighting
+1,19,2,Calibrated Q75,\shortstack{Calibrated\\Q75}
+1,19,3,0.912,0.912
+1,19,4,0.636,0.636
+1,19,5,0.336,0.336
+1,19,6,1.860,1.860
+1,20,1,Reweighting,Reweighting
+1,20,2,Boundary in stability,\shortstack{Boundary\\instability}
+1,20,3,0.892,0.892
+1,20,4,0.639,0.639
+1,20,5,0.399,\textbf{0.399}
+1,20,6,1.865,\textbf{1.865}
+1,21,1,Reweighting,Reweighting
+1,21,2,Membership risk,\shortstack{Membership\\risk}
+1,21,3,0.937,\textbf{0.937}
+1,21,4,0.631,0.631
+1,21,5,0.377,0.377
+1,21,6,1.836,1.836
+1,22,1,Reweighting,Reweighting
+1,22,2,Downside Q75,\shortstack{Downside\\Q75}
+1,22,3,0.912,0.912
+1,22,4,0.636,0.636
+1,22,5,0.336,0.336
+1,22,6,1.860,1.860
+1,23,1,Selection + allocation,"\midrule
+\shortstack{Selection +\\allocation}"
+1,23,2,Aleatoric,Aleatoric
+1,23,3,0.791,0.791
+1,23,4,0.594,0.594
+1,23,5,0.067,0.067
+1,23,6,1.817,1.817
+1,24,1,Selection + allocation,\shortstack{Selection +\\allocation}
+1,24,2,Epistemic,Epistemic
+1,24,3,0.857,0.857
+1,24,4,0.704,\textbf{0.704}
+1,24,5,0.366,\textbf{0.366}
+1,24,6,1.858,1.858
+1,25,1,Selection + allocation,\shortstack{Selection +\\allocation}
+1,25,2,Total,Total
+1,25,3,0.790,0.790
+1,25,4,0.590,0.590
+1,25,5,0.067,0.067
+1,25,6,1.816,1.816
+1,26,1,Selection + allocation,\shortstack{Selection +\\allocation}
+1,26,2,Calibrated Q75,\shortstack{Calibrated\\Q75}
+1,26,3,0.790,0.790
+1,26,4,0.590,0.590
+1,26,5,0.067,0.067
+1,26,6,1.816,1.816
+1,27,1,Selection + allocation,\shortstack{Selection +\\allocation}
+1,27,2,Boundary in stability,\shortstack{Boundary\\instability}
+1,27,3,0.925,0.925
+1,27,4,0.574,0.574
+1,27,5,0.334,0.334
+1,27,6,1.987,\textbf{1.987}
+1,28,1,Selection + allocation,\shortstack{Selection +\\allocation}
+1,28,2,Membership risk,\shortstack{Membership\\risk}
+1,28,3,0.936,\textbf{0.936}
+1,28,4,0.607,0.607
+1,28,5,0.353,0.353
+1,28,6,1.833,1.833
+1,29,1,Selection + allocation,\shortstack{Selection +\\allocation}
+1,29,2,Downside Q75,\shortstack{Downside\\Q75}
+1,29,3,0.790,0.790
+1,29,4,0.590,0.590
+1,29,5,0.067,0.067
+1,29,6,1.816,1.816

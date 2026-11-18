@@ -1,0 +1,50 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{lrrrr}
+\toprule
+Portfolio & \shortstack{Low VIX\\Low burden} & \shortstack{Low VIX\\High burden} & \shortstack{High VIX\\Low burden} & \shortstack{High VIX\\High burden} \\
+\midrule
+Adaptive Risk-MVO & 1.029 & 0.081 & 0.064 & 1.746 \\
+Adaptive Top-10 & 1.025 & 0.429 & 0.206 & 1.969 \\
+Bear-Gated Reliability MVO & 0.918 & 0.779 & 0.432 & 1.871 \\
+Bear-Gated Reliability MVO (smoothed) & 0.934 & 0.723 & 0.271 & 1.782 \\
+Black-Litterman & 1.107 & 0.114 & 0.025 & 1.394 \\
+Confidence-gated TC MVO & 0.792 & 0.726 & 0.450 & 1.720 \\
+Crash-Gated Reliability MVO & 0.911 & 0.776 & 0.435 & 1.857 \\
+Crash-Gated Reliability MVO Soft Gate & 0.917 & 0.786 & 0.425 & 1.887 \\
+Deep Adaptive Top-10 & 0.917 & 0.809 & \textbf{0.596} & 1.888 \\
+Deep Rank Top-10 & 0.917 & 0.809 & 0.441 & 1.854 \\
+Deep Robust MVO & 0.917 & 0.814 & 0.504 & \textbf{2.005} \\
+Drawdown-guarded deep MVO & 0.944 & 0.789 & 0.320 & 1.832 \\
+Dynamic-Cap MVO & 0.922 & \textbf{0.817} & 0.506 & 2.004 \\
+Equal Weight & 0.636 & 0.509 & -0.425 & 1.591 \\
+Extreme-stress memory MVO & 0.917 & 0.807 & 0.483 & 1.746 \\
+Full-universe GMV (repriced) & 0.780 & -0.079 & -0.507 & 1.310 \\
+GMV & 1.078 & 0.037 & -0.028 & 1.366 \\
+GMV (historical candidate pool) & 1.011 & 0.480 & -0.320 & 1.796 \\
+GMV (historical full universe) & 0.781 & -0.079 & -0.508 & 1.310 \\
+HRP & 1.078 & 0.121 & 0.070 & 1.450 \\
+Historical VIX-only & 0.919 & 0.814 & 0.494 & 1.867 \\
+Historical standard MVO & 0.920 & 0.813 & 0.517 & 1.842 \\
+Inverse Volatility & 0.632 & 0.400 & -0.440 & 1.558 \\
+Minimum CVaR & \textbf{1.215} & 0.301 & 0.061 & 1.369 \\
+QQQ & 0.630 & 0.422 & -0.611 & 1.653 \\
+Rank Top-10 & 1.025 & 0.430 & 0.158 & 1.620 \\
+Rank-GMV & 1.078 & 0.037 & -0.028 & 1.366 \\
+Rank-MVO & 1.013 & 0.055 & -0.062 & 1.398 \\
+Return-preserving crash-gated MVO & 0.916 & 0.792 & 0.433 & 1.911 \\
+Risk Parity / ERC & 1.065 & 0.338 & 0.110 & 1.541 \\
+SPY & 0.516 & 0.310 & -0.655 & 1.419 \\
+Standard Deep MVO & 0.920 & 0.813 & 0.517 & 1.842 \\
+VTI & 0.310 & 0.193 & -0.672 & 1.355 \\
+\bottomrule
+\end{tabular}
+\caption{All 33 financial references. Phase Sharpe in the four observed states. State Sharpe is descriptive; the four state counts are 683/479/109/255. Policy levels are absolute financial outcomes, not matched reliability effects. GMV/Rank-GMV and Historical standard MVO/Standard Deep MVO coincide at the displayed precision; their historical definitions are retained rather than counted as independent evidence.}
+\label{tab:core_states_references}
+
+\label{preserve:block:59}
+\par
+\par
+\par\medskip

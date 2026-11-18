@@ -1,0 +1,27 @@
+{
+  "id": "T14",
+  "kind": "table",
+  "original_number": "14",
+  "original_page": "17",
+  "labels": [
+    "preserve:block:52"
+  ],
+  "caption_latex": "Covariance-matched control differences: Selection + allocation; full OOS; 3-bp one-way target-turnover costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent covariance-specific significance tests. Full absolute financial metrics and all 17 scopes are retained in the numerical supplement.",
+  "source_fragment": "source_exhibits/T14.tex",
+  "source_fragment_sha256": "24e7d316bfa8f55cce9e5acb4b4dd2f8884cf2ec5620464c7a7272b7bdb458f4",
+  "review": {
+    "id": "T14",
+    "type": "table",
+    "number": 14,
+    "page": 17,
+    "caption": "Covariance-matched control differences: Selection + allocation; full OOS; 3-bp one-way target-turnover costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity resul",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Both-stage sensitivity under turnover fees changes with covariance estimator; not an independent replication.",
+    "risk_or_note": "Compress estimator×stage comparisons into one matrix."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T14.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

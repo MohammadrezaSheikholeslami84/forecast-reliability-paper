@@ -1,0 +1,27 @@
+{
+  "id": "T51",
+  "kind": "table",
+  "original_number": "51",
+  "original_page": "61",
+  "labels": [
+    "preserve:block:43"
+  ],
+  "caption_latex": "All seven definitions: Reweighting, full OOS, 3-bp one-way target-turnover costs. SR and cumulative return are absolute actual-policy results; differences subtract the mean of 99 conditionally reassigned-score paths. Mean and its difference are H3 bp; cumulative return is percent and its difference is percentage points. Holm adjustments span 280 contrasts per metric across definitions, stages, both fees and five scopes. Total/Downside are separately registered but decision-equivalent; they are not independent economic discoveries. All seven identities are retained in the numerical results.",
+  "source_fragment": "source_exhibits/T51.tex",
+  "source_fragment_sha256": "59122006a234e6071f8f74ea8de40d8ac84cda3cc85c29676458432be4d56693",
+  "review": {
+    "id": "T51",
+    "type": "table",
+    "number": 51,
+    "page": 61,
+    "caption": "All seven definitions: Reweighting, full OOS, 3-bp one-way target-turnover costs. SR and cumulative return are absolute actual-policy results; differences subtract the mean of 99 conditionally reassigned-score paths. Mean and its difference are H3 bp; cumulative return is percent",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Reweighting turnover-cost reassignment has no Holm-supported gain.",
+    "risk_or_note": "Repeated family; archive."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T51.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

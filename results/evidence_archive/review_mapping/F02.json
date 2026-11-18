@@ -1,0 +1,32 @@
+{
+  "id": "F02",
+  "kind": "figure",
+  "original_number": "2",
+  "original_page": "6",
+  "labels": [
+    "fig:cube",
+    "fig:new_economic_mechanisms"
+  ],
+  "caption_latex": "Seven reliability definitions evaluated together under four decision stages and four observed VIX/burden states. Cells show signed matched CE changes (bp per H3 period) to two decimals, with a common K=15 portfolio budget, fixed 6-bp costs and VIX-dependent risk scaling. Total and Downside share one row after verified weight equivalence; both definitions remain in the complete numerical results. Each panel fixes VIX stress and forecast-uncertainty burden; Both denotes Selection + Allocation. A printed 0.00 need not be an exact zero. Positive values favor reliability. Cell colors describe economic magnitude, not significance; temporal and multiplicity-aware comparisons are reported separately in the Appendix.",
+  "source_fragment": "source_exhibits/F02.tex",
+  "source_fragment_sha256": "7651f08ae3da4c1a4e310ba2dc546cf54e05dbdfa88787b3f896432844975e10",
+  "review": {
+    "id": "F02",
+    "type": "figure",
+    "number": 2,
+    "page": 6,
+    "caption": "Seven reliability definitions evaluated together under four decision stages and four observed VIX/burden states. Cells show signed matched CE changes (bp per H3 period) to two decimals, with a common K=15 portfolio budget, fixed 6-bp costs and VIX-dependent risk scaling. Total an",
+    "disposition": "در متن اصلی نگه‌دار",
+    "priority": "P",
+    "insight": "Primary seven-score × four-stage × four observed-state CE map contains positive/negative flips, including Total HH Alloc +.94 versus Both -4.07.",
+    "risk_or_note": "Core figure; do not replace with supporting four-score heatmap; colors not significance."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/40a3548001fa53f0.pdf",
+      "sha256": "40a3548001fa53f0591e749bc32e0e051083b7dc93700307c1efbb28a8eb093e",
+      "original_graphic_reference": "figures/ALL_SEVEN_STAGE_REGIME_CE.pdf"
+    }
+  ]
+}

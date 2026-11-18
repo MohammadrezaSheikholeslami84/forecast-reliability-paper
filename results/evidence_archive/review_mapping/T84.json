@@ -1,0 +1,28 @@
+{
+  "id": "T84",
+  "kind": "table",
+  "original_number": "84",
+  "original_page": "79",
+  "labels": [
+    "tab:core_stress_direct_return",
+    "preserve:block:55"
+  ],
+  "caption_latex": "Direct Return: all seven definitions and four stages. Cumulative net phase return and worst-phase maximum drawdown (percent). Returns average terminal wealth across the three nonoverlapping phases; MDD is the most negative phase drawdown, including initial capital. Positive return and less-negative MDD are preferable. Policy levels are absolute financial outcomes, not matched reliability effects.",
+  "source_fragment": "source_exhibits/T84.tex",
+  "source_fragment_sha256": "b1d31699642c103fa804286d13a11cfcb179b82de55811c3bd462096505e5635",
+  "review": {
+    "id": "T84",
+    "type": "table",
+    "number": 84,
+    "page": 79,
+    "caption": "Direct Return: all seven definitions and four stages. Cumulative net phase return and worst-phase maximum drawdown (percent). Returns average terminal wealth across the three nonoverlapping phases; MDD is the most negative phase drawdown, including initial capital. Positive retur",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Primary Direct Return cumulative return and full-path MDD show drawdown/risk tradeoffs; noncontiguous state MDD is invalid.",
+    "risk_or_note": "One small risk panel for chosen policies, archive complete 7×4 table."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T84.csv",
+  "reported_data_rows": 28,
+  "reported_data_cells": 280
+}

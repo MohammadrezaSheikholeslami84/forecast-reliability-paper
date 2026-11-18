@@ -1,0 +1,28 @@
+{
+  "id": "T76",
+  "kind": "table",
+  "original_number": "76",
+  "original_page": "73",
+  "labels": [
+    "tab:specificity_mean_h3",
+    "preserve:block:133"
+  ],
+  "caption_latex": "Intervals combine temporal and randomly sampled null-path variation, not uncertainty in the mean-of-99 null contrast. Conditional score-reassignment diagnostic: mean H3 return differences, actual policy minus the mean of 99 reassigned-score policies. All differences and confidence limits are H3 basis points. Market states list VIX / uncertainty burden. Fixed cost is 6 bp per H3 observation; turnover cost is 3 bp per one-way target-weight change. Intervals use 2,000 chronological circular-block draws of length 20, selecting one null path per draw, followed by the state mask. Holm correction covers the 30 contrasts within this metric across three policies, two costs and five scopes. Positive ES5 denotes a less negative tail outcome.",
+  "source_fragment": "source_exhibits/T76.tex",
+  "source_fragment_sha256": "fcd3971809758c611b2385079f01ab66c7fe5ab4216c63de190bf0f437b03847",
+  "review": {
+    "id": "T76",
+    "type": "table",
+    "number": 76,
+    "page": 73,
+    "caption": "Intervals combine temporal and randomly sampled null-path variation, not uncertainty in the mean-of-99 null contrast. Conditional score-reassignment diagnostic: mean H3 return differences, actual policy minus the mean of 99 reassigned-score policies. All differences and confidenc",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Mean-return reassignment intervals mix one sampled null-path and market-date variation; no clean mean-of-99 CI.",
+    "risk_or_note": "Keep limitation text, remove most inferential table."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T76.csv",
+  "reported_data_rows": 15,
+  "reported_data_cells": 90
+}

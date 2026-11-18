@@ -1,0 +1,31 @@
+{
+  "id": "F20",
+  "kind": "figure",
+  "original_number": "20",
+  "original_page": "31",
+  "labels": [
+    "fig:main_equity"
+  ],
+  "caption_latex": "Direct Return: all seven definitions and eight fixed references across four stages, 1,566 dates, H3 phase 0, K=15 and fixed 6-bp fees. Policies use seed-average returns. Total/Downside coincide. Gray financial references retain their own forecasts/universes. Pink: COVID; gold: 2022. Complete three-phase metrics appear in the tables.",
+  "source_fragment": "source_exhibits/F20.tex",
+  "source_fragment_sha256": "3031699689835e6faa8d8581c58c8cbf96040d32ff52a64616a7cb0d450fda4c",
+  "review": {
+    "id": "F20",
+    "type": "figure",
+    "number": 20,
+    "page": 31,
+    "caption": "Direct Return: all seven definitions and eight fixed references across four stages, 1,566 dates, H3 phase 0, K=15 and fixed 6-bp fees. Policies use seed-average returns. Total/Downside coincide. Gray financial references retain their own forecasts/universes. Pink: COVID; gold: 20",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Seven-definition phase-0 equity paths vs 8 references have different saved forecasting inputs/opportunity sets.",
+    "risk_or_note": "Misleading as reliability premium; repository."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/b547edaae22a8d11.pdf",
+      "sha256": "b547edaae22a8d11167b4c4e0dd6292f0b95403095752840204a489b4da177b0",
+      "original_graphic_reference": "figures/EQUITY_ALL_SCORES_CORE_BASELINES_DIRECT_RETURN.pdf"
+    }
+  ]
+}

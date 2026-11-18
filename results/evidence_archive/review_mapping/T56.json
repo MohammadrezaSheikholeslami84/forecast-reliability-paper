@@ -1,0 +1,28 @@
+{
+  "id": "T56",
+  "kind": "table",
+  "original_number": "56",
+  "original_page": "64",
+  "labels": [
+    "app:jointLVLB",
+    "preserve:block:76"
+  ],
+  "caption_latex": "Supporting clipped joint-state results for LV/LB ($n=683$). Returns and CE are H3 bp; SR contrasts are descriptive. All $p_H$ values refer to the full 128-cell supporting joint-state CE family. Supporting absolute Sharpe levels are study-specific descriptive summaries, not interchangeable estimates from the separate surface display. No state-filtered drawdown is presented. K=20 for Allocation/Reweight and K=15 for Selection/Both; fixed 6-bp fees. See Table~\\ref{tab:protocol_map}.",
+  "source_fragment": "source_exhibits/T56.tex",
+  "source_fragment_sha256": "dc7bd9d93b784dbf3a79600ae79540e72ba36a48c5434cc70ad20a4495edf16e",
+  "review": {
+    "id": "T56",
+    "type": "table",
+    "number": 56,
+    "page": 64,
+    "caption": "Supporting clipped joint-state results for LV/LB (n = 683). Returns and CE are H3 bp; SR contrasts are descriptive. All pH values refer to the full 128-cell supporting joint-state CE family. Supporting absolute Sharpe levels are study-specific descriptive summaries, not interchan",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting LL state CE results are descriptive and corrected nonconfirmatory.",
+    "risk_or_note": "Keep none of full 4-state matrix in manuscript."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T56.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 320
+}

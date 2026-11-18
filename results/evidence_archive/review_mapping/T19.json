@@ -1,0 +1,27 @@
+{
+  "id": "T19",
+  "kind": "table",
+  "original_number": "19",
+  "original_page": "32",
+  "labels": [
+    "preserve:block:100"
+  ],
+  "caption_latex": "Supporting-model scores: model disagreement (EPI), residual risk (RES), combined risk (TOT), historical error quantile (Q75), and tree-ensemble disagreement (MD). VIX risk scaling: Off means constant risk aversion ($g=0$); On means VIX-aware risk aversion ($g=1$). Secondary HGB: full out-of-sample period ($n=1{,}566$ dates). Mean net three-session return difference (bp) versus the column comparator. Positive values favor the row policy. The alternative-forecast market-burden definition differs from the primary study.",
+  "source_fragment": "source_exhibits/T19.tex",
+  "source_fragment_sha256": "ea88cb3454ea8a98c0693aacd1d3ed0c1d458b711fedc8bc75137403cbd28cfa",
+  "review": {
+    "id": "T19",
+    "type": "table",
+    "number": 19,
+    "page": 32,
+    "caption": "Supporting-model scores: model disagreement (EPI), residual risk (RES), combined risk (TOT), historical error quantile (Q75), and tree-ensemble disagreement (MD). VIX risk scaling: Offmeans constant risk aversion (g = 0); On means VIX-aware risk aversion (g = 1). Secondary HGB: f",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Alternate predictor/ensemble proxies change the meaning of uncertainty (EPI/RES/TOT/Q75/MD).",
+    "risk_or_note": "New model family shifts research question and can confuse seven core definitions."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T19.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 384
+}

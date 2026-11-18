@@ -1,0 +1,31 @@
+{
+  "id": "F35",
+  "kind": "figure",
+  "original_number": "35",
+  "original_page": "53",
+  "labels": [
+    "fig:shuffle_both_readable"
+  ],
+  "caption_latex": "Selection + allocation: actual-minus-mean-reassigned Sharpe; Direct Return, fixed 6 bp, 99 paths and 17 scopes. LL/LH/HL/HH denote VIX/burden; Total/Downside coincide. Positive favors actual. Shared symmetric colors describe magnitude, not significance. Panels continue six outcomes; annotations use two decimals.",
+  "source_fragment": "source_exhibits/F35.tex",
+  "source_fragment_sha256": "8d831d65058c9c900f85c0e1efbb7ee461f2dbced28fae848abe5c1622d5456b",
+  "review": {
+    "id": "F35",
+    "type": "figure",
+    "number": 35,
+    "page": 53,
+    "caption": "Selection + allocation: actual-minus-mean-reassigned Sharpe; Direct Return, fixed 6 bp, 99 paths and 17 scopes. LL/LH/HL/HH denote VIX/burden; Total/Downside coincide. Positive favors actual. Shared symmetric colors describe magni- tude, not significance. Panels continue six outc",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Both actual-vs-reassigned Sharpe heatmap of 99 paths across scopes has no corrected significant result.",
+    "risk_or_note": "Too many cells and fragile null inference."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/1efe77a48293bc46.pdf",
+      "sha256": "1efe77a48293bc46110cbc357cb325fcffae6cbc530f78b58c34564639aa91b1",
+      "original_graphic_reference": "figures/SHUFFLE_READABLE_BOTH.pdf"
+    }
+  ]
+}

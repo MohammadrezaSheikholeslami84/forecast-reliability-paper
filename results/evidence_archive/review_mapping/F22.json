@@ -1,0 +1,31 @@
+{
+  "id": "F22",
+  "kind": "figure",
+  "original_number": "22",
+  "original_page": "44",
+  "labels": [
+    "preserve:block:157"
+  ],
+  "caption_latex": "Gaussian H3 experiment: high VIX and high forecast-uncertainty burden CE effects with $g=1$, rendered with their saved intervals at publication size. Positive point estimates are not significant after correction. Exact intervals and testing-family scope are tabulated in the atlas.",
+  "source_fragment": "source_exhibits/F22.tex",
+  "source_fragment_sha256": "deadf3940f74579e7188a45dcb76870fb58cb5dd4147c55f2af92932b84f58bf",
+  "review": {
+    "id": "F22",
+    "type": "figure",
+    "number": 22,
+    "page": 44,
+    "caption": "Gaussian H3 experiment: high VIX and high forecast-uncertainty burden CE effects with g = 1, rendered with their saved intervals at publication size. Positive point estimates are not significant after correction. Exact intervals and testing-family scope are tabulated in the atlas",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting HH confidence interval figure comes from different clipped four-score K protocol; corrected CE is not significant.",
+    "risk_or_note": "Do not imply primary HH CI."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/2b996990340d3d6c.pdf",
+      "sha256": "2b996990340d3d6cf33ca6a5530332c9ec55a315e8d82404521f7879d94d9083",
+      "original_graphic_reference": "figures/native_HH_CE_intervals.pdf"
+    }
+  ]
+}

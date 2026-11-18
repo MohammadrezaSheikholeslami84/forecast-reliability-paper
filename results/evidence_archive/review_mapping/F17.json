@@ -1,0 +1,32 @@
+{
+  "id": "F17",
+  "kind": "figure",
+  "original_number": "17",
+  "original_page": "29",
+  "labels": [
+    "fig:supp_pnl",
+    "preserve:block:155"
+  ],
+  "caption_latex": "Date-aligned return accounting by forecasted-return allocation, subsequent prediction surprises and incremental turnover costs. Mechanism attribution is descriptive and conditional on the fixed forecasts and candidate sets.",
+  "source_fragment": "source_exhibits/F17.tex",
+  "source_fragment_sha256": "be7dc80b9ecc965933df2d8ec740a3a7aee18f418c0ae13764ed09aa07058078",
+  "review": {
+    "id": "F17",
+    "type": "figure",
+    "number": 17,
+    "page": 29,
+    "caption": "Date-aligned return accounting by forecasted-return allocation, subsequent prediction surprises and incremental turnover costs. Mechanism attribution is descriptive and conditional on the fixed forecasts and candidate sets.",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Date-aligned forecast surprise/turnover attribution is descriptive but secondary to holdings-to-CE decomposition.",
+    "risk_or_note": "Archive if F1/T37 retained."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/383aba453056391a.pdf",
+      "sha256": "383aba453056391a92e9d50b41b0e2395d22106be3718493fcbb06cb82252053",
+      "original_graphic_reference": "figures/F7_Return_Attribution_Baselines_Selection.pdf"
+    }
+  ]
+}

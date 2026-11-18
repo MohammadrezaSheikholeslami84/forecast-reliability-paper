@@ -1,0 +1,27 @@
+{
+  "id": "T18",
+  "kind": "table",
+  "original_number": "18",
+  "original_page": "32",
+  "labels": [
+    "preserve:block:135"
+  ],
+  "caption_latex": "Covariance-matched control differences: Selection; high VIX/high burden; fixed 6-bp costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent covariance-specific significance tests. Full absolute financial metrics and all 17 scopes are retained in the numerical supplement.",
+  "source_fragment": "source_exhibits/T18.tex",
+  "source_fragment_sha256": "f68b044db87a3f4d576fae67eb0010a1543bedb0cf2b0aa5c727842e93c3383c",
+  "review": {
+    "id": "T18",
+    "type": "table",
+    "number": 18,
+    "page": 32,
+    "caption": "Covariance-matched control differences: Selection; high VIX/high burden; fixed 6-bp costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Selection HH outcomes change with covariance estimator even under fixed fees.",
+    "risk_or_note": "Merge into one policy-versus-control robustness table; not separate page."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T18.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

@@ -1,0 +1,28 @@
+{
+  "id": "T62",
+  "kind": "table",
+  "original_number": "62",
+  "original_page": "67",
+  "labels": [
+    "app:vixHIGH_VIX",
+    "preserve:block:81"
+  ],
+  "caption_latex": "Supporting clipped four-score Gaussian H3, K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6-bp fees. High VIX: complete stage-matched CE tests, in H3 bp. The two state panels together form the 64-test CE family. Corresponding mean-return tests use the same paired bootstrap but are not tabulated here.",
+  "source_fragment": "source_exhibits/T62.tex",
+  "source_fragment_sha256": "aa3c16d2c46cbce79a463a7e78b8151ae84105615e51aa3887c57d42627cbd88",
+  "review": {
+    "id": "T62",
+    "type": "table",
+    "number": 62,
+    "page": 67,
+    "caption": "Supporting clipped four-score Gaussian H3, K=20 for Allocation/Reweight and K=15 for Selection/Both, fixed 6- bp fees. High VIX: complete stage-matched CE tests, in H3 bp. The two state panels together form the 64-test CE family. Corresponding mean-return tests use the same paire",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting high-VIX 64-contrast CE tests have Holm correction; no reliable winning rule.",
+    "risk_or_note": "Numerical supporting ledger rather than full manuscript."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T62.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 256
+}

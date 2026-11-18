@@ -1,0 +1,27 @@
+{
+  "id": "T24",
+  "kind": "table",
+  "original_number": "24",
+  "original_page": "34",
+  "labels": [
+    "preserve:block:44"
+  ],
+  "caption_latex": "All seven definitions: Selection + allocation, full OOS, 3-bp one-way target-turnover costs. SR and cumulative return are absolute actual-policy results; differences subtract the mean of 99 conditionally reassigned-score paths. Mean and its difference are H3 bp; cumulative return is percent and its difference is percentage points. Holm adjustments span 280 contrasts per metric across definitions, stages, both fees and five scopes. Total/Downside are separately registered but decision-equivalent; they are not independent economic discoveries. All seven identities are retained in the numerical results.",
+  "source_fragment": "source_exhibits/T24.tex",
+  "source_fragment_sha256": "4fb3893a333e678c0d0e306b11901bf7c5ac031a7ac3e4940519af95f63abe62",
+  "review": {
+    "id": "T24",
+    "type": "table",
+    "number": 24,
+    "page": 34,
+    "caption": "All seven definitions: Selection + allocation, full OOS, 3-bp one-way target-turnover costs. SR and cumulative return are absolute actual-policy results; differences subtract the mean of 99 conditionally reassigned-score paths. Mean and its difference are H3 bp; cumulative return",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Reassignment in Both under turnover fees largely yields nonpositive mean/Sharpe relative to score permutations.",
+    "risk_or_note": "28 related tables of similar family; archive detail."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T24.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

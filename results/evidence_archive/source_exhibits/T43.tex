@@ -1,0 +1,37 @@
+\normalfont\normalsize
+\normalfont\normalsize
+
+\centering\small
+\begin{tabular}{llrrrrrr}
+\toprule
+Reliability score & Stage & \shortstack{Mean return\\(H3 bp)} & Sharpe & Sortino & \shortstack{$\Delta$CE\\(H3 bp)} & \shortstack{$\Delta$ES5\\(H3 bp)} & MDD (\%) \\
+\midrule
+Aleatoric & Selection & 20.86 & 0.925 & 1.412 & -1.87 & \textbf{+18.64} & -31.60 \\
+Aleatoric & Allocation & 22.87 & 0.986 & 1.521 & -0.12 & \textbf{+9.88} & -30.69 \\
+Aleatoric & Both & 20.21 & 0.923 & 1.410 & -2.27 & \textbf{+28.77} & -30.76 \\
+Epistemic & Selection & 22.06 & 0.959 & 1.460 & -0.82 & \textbf{+13.01} & -31.46 \\
+Epistemic & Allocation & 23.40 & 1.000 & 1.544 & \textbf{+0.35} & \textbf{+7.13} & -31.80 \\
+Epistemic & Both & 22.01 & 0.975 & 1.484 & -0.70 & \textbf{+19.15} & -30.78 \\
+Total & Selection & 20.81 & 0.923 & 1.409 & -1.91 & \textbf{+18.64} & -31.60 \\
+Total & Allocation & 22.86 & 0.986 & 1.521 & -0.12 & \textbf{+9.91} & -30.68 \\
+Total & Both & 20.16 & 0.921 & 1.406 & -2.33 & \textbf{+28.75} & -30.82 \\
+Calibrated Q75 & Selection & 20.81 & 0.923 & 1.409 & -1.91 & \textbf{+18.64} & -31.60 \\
+Calibrated Q75 & Allocation & 22.86 & 0.986 & 1.521 & -0.12 & \textbf{+9.91} & -30.68 \\
+Calibrated Q75 & Both & 20.16 & 0.921 & 1.406 & -2.33 & \textbf{+28.75} & -30.82 \\
+Boundary instability & Selection & 21.66 & 0.924 & 1.407 & -1.38 & \textbf{+3.95} & -31.56 \\
+Boundary instability & Allocation & 23.08 & 0.945 & 1.457 & -0.37 & -11.24 & -32.76 \\
+Boundary instability & Both & 21.79 & 0.921 & 1.401 & -1.33 & -0.92 & -31.89 \\
+Downside overprediction & Selection & 20.73 & 0.919 & 1.403 & -1.99 & \textbf{+18.51} & -31.60 \\
+Downside overprediction & Allocation & 22.82 & 0.984 & 1.517 & -0.16 & \textbf{+9.93} & -30.67 \\
+Downside overprediction & Both & 20.12 & 0.920 & 1.404 & -2.36 & \textbf{+28.68} & -30.86 \\
+Membership risk & Selection & 23.22 & 0.976 & 1.507 & +0.00 & +0.00 & -31.73 \\
+Membership risk & Allocation & 23.17 & 0.962 & 1.485 & -0.16 & -4.74 & -32.72 \\
+Membership risk & Both & 23.17 & 0.962 & 1.485 & -0.16 & -4.74 & -32.72 \\
+\bottomrule
+\end{tabular}
+\caption{Harmonized Direct Return economic results: K=15, fixed 6-bp cost, VIX risk scaling disabled, 1,566 dates and three seeds. Mean H3 and CE/ES5 differences are in basis points. Deltas use each score's own no-reliability control. Sortino uses zero-target downside deviation; MDD is the worst chronological H3 phase drawdown including initial capital. Bold denotes favorable positive paired effects, not statistical significance. Gaussian-score policies clip normalized uncertainty; decision-score policies do not. Cross-family rankings therefore do not isolate score definition alone.}
+\label{tab:harmonized_return}
+
+\label{preserve:block:62}
+\par
+\par

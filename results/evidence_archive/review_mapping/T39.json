@@ -1,0 +1,28 @@
+{
+  "id": "T39",
+  "kind": "table",
+  "original_number": "39",
+  "original_page": "41",
+  "labels": [
+    "tab:app_cmp_covid",
+    "preserve:block:94"
+  ],
+  "caption_latex": "VIX risk scaling: Off means constant risk aversion ($g=0$); On means VIX-aware risk aversion ($g=1$). Supporting clipped four-score Gaussian H3: COVID crash (24 dates) ($n=24$). Mean net three-session return difference (bp) versus the column comparator. Positive values favor the row policy. Financial benchmarks are common-date comparisons, not controlled uncertainty effects. Fixed 6-bp fees; K=20 for Allocation/Reweight and K=15 for Selection/Both. Rows retain their stated $g$ and three-seed aggregation; see Table~\\ref{tab:protocol_map}.",
+  "source_fragment": "source_exhibits/T39.tex",
+  "source_fragment_sha256": "deb77237e4dce2408f8022e4a79b0fc73a68e15e6ce60413f110d9713a5fc465",
+  "review": {
+    "id": "T39",
+    "type": "table",
+    "number": 39,
+    "page": 41,
+    "caption": "VIX risk scaling: Offmeans constant risk aversion (g = 0); On means VIX-aware risk aversion (g = 1). Supporting clipped four-score Gaussian H3: COVID crash (24 dates) (n = 24). Mean net three-session return difference (bp) versus the column comparator. Positive values favor the r",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting acute COVID window has only 24 dates and different comparator settings.",
+    "risk_or_note": "Too sparse for tail or regime generalization; archive, mention nonindependence with 2020."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T39.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 384
+}

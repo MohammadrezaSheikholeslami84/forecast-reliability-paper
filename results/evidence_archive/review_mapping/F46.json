@@ -1,0 +1,33 @@
+{
+  "id": "F46",
+  "kind": "figure",
+  "original_number": "46",
+  "original_page": "86",
+  "labels": [
+    "preserve:block:159",
+    "app:sharpe1",
+    "preserve:block:73"
+  ],
+  "caption_latex": "Absolute H3 phase-Sharpe surface for the supporting four-score study ($g=1$), rendered from the saved native Sharpe values. Rows are definition--placement pairs; columns are the four native market states. Colors and cell annotations show absolute Sharpe, not policy--control differences. All 64 absolute values are annotated to three decimals; this supporting study uses clipped scores and stage-specific candidate budgets. These absolute levels are study-specific descriptive summaries, not interchangeable estimates from the supporting inferential tables. These levels do not replace the matched CE or interaction tests; the $g=0$ CE contrasts appear in Table~\\ref{app:delta_ce0}.",
+  "source_fragment": "source_exhibits/F46.tex",
+  "source_fragment_sha256": "d0b7adb6991ac6aad395816bc9b5bc1460f62d3ad9a881bec0dfa56e78b7724c",
+  "review": {
+    "id": "F46",
+    "type": "figure",
+    "number": 46,
+    "page": 86,
+    "caption": "Absolute H3 phase-Sharpe surface for the supporting four-score study (g = 1), rendered from the saved native Sharpe values. Rows are definition–placement pairs; columns are the four native market states. Colors and cell annotations show absolute Sharpe, not policy–control differe",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting four-score absolute Sharpe surface over four states is not a matched ΔCE map.",
+    "risk_or_note": "Repo, avoid best-state misleading visual."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "assets": [
+    {
+      "file": "figures/f44ede6d039bec42.pdf",
+      "sha256": "f44ede6d039bec4227360744f2fd230601495a91663839a5a2da92359d986224",
+      "original_graphic_reference": "figures/primary_sharpe_surface.pdf"
+    }
+  ]
+}

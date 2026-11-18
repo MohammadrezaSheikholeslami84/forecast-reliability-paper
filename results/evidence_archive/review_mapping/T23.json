@@ -1,0 +1,27 @@
+{
+  "id": "T23",
+  "kind": "table",
+  "original_number": "23",
+  "original_page": "34",
+  "labels": [
+    "preserve:block:39"
+  ],
+  "caption_latex": "All seven definitions: Reweighting, full OOS, fixed 6-bp costs. SR and cumulative return are absolute actual-policy results; differences subtract the mean of 99 conditionally reassigned-score paths. Mean and its difference are H3 bp; cumulative return is percent and its difference is percentage points. Holm adjustments span 280 contrasts per metric across definitions, stages, both fees and five scopes. Total/Downside are separately registered but decision-equivalent; they are not independent economic discoveries. All seven identities are retained in the numerical results.",
+  "source_fragment": "source_exhibits/T23.tex",
+  "source_fragment_sha256": "7da1cc9051cabe2cfca61dc54105faf38cc6f148d93eb69e5f97adcdc083bb4c",
+  "review": {
+    "id": "T23",
+    "type": "table",
+    "number": 23,
+    "page": 34,
+    "caption": "All seven definitions: Reweighting, full OOS, fixed 6-bp costs. SR and cumulative return are absolute actual-policy results; differences subtract the mean of 99 conditionally reassigned-score paths. Mean and its difference are H3 bp; cumulative return is percent and its differenc",
+    "disposition": "ادغام/خلاصه کن",
+    "priority": "S",
+    "insight": "Epistemic/Reweight actual-minus-reassigned +.021 Sharpe and +4.20 pp cumulative return; corrected p-values remain 1.",
+    "risk_or_note": "Keep one combined specificity summary; do not claim significance."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T23.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

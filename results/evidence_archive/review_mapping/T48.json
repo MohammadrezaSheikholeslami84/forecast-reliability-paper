@@ -1,0 +1,28 @@
+{
+  "id": "T48",
+  "kind": "table",
+  "original_number": "48",
+  "original_page": "60",
+  "labels": [
+    "app:eraCOVID24",
+    "preserve:block:85"
+  ],
+  "caption_latex": "Supporting clipped four-score Gaussian H3: COVID crash, 20 February--24 March 2020; all real uncertainty policies plus the two distinct no-$U$ controls per gate. Return is mean terminal H3-sleeve wealth growth, reset at window start; not daily NAV. Windows select signal dates, so a position may exit after the final signal date. SR fields are marked \\textsc{n.c.} because the short-window protocol did not define a comparable Sharpe estimate; no new year/event significance tests are asserted. K=20 for Allocation/Reweight and K=15 for Selection/Both; fixed 6-bp fees. See Table~\\ref{tab:protocol_map}.",
+  "source_fragment": "source_exhibits/T48.tex",
+  "source_fragment_sha256": "05b765507ad53c4111297497375bc23850753625a1e2147b334ef53f912d9bc7",
+  "review": {
+    "id": "T48",
+    "type": "table",
+    "number": 48,
+    "page": 60,
+    "caption": "Supporting clipped four-score Gaussian H3: COVID crash, 20 February–24 March 2020; all real uncertainty policies plus the two distinct no-U controls per gate. Return is mean terminal H3-sleeve wealth growth, reset at window start; not daily NAV. Windows select signal dates, so a ",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting COVID 24-date absolute growth and MDD can change with gate, but is short and partly nested in 2020.",
+    "risk_or_note": "Not independent confirmation; archive."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T48.csv",
+  "reported_data_rows": 36,
+  "reported_data_cells": 324
+}

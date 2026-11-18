@@ -1,0 +1,27 @@
+{
+  "id": "T73",
+  "kind": "table",
+  "original_number": "73",
+  "original_page": "72",
+  "labels": [
+    "preserve:block:136"
+  ],
+  "caption_latex": "Covariance-matched control differences: Allocation; high VIX/high burden; fixed 6-bp costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independent covariance-specific significance tests. Full absolute financial metrics and all 17 scopes are retained in the numerical supplement.",
+  "source_fragment": "source_exhibits/T73.tex",
+  "source_fragment_sha256": "262b0e0d1c1d0e2bcfb496e5f5c9280aeea2cbce3736199acfdde5018c68c467",
+  "review": {
+    "id": "T73",
+    "type": "table",
+    "number": 73,
+    "page": 72,
+    "caption": "Covariance-matched control differences: Allocation; high VIX/high burden; fixed 6-bp costs. Each covariance estimator is used for both the policy and its own no-stock-reliability control. Mean-return differences are H3 bp. These are descriptive sensitivity results, not independen",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "HH Allocation covariance dependence confirms optimizer response varies with risk model.",
+    "risk_or_note": "Merge key cells into one combined robustness panel."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T73.csv",
+  "reported_data_rows": 7,
+  "reported_data_cells": 63
+}

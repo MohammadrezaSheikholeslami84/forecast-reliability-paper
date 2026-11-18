@@ -1,0 +1,28 @@
+{
+  "id": "T16",
+  "kind": "table",
+  "original_number": "16",
+  "original_page": "31",
+  "labels": [
+    "tab:rank",
+    "preserve:block:27"
+  ],
+  "caption_latex": "Historical, \\emph{descriptive} comparison of 5,846 searched portfolio configurations, \\emph{not} a matched target ablation. ``Avg. Sharpe'' averages the configurations in each row; ``Configs. above MVO'' counts those exceeding that family's historical mean--variance reference, not a significance test. Rank-to-return maps the rank output to cardinal returns; raw-score mapping calibrates the rank-trained network's unranked head. Horizons, estimators and allocation protocols differ; the Gaussian H3 results are from a separate experiment.",
+  "source_fragment": "source_exhibits/T16.tex",
+  "source_fragment_sha256": "cf9580f65b1d8d72b865a0c6dcd2ce85f49c1909b432fa31aed7aec9924d6184",
+  "review": {
+    "id": "T16",
+    "type": "table",
+    "number": 16,
+    "page": 31,
+    "caption": "Historical, descriptive comparison of 5,846 searched portfolio configurations, not a matched target ablation. “Avg. Sharpe” averages the configurations in each row; “Configs. above MVO” counts those exceeding that family’s historical mean– variance reference, not a significance t",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "5,846 historical searched configurations reflect exploration, not a matched forecast-target experiment.",
+    "risk_or_note": "High multiple-selection/data-snooping risk; not central."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T16.csv",
+  "reported_data_rows": 6,
+  "reported_data_cells": 24
+}

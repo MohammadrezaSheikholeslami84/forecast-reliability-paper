@@ -1,0 +1,28 @@
+{
+  "id": "T54",
+  "kind": "table",
+  "original_number": "54",
+  "original_page": "63",
+  "labels": [
+    "app:jointHVHB",
+    "preserve:block:79"
+  ],
+  "caption_latex": "Supporting clipped joint-state results for HV/HB ($n=255$). Returns and CE are H3 bp; SR contrasts are descriptive. All $p_H$ values refer to the full 128-cell supporting joint-state CE family. Supporting absolute Sharpe levels are study-specific descriptive summaries, not interchangeable estimates from the separate surface display. No state-filtered drawdown is presented. K=20 for Allocation/Reweight and K=15 for Selection/Both; fixed 6-bp fees. See Table~\\ref{tab:protocol_map}.",
+  "source_fragment": "source_exhibits/T54.tex",
+  "source_fragment_sha256": "a7479e0165b3710dbd5f0a653d04892c119861d8cfcff2662db8145bae2aee08",
+  "review": {
+    "id": "T54",
+    "type": "table",
+    "number": 54,
+    "page": 63,
+    "caption": "Supporting clipped joint-state results for HV/HB (n = 255). Returns and CE are H3 bp; SR contrasts are descriptive. All pH values refer to the full 128-cell supporting joint-state CE family. Supporting absolute Sharpe levels are study-specific descriptive summaries, not interchan",
+    "disposition": "جزئیات را به مخزن منتقل کن",
+    "priority": "R",
+    "insight": "Supporting HH definition×stage CE contrasts lack adjusted confirmatory significance.",
+    "risk_or_note": "Do not use to validate primary HH maxima."
+  },
+  "protocol": "Caption and exact source fragment are authoritative; never pool differentK/g/cost/target/score transformations.",
+  "numeric_ledger": "tables/T54.csv",
+  "reported_data_rows": 32,
+  "reported_data_cells": 320
+}
