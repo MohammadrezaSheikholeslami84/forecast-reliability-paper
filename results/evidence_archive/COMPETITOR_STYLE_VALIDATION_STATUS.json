@@ -1,0 +1,19 @@
+{
+  "status": "PASS_COMPUTATION_VALIDATION_PENDING",
+  "source_hashes": {
+    "PRIMARY_DATE_SEED_MEAN_RETURNS.parquet": "ddcc15e4ecfa5cc4c948fc9ca4576f5ac30099bd82aafdc811a38b5351688a75",
+    "OFFICIAL_CLOCK_PHASE_AND_STATES.csv": "a98e5b4acaf3f3ea03d32cd05b361cb8a8e1cd0ee43e2dab90e2f43d2da27190"
+  },
+  "error_ledger_sha256": "c7a4e264542785a43288c21640e50116187da66eee783aa608e3fd77cb0ee502",
+  "direct_return_rows": 657720,
+  "daily_diagnostic_rows": 10962,
+  "registered_SPA_paths": 28,
+  "studentized_SPA_paths": 27,
+  "diagnostic_primary_endpoints": 140,
+  "diagnostic_sensitivity_rows": 420,
+  "HAC_primary_lag": 20,
+  "undefined_seed_correlations": 0,
+  "not_DSR": true,
+  "not_new_holdout": true,
+  "elapsed_seconds": 37.94082479993813
+}

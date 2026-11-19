@@ -1,0 +1,13 @@
+# Competitor audit and implementation boundary
+
+The supplied Annals of Operations Research PDF contains49pages. It already reports economic diagnostics, temporal financial inference, sector exposures and Carhart factor attribution. Our contribution must therefore not be described as the first economic analysis absent from that study. The specific extension is the common-forecast Definition × Decision Stage × Observed State design, decision-equivalence checks and removed/added/retained holdings-to-utility accounting.
+
+The competitor reports non-rejecting strategy-set SPA(p0.2883) despite favorable configuration-level intervals. Our separate strategy-set SPA is also non-rejecting(p0.636at20signal-dateblocks,0.606at126). These p-values are not cross-paper performance rankings: universes,forecast models,monthly versusH3horizons,rfconventions,costs andcomparison families differ.
+
+New date-level error inference confirms useful forecast-error ordering for dispersion scores, without establishing portfolio-return superiority. Total mean daily cross-sectional Spearman is0.253; retaining the lowest-score75%reduces MAE by27.52H3bp relative to expected equal-cardinality random retention. Both survive140-test Holm adjustment, including long60/126lag checks. The retention experiment is a forecast diagnostic; it is not the MVO Selection operator, and retaining5of20cannot satisfy a10%cap. Membership/Boundary target decision stability and are not monotone absolute-error proxies.
+
+CVaR95 in the competitor is a positive loss; our ES5is signed worst-tail return. Their Sharpe/Sortino use excess returns, ours retain the explicitly declared zero-risk-free convention. Their turnover is drift-adjusted; our supporting target-weight turnover is a different execution assumption. Their optimizer risk-aversion sweep is not our unchanged-path CE preference sensitivity. These distinctions are preserved rather than claiming identical replications.
+
+The source search found an old dailyMTM summary with different policy labels and a point-in-time feature manifest for anH1/rank/aggregate-intraday design. Neither establishes the exact frozen GaussianH3primary daily reconstruction. No matched Carhartalpha was estimated. The optional gate requires a source-bound dailyMTM reconstruction receipt, all105uniquephase-path checks, validated monthly portfolio returns and monthly factors before fitting. DA/TBS cannot be recovered from unsigned errors. No extra dropout-rate or ensemble training was run merely to copy the competitor's monthly model design.
+
+All feasible new calculations use saved local primary outputs onCPU. No Kaggle submission, new forecaster training or altered numerical tolerance is represented as completed.

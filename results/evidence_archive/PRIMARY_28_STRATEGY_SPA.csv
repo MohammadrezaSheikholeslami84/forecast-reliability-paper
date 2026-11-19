@@ -1,0 +1,5 @@
+block_dates,replications,registered_paths,nonzero_studentized_paths,consistent_p,lower_p,upper_p,null,not_DSR
+20,9999,28,27,0.635963596359636,0.378037803780378,0.6685668566856686,No registered policy has a positive expected net H3 return differential versus matched control,True
+6,9999,28,27,0.6044604460446045,0.354035403540354,0.6434643464346435,No registered policy has a positive expected net H3 return differential versus matched control,True
+12,9999,28,27,0.6000600060006,0.3525352535253525,0.6388638863886389,No registered policy has a positive expected net H3 return differential versus matched control,True
+126,9999,28,27,0.6058605860586058,0.35813581358135815,0.6526652665266527,No registered policy has a positive expected net H3 return differential versus matched control,True

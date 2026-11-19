@@ -1,0 +1,14 @@
+{
+  "status": "PASS_INDEPENDENT_EXTRA_ECONOMIC_VALIDATION",
+  "eligible_endpoints_checked": 616,
+  "maximum_absolute_level_or_difference_error": 6.217248937900877e-14,
+  "explicit_not_comparable": 224,
+  "reported_master_rows": 840,
+  "sensitivity_interval_rows": 1848,
+  "primary_rejections": 52,
+  "beneficial_labels": 41,
+  "adverse_labels": 11,
+  "all_primary_rejections_block_stable": true,
+  "only_supported_metric": "annualized_volatility",
+  "source_regimes": "LOCKED_PRIMARY_RETURN_PANEL_683_479_109_255_NOT_OLDER_NATIVE_CLOCK_BURDEN"
+}

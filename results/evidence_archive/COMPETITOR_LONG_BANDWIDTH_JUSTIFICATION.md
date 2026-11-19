@@ -1,0 +1,3 @@
+# Additional long-bandwidth robustness, before execution
+
+The competitor uses circular six-month blocks and three monthly HAC lags. Our daily-signal H3 frequency differs. Retain primary20-date choices unchanged and additionally examine a126-signal-date (approximately six trading months) SPA block. Reuse the three already computed SPA rows; compute only the missing126-date row. For existing date-level error diagnostics, add60- and126-lag HAC sensitivities to the already computed6/12/20-lag results. This is a disclosed post-inspection robustness extension, not a new holdout, changed primary specification or opportunity to select significance. No neural training, reoptimization or downloads are needed.

@@ -1,0 +1,16 @@
+{
+  "status": "PASS_INDEPENDENT_COMPETITOR_STYLE_VALIDATION",
+  "HAC_rows_checked": 140,
+  "HAC_sensitivity_rows": 700,
+  "max_mean_or_SE_discrepancy": 1.4210854715202004e-14,
+  "curve_points_reconciled": 350,
+  "max_curve_discrepancy": 8.526512829121202e-14,
+  "SciPy_seed_cross_sections_checked": 84,
+  "SPA_standard_implementation": "arch.bootstrap.SPA",
+  "arch_package": "9.0.0",
+  "SPA_all_four_blocks_nonrejecting": true,
+  "registered_SPA_models": 28,
+  "exact_zero_structural_nulls": 1,
+  "derived_raw_input_bytes": 5304646,
+  "not_DSR": true
+}

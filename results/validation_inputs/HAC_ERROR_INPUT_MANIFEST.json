@@ -1,0 +1,7 @@
+{
+  "derived_file": "R21_DIRECT_RETURN_ERROR_SCORE_LEDGER.parquet",
+  "bytes": 5304646,
+  "sha256": "02f49a3b8ee2d03739e3fbf49ee3840f55e7334ac8336c847ee005ed408dca6f",
+  "original_error_ledger_sha256": "c7a4e264542785a43288c21640e50116187da66eee783aa608e3fd77cb0ee502",
+  "derivation": "Exact DIRECT_RETURN row filter, same10columns; anonymous metadata reset; no numerical transformation"
+}
