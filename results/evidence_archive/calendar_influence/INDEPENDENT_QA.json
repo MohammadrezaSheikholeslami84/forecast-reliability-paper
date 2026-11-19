@@ -1,0 +1,11 @@
+{
+  "status": "PASS_DESCRIPTIVE_INFLUENCE_AUDIT",
+  "source_sha256": "ddcc15e4ecfa5cc4c948fc9ca4576f5ac30099bd82aafdc811a38b5351688a75",
+  "all_endpoints": 2520,
+  "direct_stage_endpoints": 90,
+  "original_primary_points_reconciled": 280,
+  "independent_tail_checks": 90,
+  "new_p_values": false,
+  "new_models_or_optimizer_runs": 0,
+  "history": "Previously inspected 2019\u20132025; not an independent holdout."
+}
