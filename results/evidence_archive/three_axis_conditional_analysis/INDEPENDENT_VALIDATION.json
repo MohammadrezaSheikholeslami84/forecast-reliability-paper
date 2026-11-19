@@ -1,0 +1,15 @@
+{
+  "status": "PASS_INDEPENDENT_VALIDATION",
+  "tests": 18,
+  "baseline_points": 280,
+  "state_cells": 112,
+  "conditional_contrasts": 1344,
+  "descriptive_interactions": 4032,
+  "focused_endpoints": 26,
+  "sensitivity_endpoints": 78,
+  "independent_bootstrap_vectors_checked": 9,
+  "maximum_point_error_bp": 4.156675004196586e-13,
+  "maximum_interaction_error_bp": 5.559996907322784e-13,
+  "all_9999_draws_finite_each_length": true,
+  "prior_evidence_unchanged": true
+}

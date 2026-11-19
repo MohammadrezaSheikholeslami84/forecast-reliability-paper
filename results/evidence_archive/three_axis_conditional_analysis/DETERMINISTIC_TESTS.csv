@@ -1,0 +1,19 @@
+test,status,detail
+Date alignment,PASS,All35 paths share the same1566 dates
+Seed averaging,PASS,Seeds84210/11/12 averaged once within date before metrics
+Fixed6bp costs,PASS,Every primary path pays fixed0.0006 perH3 return
+Matched controls,PASS,Each contrast uses its own definition-matched frozen control
+State counts,PASS,Unclassified40dates retained only inALL
+Exact-weight equivalence,PASS,"All actual policy/control weights compared, tolerance1e-12; not deduced from rounded metrics"
+Structural null,PASS,Membership Selection remains matched-control null in every scope
+Conditional contrast completeness/sign symmetry,PASS,336definition/168stage/168state contrasts per metric; reverse sign verified
+Interaction algebra/completeness,PASS,Independently expanded all two-way and true eight-term three-way interactions
+Metric units/focused point estimates,PASS,Metrics computed in return units before multiplying by10000; gamma2CE uses population variance
+Romano-Wolf independent block10,PASS,"Centered roots, fixed bootstrapSE,26labels retained, two-sided common-draw stepdown"
+Pointwise interval block10,PASS,Basic95pointwise intervals independently checked; not simultaneous intervals
+Romano-Wolf independent block20,PASS,"Centered roots, fixed bootstrapSE,26labels retained, two-sided common-draw stepdown"
+Pointwise interval block20,PASS,Basic95pointwise intervals independently checked; not simultaneous intervals
+Romano-Wolf independent block40,PASS,"Centered roots, fixed bootstrapSE,26labels retained, two-sided common-draw stepdown"
+Pointwise interval block40,PASS,Basic95pointwise intervals independently checked; not simultaneous intervals
+Shared bootstrap indices,PASS,Independent raw-path recomputation agrees for3whole26-endpoint draw vectors per length
+Accepted old evidence immutable,PASS,All19preexisting source artifacts remain hash-identical
