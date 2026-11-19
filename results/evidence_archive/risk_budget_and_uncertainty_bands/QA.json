@@ -1,0 +1,9 @@
+{
+  "status": "PASS_ALL_CE_IDENTITIES",
+  "cells": 1120,
+  "portfolio_reconciliations": 224,
+  "new_models_or_optimizers": 0,
+  "previous_weights_changed": false,
+  "primary_CE2_points_reconciled": 140,
+  "max_primary_error_bp": 6.394884621840902e-14
+}

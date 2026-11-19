@@ -1,0 +1,13 @@
+{
+  "experiment": "EX_ANTE_RISK_BUDGET_ONLY_CONTROL",
+  "status_at_registration": "NOT_STARTED",
+  "policies": [["EPISTEMIC", "POST_ALLOCATION"], ["TOTAL", "BOTH"]],
+  "protocol": "Frozen primary Direct Return H3, 1566 signal dates, 26 folds, three seeds, original market states, 20 candidates, K15 eligibility, long-only/full investment, cap0.1, past126-session LedoitWolf covariance, fixed6bp.",
+  "control": "Maximize unadjusted predicted return over original top15 forecast names, constrained by the actual policy's ex-ante covariance variance ceiling. No stock-level reliability score enters the control. The scalar risk budget is inherited from the reliability policy, so this is a mechanism diagnostic and NOT a wholly reliability-free strategy.",
+  "matching": "Ex-ante variance must differ by at most1% relative from the policy budget. This substantive matching criterion is separate from numerical tolerances. Covariance and forecasts alone determine matching; future outcomes never determine acceptance.",
+  "solver": {"name":"CLARABEL", "tol_gap_abs":1e-9, "tol_gap_rel":1e-9, "tol_feas":1e-9, "max_iter":200},
+  "validation": {"weight_bound_absolute":1e-8, "sum_weight_absolute":1e-8, "variance_relative_violation":1e-6, "variance_absolute_violation":1e-12},
+  "infeasibility": "Preserve constraints. Report INFEASIBLE_RISK_BUDGET, NUMERICAL_FAILURE or RISK_CEILING_NOT_BINDING separately. Never replace failed controls with fabricated returns. Compare only dates for which all three seeds pass, and disclose scope coverage.",
+  "inference": {"family": "EXPLORATORY_RISK_BUDGET_12", "scopes":["ALL","LOW_VIX_LOW_BURDEN","HIGH_VIX_HIGH_BURDEN"], "metrics":["ce_gamma2","es5"], "draws":9999, "block_lengths":[10,20,40], "multiplicity":"joint two-sided Romano-Wolf over12 endpoints at each block length", "minimum_original_scope_dates":50, "nonestimable":"If any draw has no matched state observations, close that inference gate; discard no draws."},
+  "publication": "Preserve every result/status in the evidence archive. Add a main-paper summary only if it supplies a material economic insight. Favorable, adverse and insignificant endpoints use identical reporting rules. No holdout, causal identification or increased-Sharpe claim is implied."
+}

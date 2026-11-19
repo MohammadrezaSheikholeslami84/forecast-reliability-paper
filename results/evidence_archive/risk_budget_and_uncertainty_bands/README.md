@@ -1,0 +1,11 @@
+# Risk-budget-only control experiment
+
+The CPU experiment was executed locally using the exact saved primary inputs. No Kaggle training/retraining or duplicate remote run was needed. All 9,396 controls were attempted; 7,061 matched stock-weight solutions pass independent checks. All 2,266 infeasible Total budgets are independently certified by lower bounds from a separate convex minimum-variance problem. No constraints or tolerances were relaxed.
+
+The predeclared joint 12-endpoint inference gate is closed: Total Both HH retains only24 all-three-seed matched dates, below the preregistered50 minimum. Other endpoints are marked NOT_TESTED_FAMILY_GATE_CLOSED, not silently re-tested in a smaller family. No new p-values are reported. The new experiment is not inserted into the main paper as an established economic gain. Original paper results remain unchanged.
+
+Downloads: Risk_Budget_Only_Control.ipynb is an anonymous, standalone English Kaggle notebook. Attach a private Kaggle Dataset containing the extracted RISK_BUDGET_KAGGLE_INPUTS.zip; GPU and Internet off. It uses numpy, pandas and cvxpy/CLARABEL. Input hash verification and output locks prevent ambiguous input reuse or simultaneous runs. Running it again is optional because local results already exist.
+
+Results/ALL_9396_CONTROL_STATUSES.csv preserves every matched, infeasible, numerical-failure and nonbinding status. Results/ALL_12_ENDPOINTS.csv contains descriptive points, matching coverage and honest inference status. Results/MIN_VARIANCE_INFEASIBILITY_CERTIFICATES.csv supplies dual lower bounds for the infeasible budgets. The budget is inherited from the original policy, so the control omits stock-level Reliability but is not wholly Reliability-free.
+
+Separately, uncertainty_band_atlas/ALL_1120_WEIGHT_AND_ECONOMIC_QUINTILE_CELLS.csv completes all7 original/new definitions ×4 placements ×8 scopes ×5 uncertainty bands, using already accepted stock ledgers. Includes weight changes, removal/promotion, gross-PnL and CE contributions. All224 CE accounting identities and140 original primary CE estimates reconcile. Bands are relative uncertainty ranks, not calibrated Reliability probabilities or standalone portfolio performance.

@@ -1,0 +1,137 @@
+{
+  "status": "INFERENCE_GATE_CLOSED_COVERAGE",
+  "rows": [
+    {
+      "measure": "EPISTEMIC",
+      "stage": "POST_ALLOCATION",
+      "scope": "ALL",
+      "metric": "ce_gamma2",
+      "n_matched_dates": 1520,
+      "n_original_scope_dates": 1566,
+      "coverage": 0.9706257982120051,
+      "delta_bp": 0.8673870616269933,
+      "inference_status": "NOT_TESTED_FAMILY_GATE_CLOSED"
+    },
+    {
+      "measure": "EPISTEMIC",
+      "stage": "POST_ALLOCATION",
+      "scope": "ALL",
+      "metric": "es5",
+      "n_matched_dates": 1520,
+      "n_original_scope_dates": 1566,
+      "coverage": 0.9706257982120051,
+      "delta_bp": 4.173297067410486,
+      "inference_status": "NOT_TESTED_FAMILY_GATE_CLOSED"
+    },
+    {
+      "measure": "EPISTEMIC",
+      "stage": "POST_ALLOCATION",
+      "scope": "LOW_VIX_LOW_BURDEN",
+      "metric": "ce_gamma2",
+      "n_matched_dates": 665,
+      "n_original_scope_dates": 683,
+      "coverage": 0.9736456808199122,
+      "delta_bp": 1.149621274817022,
+      "inference_status": "NOT_TESTED_FAMILY_GATE_CLOSED"
+    },
+    {
+      "measure": "EPISTEMIC",
+      "stage": "POST_ALLOCATION",
+      "scope": "LOW_VIX_LOW_BURDEN",
+      "metric": "es5",
+      "n_matched_dates": 665,
+      "n_original_scope_dates": 683,
+      "coverage": 0.9736456808199122,
+      "delta_bp": -0.3110060470852549,
+      "inference_status": "NOT_TESTED_FAMILY_GATE_CLOSED"
+    },
+    {
+      "measure": "EPISTEMIC",
+      "stage": "POST_ALLOCATION",
+      "scope": "HIGH_VIX_HIGH_BURDEN",
+      "metric": "ce_gamma2",
+      "n_matched_dates": 244,
+      "n_original_scope_dates": 255,
+      "coverage": 0.9568627450980393,
+      "delta_bp": 1.4387333928989574,
+      "inference_status": "NOT_TESTED_FAMILY_GATE_CLOSED"
+    },
+    {
+      "measure": "EPISTEMIC",
+      "stage": "POST_ALLOCATION",
+      "scope": "HIGH_VIX_HIGH_BURDEN",
+      "metric": "es5",
+      "n_matched_dates": 244,
+      "n_original_scope_dates": 255,
+      "coverage": 0.9568627450980393,
+      "delta_bp": 17.343657259508287,
+      "inference_status": "NOT_TESTED_FAMILY_GATE_CLOSED"
+    },
+    {
+      "measure": "TOTAL",
+      "stage": "BOTH",
+      "scope": "ALL",
+      "metric": "ce_gamma2",
+      "n_matched_dates": 355,
+      "n_original_scope_dates": 1566,
+      "coverage": 0.22669220945083013,
+      "delta_bp": -0.9901792623800585,
+      "inference_status": "NOT_TESTED_FAMILY_GATE_CLOSED"
+    },
+    {
+      "measure": "TOTAL",
+      "stage": "BOTH",
+      "scope": "ALL",
+      "metric": "es5",
+      "n_matched_dates": 355,
+      "n_original_scope_dates": 1566,
+      "coverage": 0.22669220945083013,
+      "delta_bp": 0.7027844302749664,
+      "inference_status": "NOT_TESTED_FAMILY_GATE_CLOSED"
+    },
+    {
+      "measure": "TOTAL",
+      "stage": "BOTH",
+      "scope": "LOW_VIX_LOW_BURDEN",
+      "metric": "ce_gamma2",
+      "n_matched_dates": 172,
+      "n_original_scope_dates": 683,
+      "coverage": 0.2518301610541728,
+      "delta_bp": -1.1146900833822107,
+      "inference_status": "NOT_TESTED_FAMILY_GATE_CLOSED"
+    },
+    {
+      "measure": "TOTAL",
+      "stage": "BOTH",
+      "scope": "LOW_VIX_LOW_BURDEN",
+      "metric": "es5",
+      "n_matched_dates": 172,
+      "n_original_scope_dates": 683,
+      "coverage": 0.2518301610541728,
+      "delta_bp": 1.3319238863256784,
+      "inference_status": "NOT_TESTED_FAMILY_GATE_CLOSED"
+    },
+    {
+      "measure": "TOTAL",
+      "stage": "BOTH",
+      "scope": "HIGH_VIX_HIGH_BURDEN",
+      "metric": "ce_gamma2",
+      "n_matched_dates": 24,
+      "n_original_scope_dates": 255,
+      "coverage": 0.09411764705882353,
+      "delta_bp": 2.052934008641197,
+      "inference_status": "NOT_ESTIMABLE_INSUFFICIENT_MATCHES"
+    },
+    {
+      "measure": "TOTAL",
+      "stage": "BOTH",
+      "scope": "HIGH_VIX_HIGH_BURDEN",
+      "metric": "es5",
+      "n_matched_dates": 24,
+      "n_original_scope_dates": 255,
+      "coverage": 0.09411764705882353,
+      "delta_bp": 0.2344489627650881,
+      "inference_status": "NOT_ESTIMABLE_INSUFFICIENT_MATCHES"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS_INDEPENDENT_MATCH_VALIDATION",
+  "matched_weight_checks": 7061,
+  "infeasible_cases": 2266,
+  "dual_bound_certificates": 2266,
+  "uncertified_cases": 0,
+  "errors": [],
+  "inference_gate": "CLOSED_UNCHANGED_TOTAL_HH_HAS_24_MATCHED_DATES_BELOW_50",
+  "all_results_preserved": true,
+  "elapsed_seconds": 207.95314574241638
+}
