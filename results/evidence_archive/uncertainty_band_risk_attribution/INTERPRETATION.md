@@ -1,0 +1,11 @@
+# Joint interpretation of weights, return and risk
+
+The figure uses the frozen primary Direct Return H3 policy, original255 HH dates, three-seed averaging and fixed6bp fees. Band1 is the20% of candidates with lowest uncertainty; band5 is the highest20%. These are cross-sectional ranks, not calibrated confidence probabilities. Baseline and policy share the same within-date stock-group assignment. A positive weight shift is an allocation increase, not necessarily a performance gain.
+
+Panel A: change in total portfolio weight assigned to each band, in percentage points. Panel B: contribution to mean H3 policy-minus-control return, in basis points. Panel C: minus Cov(band return difference, policy+control return), at CE risk aversion2; positive means relief from the variance penalty. Its sum is2.4108bp, not a change in annualized volatility. Panel D: band policy PnL averaged on policy worst5% dates minus band control PnL on control worst5% dates. Positive means a contribution to ES5 improvement. Tail membership can change, so this is accounting attribution, not an isolated causal weight effect.
+
+The full CSV also splits ES5 contribution into a symmetric tail-weight effect and a tail-membership effect; these sum exactly within each band. control_worst5_weight_effect_bp instead evaluates changed weights on the control's original worst5% dates. That same-date loss-protection account totals76.0470bp, whereas actual ES5 improvement is60.7537bp because the worst dates change. They must not be confused.
+
+For the whole portfolio, control ES5 is−701.1181bp and policy ES5 is−640.3644bp: mean loss in the worst5% of H3 outcomes is reduced by0.6075percentage points (about8.7% of the control tail-loss magnitude). This is not maximum drawdown, cumulative profit or a guaranteed loss saving. Mean H3 return falls6.4821bp; variance relief contributes2.4108bp; net CE changes−4.0713bp. The original primary adjusted ES5 p=.3356 in HH is unchanged and does not establish a5% family-wise benefit.
+
+All1,120 band cells and224 CE/ES5 accounting identities are retained. All280 original primary CE/ES5 estimates reconcile within1e−8bp. No new significance claim or portfolio run is generated.

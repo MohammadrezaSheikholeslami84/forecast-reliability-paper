@@ -1,0 +1,9 @@
+{
+  "status": "PASS_ALL_CE_AND_ES5_IDENTITIES",
+  "cells": 1120,
+  "portfolio_reconciliations": 224,
+  "new_models_or_optimizers": 0,
+  "previous_weights_changed": false,
+  "original_CE_ES5_endpoints_reconciled": 280,
+  "maximum_primary_point_error_bp": 3.6415315207705135e-13
+}
